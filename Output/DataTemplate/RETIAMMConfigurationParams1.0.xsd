@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="RETIAMMConfigurationParams"
+            version="1.0"
+            elementFormDefault="qualified"
+            targetNamespace="urn:terranovasoftware.eu:retiammm:configuration"
+            xmlns:bt="urn:terranovasoftware.eu:retiammm:businessTypes"
+            xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:import schemaLocation="RETIAMMBLTypes1.0.xsd" namespace="urn:terranovasoftware.eu:retiammm:businessTypes"/>
+
+  <xs:element name="params">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="disco" type="bt:discoType" minOccurs="0"/>
+        <xs:element name="time" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tzone" type="bt:tzoneType" minOccurs="0"/>
+              <xs:element name="dst_auto" type="bt:dstAutoType" minOccurs="0"/>
+              <xs:element name="clock" type="bt:yyyyMMddhhmmssType" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="billing" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="pdr" type="bt:pdrType" minOccurs="0"/>
+              <xs:element name="gas_hod" type="bt:hhColonmmType" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="pm_inst_mode" type="bt:pmInstModeType" minOccurs="0"/>
+        <xs:element name="sim" minOccurs="0" />
+        <xs:element name="gprs" type="bt:gprsType" minOccurs="0" />
+        <xs:element name="sac" type="bt:sacAddressType" minOccurs="0" />
+        <xs:element name="remote_clients" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="remote_client1" type="bt:remoteClientType" minOccurs="0" />
+              <xs:element name="remote_client2" type="bt:remoteClientType" minOccurs="0" />
+              <xs:element name="remote_client3" type="bt:remoteClientType" minOccurs="0" />
+              <xs:element name="remote_client4" type="bt:remoteClientType" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="pm_rf" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="rf_ch_1a" type="bt:rfChannelType" />
+              <xs:element name="rf_ch_1b" type="bt:rfChannelType" />
+              <xs:element name="rf_ch_2a" type="bt:rfChannelType" />
+              <xs:element name="rf_ch_2b" type="bt:rfChannelType" />
+              <xs:element name="rf_ch_3a" type="bt:rfChannelType" />
+              <xs:element name="rf_ch_3b" type="bt:rfChannelType" />
+              <xs:element name="rf_status" type="bt:oneOrZeroType">
+                <xs:annotation>
+                  <xs:documentation>Radio module: 0=Disabled, 1=Enabled</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+              <!--<xs:element name="rf_channel" type="bt:rfChannelToUseType" />-->
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="wakeup" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="auto_connect" type="bt:autoConnectType" minOccurs="0" />
+              <xs:element name="wakeup_time" type="bt:wakeUpType" />
+              <xs:element name="wakeup_time2" type="bt:wakeUpType" />
+              <xs:element name="wakeup_time3" type="bt:wakeUpType" />
+              <xs:element name="wakeup_time4" type="bt:wakeUpType" />
+              <xs:element name="wakeup_time5" type="bt:wakeUpType" />
+              <xs:element name="wakeup_duration" type="bt:wakeUpDurationType" minOccurs="0" />
+              <xs:element name="random_interval" type="bt:hhColonmmType" minOccurs="0">
+                <xs:annotation>
+                  <xs:documentation>Randomisation start interval</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="supply" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="pgv" minOccurs="0">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="pgv0" type="bt:pgvType" />
+                    <xs:element name="pgv1" type="bt:pgvType" />
+                    <xs:element name="pgv2" type="bt:pgvType" />
+                    <xs:element name="pgv3" type="bt:pgvType" />
+                    <xs:element name="pgv4" type="bt:pgvType" />
+                    <xs:element name="pgv5" type="bt:pgvType" />
+                    <xs:element name="pgv6" type="bt:pgvType" />
+                    <xs:element name="pgv7" type="bt:pgvType" />
+                    <xs:element name="pgv8" type="bt:pgvType" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="nct" type="bt:numberOfDaysWithoutCommsThresholdType" minOccurs="0" />
+              <xs:element name="valve_password" type="bt:valveEnablePinType" minOccurs="0">
+              </xs:element>
+              <xs:element name="valve_control_state" type="bt:valveControlStateType" minOccurs="0" />
+              <xs:element name="valve_state" type="bt:valveStateType" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="leakage_test" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="duration" type="bt:LeakageTestDurationType"/>
+              <xs:element name="flow" type="bt:LeakageTestFlowType"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="firmware" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="filename" type="xs:string">
+                <xs:annotation>
+                  <xs:documentation>Firmware image filename</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+              <xs:element name="kdl" type="xs:string">
+                <xs:annotation>
+                  <xs:documentation>Key for checking firmware authenticity</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+              <xs:element name="hash_tag" type="xs:string">
+                <xs:annotation>
+                  <xs:documentation>Firmware Image hashtag</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="keys" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="keyC" minOccurs="0">
+                <xs:annotation>
+                  <xs:documentation>Management Key</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="device_status" type="bt:deviceStatusType" minOccurs="0"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

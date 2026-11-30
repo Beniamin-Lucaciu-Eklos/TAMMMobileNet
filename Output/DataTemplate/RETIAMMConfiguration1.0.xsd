@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="RETIAMMConfiguration"
+            version="1.0"
+            elementFormDefault="qualified"
+            targetNamespace="urn:terranovasoftware.eu:retiammm:configuration"
+            xmlns:bt="urn:terranovasoftware.eu:retiammm:businessTypes"
+            xmlns:cfg="urn:terranovasoftware.eu:retiammm:configuration"
+            xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:include schemaLocation="RETIAMMConfigurationParams1.0.xsd" />
+
+  <xs:element name="retiamm">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="version" type="xs:string" minOccurs="1"/>
+        <xs:element ref ="cfg:params" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
