@@ -1,0 +1,28 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.General.PreProtectedMessageWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+
+    <StackPanel Visibility="{Binding Path=IsInstallerMaintainerSelectedModality.Value, UpdateSourceTrigger=PropertyChanged, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}">
+        <Label x:Name="lblPreProtectedStatus"
+               Content="{StaticResource SecuredMessages}"
+               Style="{StaticResource DeviceFieldLabelStyle}"
+               TextOptions.TextFormattingMode="Ideal" />
+
+        <TextBox x:Name="txtPreProtectedStatus"
+                 DataContext="{local:ValueInfoBinding Path=PreProtectedStatus,
+                                                      UpdateSourceTrigger=PropertyChanged}"
+                 IsReadOnly="True"
+                 Style="{StaticResource DeviceUIPropertyTextEditStyle}" />
+
+        <Button x:Name="btnDownloadPreProtected"
+                Command="{Binding DownloadPreProtectedCommand}"
+                Content="{StaticResource DownloadPreProtected}"
+                Style="{StaticResource UWPFlatCenteredButtonStyle}" />
+    </StackPanel>
+</UserControl>

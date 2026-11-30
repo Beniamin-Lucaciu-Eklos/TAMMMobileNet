@@ -1,0 +1,36 @@
+﻿<UserControl x:Class="RETIAMM.Device.DeviceActivityUserControl"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:local="clr-namespace:RETIAMM.Device"
+                xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+                xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                xmlns:controlsHelpers="clr-namespace:RETIAMM.MVVM.ModernUI.Controls.Helpers;assembly=RETIAMM.MVVM"
+                xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+                xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                d:DesignHeight="700"
+                d:DesignWidth="870"
+                mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <Thickness x:Key="ContentStackPanelMargin" Bottom="70" />
+    </UserControl.Resources>
+
+    <ScrollViewer x:Name="mainScrollViewer" Padding="{StaticResource UWPFormContentPadding}"
+                  VerticalScrollBarVisibility="{Binding RelativeSource={RelativeSource AncestorType={x:Type UserControl},Mode=FindAncestor}, Path=WithVerticalScrollbar, Converter= {StaticResource cnv_BooleanToScrollVisibilityConverter}}"
+                  HorizontalScrollBarVisibility="Hidden">
+        <i:Interaction.Behaviors>
+            <behaviors:ScrollToFirstInErrorBehavior />
+        </i:Interaction.Behaviors>
+        <StackPanel x:Name="content"
+                    Style="{StaticResource spContent}">
+            <GroupBox x:Name="groupBoxImportConfiguration"
+                      Style="{StaticResource UWPBoxDeviceDataStyle}"
+                      Header="{StaticResource ImportConfiguration}">
+                <Border Style="{StaticResource UWPBoxContentBorderDefaultStyle}">
+                    <local:ConfigurationImportFileSelectorUserControl DataContext="{Binding ConfigurationImportFileViewModel}" />
+                </Border>
+            </GroupBox>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

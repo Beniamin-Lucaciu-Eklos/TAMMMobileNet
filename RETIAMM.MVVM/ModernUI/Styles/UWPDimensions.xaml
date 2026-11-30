@@ -1,0 +1,49 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:PresentationOptions="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+                    mc:Ignorable="PresentationOptions">
+    
+    <!--Margini -->
+    <sys:Double x:Key="DefaultControlMargin">15</sys:Double>
+    <sys:Double x:Key="DefaultLabelMargin">5</sys:Double>
+    <sys:Double x:Key="DefaultCheckBoxMargin">10</sys:Double>
+    <sys:Double x:Key="NeededValidationMargin">40</sys:Double>
+
+    <Thickness x:Key="UWPControlLabelDeafultMargin" Left="0" Top="0" Right="0" Bottom="{StaticResource DefaultLabelMargin}" />
+    <Thickness x:Key="UWPControlLabelWithTopMargin" Left="0" Top="{StaticResource DefaultControlMargin}" Right="0" Bottom="{StaticResource DefaultLabelMargin}" />
+    <Thickness x:Key="UWPControlHeaderLabelDeafultMargin" Left="0" Top="0" Right="0" Bottom="{StaticResource DefaultControlMargin}" />
+    <Thickness x:Key="UWPGroupBoxOnlyTopMargin" Left="0" Top="20" Right="0" Bottom="0" />
+    <Thickness x:Key="UWPGroupBoxOnlyBottomMargin" Left="0" Top="0" Right="0" Bottom="20" />
+    <Thickness x:Key="UWPFlatCenteredButtonWithTopMargin" Left="0" Top="{StaticResource DefaultControlMargin}" Right="0" Bottom="0" />
+    <Thickness x:Key="UWPHeaderTitleTextBlockMargin" Left="20" Top="0" Right="0" Bottom="{StaticResource DefaultLabelMargin}"/>
+    <Thickness x:Key="UWPControlWithDefaultTopMargin" Left="0" Top="{StaticResource DefaultControlMargin}" Right="0" Bottom="0" />
+    <Thickness x:Key="UWPCheckboxWithTopMargin" Left="0" Top="{StaticResource DefaultCheckBoxMargin}" Right="0" Bottom="0" />
+    <Thickness x:Key="UWPCheckboxWithTopBottomMargin" Left="0" Top="{StaticResource DefaultCheckBoxMargin}" Right="0" Bottom="{StaticResource DefaultCheckBoxMargin}" />
+    <Thickness x:Key="UWPDeviceFieldDefaultMargin" Left="0" Top="0" Right="0" Bottom="{StaticResource DefaultControlMargin}" />
+    <Thickness x:Key="UWPControlWithDefaultRightMargin" Left="0" Top="0" Right="30" Bottom="0" />
+    <Thickness x:Key="UWPListRowContentMargin" Left="0" Top="0" Right="0" Bottom="{StaticResource DefaultLabelMargin}" />
+    <Thickness x:Key="UWPDataReadingsDownloadedInfoMargin" Left="0" Top="0" Right="0" Bottom="{StaticResource DefaultControlMargin}" />
+    <Thickness x:Key="UWPOnlyTopMargin" Left="0" Top="{StaticResource DefaultControlMargin}" Right="0" Bottom="0" />
+    <Thickness x:Key="UWPOnlyBottomMargin" Left="0" Top="0" Right="0" Bottom="{StaticResource DefaultControlMargin}" />
+    <Thickness x:Key="UWPTopBottomMargin" Left="0" Top="{StaticResource DefaultControlMargin}" Right="0" Bottom="{StaticResource DefaultControlMargin}" />
+    <Thickness x:Key="UWPOnlyRightMargin" Left="0" Top="0" Right="{StaticResource DefaultControlMargin}" Bottom="0" />
+    <Thickness x:Key="UWPOnlyLeftMargin" Left="{StaticResource DefaultControlMargin}" Top="0" Right="0" Bottom="0" />
+    <Thickness x:Key="UWPDeviceFieldMarginWithValidation" Left="0" Top="0" Right="{StaticResource NeededValidationMargin}" Bottom="{StaticResource DefaultControlMargin}" />
+    <Thickness x:Key="UWPDeviceFieldMarginWithRightDefaultMargin" Left="0" Top="0" Right="{StaticResource DefaultControlMargin}" Bottom="{StaticResource DefaultControlMargin}" />
+    <Thickness x:Key="UWPRightMarginWithValidation" Right="{StaticResource NeededValidationMargin}" />
+
+    <!--Padding -->
+    <Thickness x:Key="UWPFormContentPadding" Left="20" Top="20" Right="20" Bottom="20" />
+    <Thickness x:Key="UWPGroupBoxDefaultContentPadding" Left="10" Top="10" Right="10" Bottom="10" />
+    <Thickness x:Key="UWPGroupBoxDefaultHeaderPadding" Left="10" Top="10" Right="10" Bottom="10" />
+    <Thickness x:Key="UWPGroupBoxContentBorderDefaultPadding" Left="30" Top="30" Right="30" Bottom="30" />
+    <Thickness x:Key="UWPGroupBoxContentBorderDeviceDataPadding" Left="30" Top="30" Right="30" Bottom="15" />
+    <Thickness x:Key="UWPSecondaryTabContentPadding" Left="10" Top="10" Right="10" Bottom="10" />
+    <Thickness x:Key="UWPSecondaryTabWithDeviceDataPadding" Left="30" Top="30" Right="{StaticResource NeededValidationMargin}" Bottom="15" />
+    
+    <!-- Dimensioni -->
+    <sys:Double x:Key="EventCircleDiameter">40</sys:Double>
+
+</ResourceDictionary>

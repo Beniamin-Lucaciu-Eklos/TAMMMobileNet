@@ -1,0 +1,69 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Enigma.DroneKompact.ChannelConfigurationForDroneKompactWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             mc:Ignorable="d" 
+             d:DesignHeight="300" d:DesignWidth="300">
+    <UserControl.Resources>
+        <behaviors:IntRangeValidator x:Key="samplingIntervalValidator" MinValue="1" MaxValue="65535" />
+        <behaviors:FloatValidator x:Key="minimumThresholdAlarmActivationValidator" MinValue="-32768" MaxValue="32767" />
+        <behaviors:FloatValidator x:Key="maximumThresholdAlarmActivationValidator" MinValue="-32768" MaxValue="32767" />
+    </UserControl.Resources>
+
+    <AdornerDecorator>
+        <StackPanel>
+            <CheckBox x:Name="chkChannelEnabled"
+                      Content="{StaticResource Enabled}"
+                      DataContext="{local:ValueInfoBinding Path=IsChannelEnabled, UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}"/>          
+
+            <Label Content="{Binding Path=SamplingIntervalDescription.Value}" Style="{StaticResource DeviceFieldLabelWithTopMarginStyle}" />
+            <TextBox DataContext="{local:ValueInfoBindingExtension Path=SamplingInterval,
+                                                                   UpdateSourceTrigger=PropertyChanged}"
+                     MaxLength="{Binding Path=MaxLength,
+                                         UpdateSourceTrigger=PropertyChanged}"
+                     IsEnabled="{Binding Parent.IsChannelEnabled.Value}"
+                     Style="{StaticResource DeviceUIPropertyTargetValueTextEditStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:NumericTextBoxBehavior Validator="{StaticResource samplingIntervalValidator}" />
+                </i:Interaction.Behaviors>
+            </TextBox>
+
+            <CheckBox x:Name="chkMinimumThresholdAlarmActivationEnabled"
+                    Content="{StaticResource MinimumThresholdAlarmActivation}"
+                    DataContext="{local:ValueInfoBinding Path=IsMinimumThresholdAlarmActivationEnabled, UpdateSourceTrigger=PropertyChanged}"
+                    IsEnabled="{Binding Parent.IsChannelEnabled.Value}"
+                    Style="{StaticResource DeviceWriteFieldCheckBoxStyle}"/>
+            <TextBox DataContext="{local:ValueInfoBindingExtension Path=MinimumThresholdAlarmActivation,
+                                                                   UpdateSourceTrigger=PropertyChanged}"
+                     MaxLength="{Binding Path=MaxLength,
+                                         UpdateSourceTrigger=PropertyChanged}"
+                     IsEnabled="{Binding Parent.IsMinimumThresholdAlarmActivationAndChannelEnabled.Value}"                     
+                     Style="{StaticResource DeviceUIPropertyTargetValueTextEditStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:NumericTextBoxBehavior Validator="{StaticResource minimumThresholdAlarmActivationValidator}" />
+                </i:Interaction.Behaviors>
+            </TextBox>
+
+            <CheckBox x:Name="chkMaximumThresholdAlarmActivationEnabled"
+                    Content="{StaticResource MaximumThresholdAlarmActivation}"
+                    DataContext="{local:ValueInfoBinding Path=IsMaximumThresholdAlarmActivationEnabled, UpdateSourceTrigger=PropertyChanged}"
+                    IsEnabled="{Binding Parent.IsChannelEnabled.Value}"
+                    Style="{StaticResource DeviceWriteFieldCheckBoxStyle}"/>
+            <TextBox DataContext="{local:ValueInfoBindingExtension Path=MaximumThresholdAlarmActivation,
+                                                                   UpdateSourceTrigger=PropertyChanged}"
+                     MaxLength="{Binding Path=MaxLength,
+                                         UpdateSourceTrigger=PropertyChanged}"
+                     IsEnabled="{Binding Parent.IsMaximumThresholdAlarmActivationEnabled.Value}"                     
+                     Style="{StaticResource DeviceUIPropertyTargetValueTextEditStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:NumericTextBoxBehavior Validator="{StaticResource maximumThresholdAlarmActivationValidator}" />
+                </i:Interaction.Behaviors>
+            </TextBox>
+        </StackPanel>
+    </AdornerDecorator>
+</UserControl>

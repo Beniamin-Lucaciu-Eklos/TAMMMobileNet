@@ -1,0 +1,44 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.General.ManagementSelectedModalityUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             xmlns:firmwareControls="clr-namespace:RETIAMM.Device.Controls.Firmware"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             d:DesignHeight="300"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+
+    <StackPanel Visibility="{Binding Path=IsManagementSelectedModality.Value, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}">
+        <Label x:Name="lblKDL"
+               Content="{StaticResource KDLResourceKey}"
+               Style="{StaticResource DeviceFieldLabelStyle}"
+               TextOptions.TextFormattingMode="Ideal" />
+        <TextBox x:Name="txtKDL"
+                 DataContext="{local:ValueInfoBinding Path=KDL,
+                                                      UpdateSourceTrigger=PropertyChanged}"
+                 IsReadOnly="{Binding Path=Parent.IsKDLEnabled.Value,
+                                      UpdateSourceTrigger=PropertyChanged,
+                                      Converter={x:Static helpers:ResourcesHelper.ConverterBoolInverter}}"
+                 MaxLength="{Binding Path=MaxLength,
+                                     UpdateSourceTrigger=PropertyChanged}"
+                 Style="{StaticResource DeviceUIPropertyTextEditStyle}" />
+
+        <Label x:Name="lblHashTag"
+               Content="{StaticResource HashTagResourceKey}"
+               Style="{StaticResource DeviceFieldLabelStyle}"
+               TextOptions.TextFormattingMode="Ideal" />
+        <TextBox x:Name="txtHashTag"
+                 DataContext="{local:ValueInfoBinding Path=HashTag,
+                                                      UpdateSourceTrigger=PropertyChanged}"
+                 IsReadOnly="{Binding Path=Parent.IsKDLEnabled.Value,
+                                      UpdateSourceTrigger=PropertyChanged,
+                                      Converter={x:Static helpers:ResourcesHelper.ConverterBoolInverter}}"
+                 MaxLength="{Binding Path=MaxLength,
+                                     UpdateSourceTrigger=PropertyChanged}"
+                 Style="{StaticResource DeviceUIPropertyTextEditStyle}" />
+
+        <firmwareControls:FirmwareUpdateKeyCWriteUserControl />
+    </StackPanel>
+</UserControl>

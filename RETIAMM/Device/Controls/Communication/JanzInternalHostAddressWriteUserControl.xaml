@@ -1,0 +1,54 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Communication.JanzInternalHostAddressWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="76"
+             d:DesignWidth="360"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <behaviors:IntRangeValidator x:Key="intRangeValidator"
+                                           MaxValue="65535"
+                                           MinValue="1" />
+        <Thickness x:Key="ColumnRightMargin" Right="40" />
+    </UserControl.Resources>
+
+    <DockPanel LastChildFill="False">
+        <Grid DockPanel.Dock="Top">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" SharedSizeGroup="FirstColumn" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" SharedSizeGroup="FirstRow" />
+            </Grid.RowDefinitions>
+            <StackPanel Orientation="Vertical">
+                <Label Content="{StaticResource InternalIPAddress}" Style="{StaticResource DeviceFieldLabelStyle}" />
+                <TextBox x:Name="txtIpAddress"
+                         DataContext="{local:ValueInfoBinding Path=IPAddress}"
+                         MaxLength="{Binding Path=MaxLength}"
+                         Width="100"
+                         Style="{StaticResource DeviceUIPropertyTextEditStyle}"
+                         Margin="{StaticResource UWPDeviceFieldMarginWithValidation}"/>
+            </StackPanel>
+            <StackPanel Grid.Column="1" Margin="{StaticResource ColumnRightMargin}" >
+                <Label Content="{StaticResource InternalPort}" Style="{StaticResource DeviceFieldLabelStyle}"  HorizontalAlignment="Left" />
+                <TextBox x:Name="txtPort"
+                         DataContext="{local:ValueInfoBinding Path=Port,
+                                                              ValidatesOnDataErrors=False}"
+                         MaxLength="{Binding Path=MaxLength,
+                                             UpdateSourceTrigger=PropertyChanged}"
+                          Width="50" 
+                         Style="{StaticResource DeviceUIPropertyTextEditStyle}" HorizontalAlignment="Left" Margin="0,0,0,15">
+                    <i:Interaction.Behaviors>
+                        <behaviors:NumericTextBoxBehavior Validator="{StaticResource intRangeValidator}" />
+                    </i:Interaction.Behaviors>
+                </TextBox>
+            </StackPanel>
+        </Grid>
+    </DockPanel>
+</UserControl>

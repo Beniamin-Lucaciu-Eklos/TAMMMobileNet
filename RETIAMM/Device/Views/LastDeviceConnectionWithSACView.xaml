@@ -1,0 +1,47 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.Device.Views.LastDeviceConnectionWithSACView"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+                      xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+                      xmlns:device="clr-namespace:RETIAMM.Device"
+                      Title="{StaticResource LastDeviceConnectionWithSAC}"                     
+                      ShowIconOnTitleBar="False"
+                      ShowInTaskbar="False"
+                      ShowMaxRestoreButton="False"
+                      ShowMinButton="False"
+                      Width="350"
+                      Height="260"
+                      Topmost="True"
+                      WindowStartupLocation="CenterScreen">
+
+    <DockPanel Margin="25">
+        <ScrollViewer x:Name="mainScrollViewer" Style="{StaticResource MainScrollViewerStyle}">
+            <i:Interaction.Behaviors>
+                <behaviors:ScrollToFirstInErrorBehavior />
+            </i:Interaction.Behaviors>
+            <DockPanel>               
+                <Button Content="{StaticResource Close}" Command="{Binding CloseCommand}"  DockPanel.Dock="Bottom"/>
+                <ProgressBar IsIndeterminate="True"
+                             DockPanel.Dock="Bottom"
+                             Height="20"
+                             Margin="0 0 0 16"
+                             Visibility="{Binding Path=IsLoadingIndicatorActive.Value, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}"/>
+                
+                <StackPanel DockPanel.Dock="Top">
+                    <TextBlock Margin="{StaticResource UWPControlHeaderLabelDeafultMargin}" 
+                           FontSize="{StaticResource ExtraLargeFontSize}"
+                           FontWeight="Bold" Text="{StaticResource ConnectionsToSAC}"/>
+                    
+                    <Label Content="{StaticResource LastDeviceConnectionToSACToday}" Style="{StaticResource DeviceFieldLabelStyle}" />
+
+                    <TextBox x:Name="txtLastConnectionWithSACDateTime"                           
+                             DataContext="{device:DeviceBinding Path=LastConnectionWithSACDateTime}"
+                             Style="{StaticResource DeviceFieldReadonlyTextboxStyle}"/>
+
+                </StackPanel>
+            </DockPanel>
+        </ScrollViewer>
+    </DockPanel>
+</controls:MetroWindow>

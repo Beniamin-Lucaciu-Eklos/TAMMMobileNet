@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Communication.PushFrequency2WriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+             mc:Ignorable="d" 
+             d:DesignHeight="70" d:DesignWidth="200">
+    <StackPanel>
+        <Label Content="{StaticResource PushFrequency2hhmmss}" Style="{StaticResource DeviceFieldLabelStyle}" />
+
+        <customUI:TimeFrequencyPicker x:Name="txtPushFrequency"
+                             local:ValueInfoBindingExtension.ValidationTemplate="{StaticResource UIPropertyValidationTemplate}"
+                             DataContext="{local:ValueInfoBinding Path=PushFrequency2}"
+                             ParentWindow="{Binding RelativeSource={RelativeSource Mode=FindAncestor,
+                                                                                   AncestorType={x:Type Window}}}"
+                                      SelectedTime="{Binding Path=Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                      Style="{StaticResource TimeFrequencyPickerDefault}" />
+
+    </StackPanel>
+</UserControl>

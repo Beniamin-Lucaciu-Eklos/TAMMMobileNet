@@ -1,0 +1,42 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Enigma.DroneKompact.ChannelConfigurationForDroneKompactReadUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RETIAMM"
+             mc:Ignorable="d" 
+             d:DesignHeight="50">
+    <UserControl.Resources>
+        <Style x:Key="ChannelEnableStatusTextBoxStyle" TargetType="TextBox" BasedOn="{StaticResource DeviceFieldReadonlyTextboxStyle}">
+            <Setter Property="MinWidth" Value="50"/>
+            <Setter Property="MaxWidth" Value="50"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="{Binding Behavior.Background}"/>
+            <Setter Property="Margin" Value="{StaticResource UWPOnlyRightMargin}" />
+            <Setter Property="Text" Value="{Binding Value}"/>
+        </Style>
+
+        <Style x:Key="ChannelSamplingIntervalTextBoxStyle" TargetType="TextBox" BasedOn="{StaticResource DeviceFieldReadonlyTextboxStyle}">
+            <Setter Property="MinWidth" Value="150"/>
+            <Setter Property="MaxWidth" Value="150"/>           
+            <Setter Property="Margin" Value="{StaticResource UWPOnlyRightMargin}" />
+            <Setter Property="Text" Value="{Binding Value, UpdateSourceTrigger=PropertyChanged}" />
+        </Style>
+
+        <Style x:Key="ChannelMinimumThresholdAlarmActivationTextBoxStyle" TargetType="TextBox" BasedOn="{StaticResource ChannelSamplingIntervalTextBoxStyle}">
+            <Setter Property="Margin" Value="{StaticResource UWPOnlyRightMargin}" />
+        </Style>
+
+        <Style x:Key="ChannelMaximumThresholdAlarmActivationTextBoxStyle" TargetType="TextBox" BasedOn="{StaticResource ChannelMinimumThresholdAlarmActivationTextBoxStyle}">
+            <Setter Property="Margin" Value="0" />
+        </Style>
+    </UserControl.Resources>
+    
+    <StackPanel Orientation="Horizontal">
+        <TextBox DataContext="{local:ValueInfoBinding Path=ChannelConfigurationStatus}" Style="{StaticResource ChannelEnableStatusTextBoxStyle}"/>
+        <TextBox DataContext="{local:ValueInfoBinding Path=SamplingInterval}" Style="{StaticResource ChannelSamplingIntervalTextBoxStyle}"/>
+        <TextBox DataContext="{local:ValueInfoBinding Path=MinimumThresholdAlarmActivation}" Style="{StaticResource ChannelMinimumThresholdAlarmActivationTextBoxStyle}"/>
+        <TextBox DataContext="{local:ValueInfoBinding Path=MaximumThresholdAlarmActivation}" Style="{StaticResource ChannelMaximumThresholdAlarmActivationTextBoxStyle}"/>
+    </StackPanel>
+</UserControl>

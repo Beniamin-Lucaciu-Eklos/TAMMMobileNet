@@ -1,0 +1,247 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:converters="clr-namespace:RETIAMM.MVVM.ModernUI.Converters"
+                    xmlns:wizard="clr-namespace:RETIAMM.MVVM.Wizard"
+                    xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers">
+
+    <converters:ArithmeticalConverter x:Key="ArithmeticalConverter" />
+
+    <Style x:Key="FocusVisual">
+        <Setter Property="Control.Template">
+            <Setter.Value>
+                <ControlTemplate>
+                    <Rectangle Margin="2"
+                               SnapsToDevicePixels="true"
+                               Stroke="{DynamicResource {x:Static SystemColors.ControlTextBrushKey}}"
+                               StrokeDashArray="1 2"
+                               StrokeThickness="1" />
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="CompletedSignTextBlockStyle" TargetType="TextBlock">
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="Visibility" Value="Collapsed" />
+        <Setter Property="Margin" Value="48,15,0,-10" />
+        <Setter Property="FontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Foreground" Value="#00B050" />
+        <Setter Property="FontSize" Value="30" />
+        <Setter Property="FontWeight" Value="UltraBold" />
+        <Setter Property="Text" Value="{x:Static helpers:ResourcesHelper.ConfirmUnicodeString}" />
+    </Style>
+
+    <Style x:Key="MaterialDesignFlatButton" TargetType="{x:Type Button}">
+        <Setter Property="FocusVisualStyle" Value="{StaticResource FocusVisual}" />
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderBrush" Value="Transparent" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="TextBlock.FontWeight" Value="DemiBold" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="HorizontalContentAlignment" Value="Center" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
+        <Setter Property="Padding" Value="16, 4, 16, 4" />
+        <Setter Property="Height" Value="{DynamicResource GeneralControlHeight}" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Grid>
+                        <Border x:Name="border"
+                                Background="{TemplateBinding Background}"
+                                CornerRadius="2">
+
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+                                              HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                              VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                              Content="{TemplateBinding Content}"
+                                              ContentStringFormat="{TemplateBinding ContentStringFormat}"
+                                              ContentTemplate="{TemplateBinding ContentTemplate}"
+                                              ContentTemplateSelector="{TemplateBinding ContentTemplateSelector}"
+                                              SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}" />
+                        </Border>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="true">
+                            <Setter TargetName="border" Property="BorderBrush" Value="{StaticResource PrimaryColorBrush}" />
+                            <Setter TargetName="border" Property="Background" Value="{StaticResource PrimaryColorBrush}" />
+                            <Setter Property="Foreground" Value="#DD000000" />
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="false">
+                            <Setter Property="Opacity" Value="0.23" />
+                            <Setter Property="Visibility" Value="Collapsed" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <ControlTemplate x:Key="WizardRoundedControlTemplate" TargetType="{x:Type wizard:WizardView}">
+        <ControlTemplate.Resources>
+            <wizard:StepTemplateConverter x:Key="stepTemplateConverter" />
+            <SolidColorBrush x:Key="StrokeBrush" Color="LightGray" />
+
+        </ControlTemplate.Resources>
+        <Grid x:Name="layoutRoot" Background="White">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" MinHeight="60" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Grid Grid.Row="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Grid Background="#F5F5F5">
+                    <ItemsControl x:Name="breadcrumb"
+                                  AlternationCount="{Binding Steps.Count}"
+                                  ItemsSource="{Binding Steps}">
+                        <ItemsControl.Template>
+                            <ControlTemplate>
+                                <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
+                                    <ItemsPresenter />
+                                </ScrollViewer>
+                            </ControlTemplate>
+                        </ItemsControl.Template>
+
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <StackPanel Orientation="Horizontal" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border x:Name="ContentBorder"
+                                        BorderBrush="#0866c6"
+                                        BorderThickness="0">
+                                    <StackPanel Width="{Binding RelativeSource={RelativeSource AncestorType=wizard:WizardView, Mode=FindAncestor}, Path=StepWidth}" ToolTip="{Binding ViewModel.DisplayName}">
+                                        <Grid Margin="20,20,20,0">
+                                            <Ellipse x:Name="ellipse"
+                                                     Width="50"
+                                                     Height="50"
+                                                     HorizontalAlignment="Center"
+                                                     VerticalAlignment="Center"
+                                                     Fill="#93c7fb"
+                                                     StrokeThickness="0" />
+                                            <TextBlock x:Name="txtStepNumber"
+                                                       HorizontalAlignment="Center"
+                                                       VerticalAlignment="Center"
+                                                       FontSize="17"
+                                                       FontWeight="Medium"
+                                                       Foreground="White">
+                                                <TextBlock.Text>
+                                                    <MultiBinding Converter="{StaticResource ArithmeticalConverter}" StringFormat="{}{0}">
+                                                        <Binding Path="(ItemsControl.AlternationIndex)" RelativeSource="{RelativeSource TemplatedParent}" />
+                                                        <Binding Source="+" />
+                                                        <Binding Source="1" />
+                                                    </MultiBinding>
+                                                </TextBlock.Text>
+                                            </TextBlock>
+
+                                            <TextBlock x:Name="txtCompletedSign" Style="{StaticResource CompletedSignTextBlockStyle}" />
+                                        </Grid>
+
+                                        <TextBlock Name="txtTitle"
+                                                   Margin="0,0,0,10"
+                                                   HorizontalAlignment="Stretch"
+                                                   VerticalAlignment="Center"
+                                                   FontSize="14"
+                                                   FontWeight="Medium"
+                                                   Foreground="DimGray"
+                                                   Padding="10"
+                                                   Text="{Binding ViewModel.DisplayName}"
+                                                   TextAlignment="Center"
+                                                   TextWrapping="Wrap" />
+                                    </StackPanel>
+                                </Border>
+
+                                <DataTemplate.Triggers>
+                                    <DataTrigger Binding="{Binding ViewModel.IsCurrentStep}" Value="True">
+                                        <Setter TargetName="ellipse" Property="Fill" Value="#0866c5" />
+                                        <Setter TargetName="txtStepNumber" Property="Foreground" Value="White" />
+                                        <Setter TargetName="ContentBorder" Property="BorderThickness" Value="0,0,0,1" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding ViewModel.IsCompleted}" Value="True">
+                                        <Setter TargetName="txtCompletedSign" Property="Visibility" Value="Visible" />
+                                    </DataTrigger>
+                                </DataTemplate.Triggers>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </Grid>
+
+                <TextBlock Grid.Row="2"
+                           Margin="18, 15, 18, 8"
+                           FontSize="18"
+                           FontWeight="SemiBold"
+                           Text="{Binding Path=CurrentLinkedListStep.Value.ViewModel.DisplayName}" />
+            </Grid>
+
+            <Rectangle Grid.Row="2"
+                       Height="1"
+                       Margin="10,0,10,0"
+                       HorizontalAlignment="Stretch"
+                       Fill="LightGray" />
+
+            <ScrollViewer Grid.Row="3"
+                          Margin="10,20"
+                          VerticalScrollBarVisibility="Disabled">
+                <ContentControl Content="{Binding Path=CurrentLinkedListStep.Value.ViewModel}"
+                                ContentTemplate="{Binding Path=DataContext.CurrentLinkedListStep.Value,
+                                                          RelativeSource={RelativeSource Mode=FindAncestor,
+                                                                                         AncestorType={x:Type UserControl}},
+                                                          Converter={StaticResource stepTemplateConverter}}"
+                                Focusable="False" />
+            </ScrollViewer>
+
+            <Grid Grid.Row="5" Background="#F5F5F5">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <WrapPanel Grid.Column="2">
+                    <Button Command="{Binding MovePreviousCommand}"
+                            Content="{StaticResource Back}"
+                            Style="{StaticResource MaterialDesignFlatButton}" />
+
+                    <Button Command="{Binding MoveNextCommand}"
+                            Content="{StaticResource Next}"
+                            Style="{StaticResource MaterialDesignFlatButton}" />
+
+                    <Button Command="{Binding FinishWizardCommand}"
+                            Content="{StaticResource Finish}"
+                            Style="{StaticResource MaterialDesignFlatButton}"
+                            Visibility="{Binding IsFinishCommandAvailable,
+                                                 Converter={StaticResource BooleanToVisibilityConverter}}"/>
+
+                    <Button Command="{Binding CancelCommand}"
+                            Content="{StaticResource Cancel}"
+                            Style="{StaticResource MaterialDesignFlatButton}"
+                            Visibility="{Binding IsCancelCommandAvailable,
+                                                 Converter={StaticResource BooleanToVisibilityConverter}}" />
+                </WrapPanel>
+            </Grid>
+        </Grid>
+    </ControlTemplate>
+
+    <Style x:Key="WizardRoundedStyle" TargetType="{x:Type wizard:WizardView}">
+        <Setter Property="Template" Value="{StaticResource WizardRoundedControlTemplate}" />
+    </Style>
+
+</ResourceDictionary>

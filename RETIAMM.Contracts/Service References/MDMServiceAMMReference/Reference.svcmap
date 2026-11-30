@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="d20504a7-810e-41ea-857e-9732bdedccf1" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="RetiMDM.xsd" MetadataType="Schema" ID="6c3cae5f-0ff7-45fe-91d1-e11c62bd3b4a" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?xsd=xsd4" />
+    <MetadataFile FileName="RetiMDM1.xsd" MetadataType="Schema" ID="46a1c5b4-8bc4-40c3-aac5-e5ab29f537b0" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?xsd=xsd0" />
+    <MetadataFile FileName="RetiMDM2.xsd" MetadataType="Schema" ID="945093f3-5a07-4d38-97d9-2aff10efa2b7" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?xsd=xsd1" />
+    <MetadataFile FileName="RetiMDM3.xsd" MetadataType="Schema" ID="a524acab-0b53-41b9-bb49-a11719fc1676" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?xsd=xsd2" />
+    <MetadataFile FileName="RetiMDM4.xsd" MetadataType="Schema" ID="2c13b9b4-38b0-495e-9236-3ac10cb52b49" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?xsd=xsd3" />
+    <MetadataFile FileName="MDMServiceAMM.wsdl" MetadataType="Wsdl" ID="d54754a3-7262-479b-a2f6-c20ed36faf6f" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?wsdl" />
+    <MetadataFile FileName="RetiMDM5.xsd" MetadataType="Schema" ID="f3fdbd9b-ccd4-4615-a327-17d3bf9d8e8a" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?xsd=xsd5" />
+    <MetadataFile FileName="RetiMDM6.xsd" MetadataType="Schema" ID="8f1004eb-5b6c-41bf-bde4-26d96b40e4b1" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?xsd=xsd6" />
+    <MetadataFile FileName="RetiMDM7.xsd" MetadataType="Schema" ID="75709468-77fd-4be8-9674-4f8b0473d772" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?xsd=xsd7" />
+    <MetadataFile FileName="RetiMDM.disco" MetadataType="Disco" ID="e13ff339-3e2a-460f-95ae-bbb5a113dbf0" SourceId="1" SourceUrl="http://retiammdev.terranovasoftware.eu:5080/TNV318709CAF10D8392/RetiMDM.DSL.MDMServiceAMM.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

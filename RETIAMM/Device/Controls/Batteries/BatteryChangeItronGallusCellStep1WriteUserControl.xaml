@@ -1,0 +1,53 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Batteries.BatteryChangeItronGallusCellStep1WriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"             
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             MinHeight="{StaticResource DefaultWizardStepHeight}"
+             MaxHeight="{StaticResource DefaultWizardStepHeight}"
+             d:DesignHeight="1200"
+             d:DesignWidth="800"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <behaviors:IntRangeValidator x:Key="ushortRangeValidator"
+                                           MaxValue="30"
+                                           MinValue="1" />
+    </UserControl.Resources>
+
+    <DockPanel LastChildFill="True">
+        <Button x:Name="btnStartChangingBattery"
+                Command="{Binding BatteryChangeStartCommand}"
+                Content="{StaticResource StartOperation}"
+                DockPanel.Dock="Bottom"
+                Style="{StaticResource UWPFlatCenteredButtonStyle}" />
+
+        <StackPanel>
+            <Label Style="{StaticResource DeviceFieldDocumentationLabelStyle}" Margin="0 0 0 20">
+                <TextBlock Text="{StaticResource ItronGallusCellChangeBatteryStep1Text1}" TextWrapping="Wrap" />
+            </Label>
+            
+            <Label Content="{StaticResource SelectBattery}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedBattery}" 
+                    DisplayMemberPath="Value"
+                    ItemsSource="{Binding Path=Parent.Batteries, UpdateSourceTrigger=PropertyChanged}"
+                    SelectedItem="{Binding Path=Value, UpdateSourceTrigger=PropertyChanged}"
+                    Style="{StaticResource DeviceUIPropertyEditComboStyle}"
+                    MinWidth="300"
+                    HorizontalAlignment="Left"/>
+
+            <Label Content="{StaticResource BatteryChangeMaxDuration}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <TextBox DataContext="{local:ValueInfoBinding Path=TotOperationDurationMinutes}" 
+                        Style="{StaticResource DeviceUIPropertyTargetValueTextEditStyle}"
+                        MinWidth="300"
+                        HorizontalAlignment="Left">
+                <i:Interaction.Behaviors>
+                    <behaviors:NumericTextBoxBehavior Validator="{Binding Parent.TotOperationDurationMinutesValidator}" />
+                </i:Interaction.Behaviors>
+            </TextBox>
+        </StackPanel>
+    </DockPanel>
+</UserControl>

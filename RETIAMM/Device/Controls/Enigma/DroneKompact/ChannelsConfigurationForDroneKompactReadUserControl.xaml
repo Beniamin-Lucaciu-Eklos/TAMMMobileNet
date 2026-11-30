@@ -1,0 +1,78 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Enigma.DroneKompact.ChannelsConfigurationForDroneKompactReadUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:droneKompactControls="clr-namespace:RETIAMM.Device.Controls.Enigma.DroneKompact"
+             mc:Ignorable="d" 
+             d:DesignHeight="820" d:DesignWidth="400">
+    <UserControl.Resources>
+        <Thickness x:Key="StackPanelMargin" Left="0" Top="0" Right="30" Bottom="10" />
+        <Style TargetType="StackPanel">
+            <Setter Property="Margin" Value="{StaticResource StackPanelMargin}" />
+        </Style>
+    </UserControl.Resources>
+    <WrapPanel>
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel1Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel1Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel2Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel2Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel3Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel3Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel4Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel4Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel5Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel5Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel6Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel6Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel7Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel7Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel8Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel8Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel9Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel9Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel10Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel10Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel11Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel11Configuration}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <Label Content="{StaticResource EnigmaReadChannel12Description}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <droneKompactControls:ChannelConfigurationForDroneKompactReadUserControl DataContext="{Binding Path=Channel12Configuration}"/>
+        </StackPanel>
+    </WrapPanel>
+</UserControl>

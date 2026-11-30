@@ -1,0 +1,4629 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="ConnectionStatus_Connected" xml:space="preserve">
+    <value>Connected</value>
+  </data>
+	<data name="ConnectionStatus_Connecting" xml:space="preserve">
+    <value>Connecting</value>
+  </data>
+	<data name="ConnectionStatus_Disconnected" xml:space="preserve">
+    <value>Disconnected</value>
+  </data>
+	<data name="ConnectionStatus_Disconnecting" xml:space="preserve">
+    <value>Disconnecting</value>
+  </data>
+	<data name="DeviceStatus_InError" xml:space="preserve">
+    <value>In error</value>
+  </data>
+	<data name="DeviceStatus_Maintenance" xml:space="preserve">
+    <value>Maintenance</value>
+  </data>
+	<data name="DeviceStatus_Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+	<data name="DeviceStatus_NotConfigured" xml:space="preserve">
+    <value>Not configured</value>
+  </data>
+	<data name="CommunicationProfile_PM1" xml:space="preserve">
+    <value>PM1</value>
+  </data>
+	<data name="CommunicationProfile_PP4" xml:space="preserve">
+    <value>PP4</value>
+  </data>
+	<data name="KnownTimeZoneValues_WestAsiaStandardTime" xml:space="preserve">
+    <value>(UTC+05:00) Ashkhabat, Tashkent</value>
+  </data>
+	<data name="KnownTimeZoneValues_ChinaStandardTime" xml:space="preserve">
+    <value>(UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi</value>
+  </data>
+	<data name="KnownTimeZoneValues_GMTStandardTime" xml:space="preserve">
+    <value>(UTC) Greenwich Mean Time: Dublin, Edinburgh, Lisbon, London</value>
+  </data>
+	<data name="KnownTimeZoneValues_WEuropeStandardTime" xml:space="preserve">
+    <value>(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna</value>
+  </data>
+	<data name="KnownTimeZoneValues_FLEStandardTime" xml:space="preserve">
+    <value>(UTC+02:00) Helsinki, Kiev, Riga, Sofia, Tallinn, Vilnius</value>
+  </data>
+	<data name="KnownTimeZoneValues_PacificSAStandardTime" xml:space="preserve">
+    <value>(UTC-04:00) Santiago</value>
+  </data>
+	<data name="KnownTimeZoneValues_SAWesternStandardTime" xml:space="preserve">
+    <value>(UTC-04:00) Georgetown, La Paz, Manaus, San Juan</value>
+  </data>
+	<data name="KnownTimeZoneValues_IranStandardTime" xml:space="preserve">
+    <value>(UTC+03:30) Tehran</value>
+  </data>
+	<data name="KnownTimeZoneValues_RussianStandardTime" xml:space="preserve">
+    <value>(UTC+03:00) Moscow, St. Petersburg, Volgograd</value>
+  </data>
+	<data name="PM1AffiliationModality_ModoC" xml:space="preserve">
+    <value>With Affiliation</value>
+  </data>
+	<data name="PM1AffiliationModality_ModoNC" xml:space="preserve">
+    <value>Without Affiliation</value>
+  </data>
+	<data name="PROTValues_CTR" xml:space="preserve">
+    <value>CTR</value>
+  </data>
+	<data name="DeviceOperationType_PLM_G" xml:space="preserve">
+    <value>Reading PLMN</value>
+  </data>
+	<data name="DeviceOperationType_PLM_S" xml:space="preserve">
+    <value>Writing PLMN</value>
+  </data>
+	<data name="PROTValues_DLMS" xml:space="preserve">
+    <value>DLMS</value>
+  </data>
+	<data name="PROFValues_Amministratore" xml:space="preserve">
+    <value>Administrator</value>
+  </data>
+	<data name="PROFValues_Manutentore" xml:space="preserve">
+    <value>Maintainer</value>
+  </data>
+	<data name="DeviceOperationType_IMS_G" xml:space="preserve">
+    <value>Reading IM Setup</value>
+  </data>
+	<data name="DeviceOperationType_IMS_S" xml:space="preserve">
+    <value>Writing IM Setup</value>
+  </data>
+	<data name="DeviceOperationType_AFW_A" xml:space="preserve">
+    <value>Start activation of loaded firmware update</value>
+  </data>
+	<data name="DeviceOperationType_AFW_G" xml:space="preserve">
+    <value>Reading outcome of activation of loaded firmware update</value>
+  </data>
+	<data name="DeviceOperationType_APN_G" xml:space="preserve">
+    <value>Reading APN</value>
+  </data>
+	<data name="DeviceOperationType_APN_S" xml:space="preserve">
+    <value>Writing APN</value>
+  </data>
+	<data name="DeviceOperationType_CHP_G" xml:space="preserve">
+    <value>Reading Physical Channel Information Plan</value>
+  </data>
+	<data name="DeviceOperationType_CHP_S" xml:space="preserve">
+    <value>Writing Physical Channel Information Plan</value>
+  </data>
+	<data name="DeviceOperationType_BTR_G" xml:space="preserve">
+    <value>Reading remaining battery</value>
+  </data>
+	<data name="DeviceOperationType_BTA_G" xml:space="preserve">
+    <value>Reading battery change authorization</value>
+  </data>
+	<data name="DeviceOperationType_BTA_S" xml:space="preserve">
+    <value>Writing battery change authorization</value>
+  </data>
+	<data name="DeviceOperationType_CAL_G" xml:space="preserve">
+    <value>Reading awakening time</value>
+  </data>
+	<data name="DeviceOperationType_CAL_S" xml:space="preserve">
+    <value>Writing awakening time</value>
+  </data>
+	<data name="DeviceOperationType_PS1_G" xml:space="preserve">
+    <value>Reading scheduler time</value>
+  </data>
+	<data name="DeviceOperationType_PS1_S" xml:space="preserve">
+    <value>Writing scheduler time</value>
+  </data>
+	<data name="DeviceOperationType_CLO_G" xml:space="preserve">
+    <value>Reading date and time</value>
+  </data>
+	<data name="DeviceOperationType_CLO_S" xml:space="preserve">
+    <value>Writing date and time</value>
+  </data>
+	<data name="DeviceOperationType_CLO_A" xml:space="preserve">
+    <value>Writing date and time</value>
+  </data>
+	<data name="DeviceOperationType_COM_G" xml:space="preserve">
+    <value>Reading result of communication test</value>
+  </data>
+	<data name="DeviceOperationType_DCO_G" xml:space="preserve">
+    <value>Reading current diagnostics</value>
+  </data>
+	<data name="DeviceOperationType_DIS_G" xml:space="preserve">
+    <value>Reading Company Code</value>
+  </data>
+	<data name="DeviceOperationType_DIS_S" xml:space="preserve">
+    <value>Writing Company Code</value>
+  </data>
+	<data name="DeviceOperationType_PTC_G" xml:space="preserve">
+    <value>Reading Plant Code</value>
+  </data>
+	<data name="DeviceOperationType_PTC_S" xml:space="preserve">
+    <value>Writing Plant Code</value>
+  </data>
+	<data name="DeviceOperationType_DST_G" xml:space="preserve">
+    <value>Reading daylight savings time enable</value>
+  </data>
+	<data name="DeviceOperationType_DST_S" xml:space="preserve">
+    <value>Writing daylight savings time enable</value>
+  </data>
+	<data name="DeviceOperationType_DSS_S" xml:space="preserve">
+    <value>Writing parameters for daylight savings time</value>
+  </data>
+	<data name="DeviceOperationType_FRC_G" xml:space="preserve">
+    <value>Reading frame counter</value>
+  </data>
+	<data name="DeviceOperationType_FWV_G" xml:space="preserve">
+    <value>Reading firmware version</value>
+  </data>
+	<data name="DeviceOperationType_GAS_G" xml:space="preserve">
+    <value>Reading start of conventional gas day</value>
+  </data>
+	<data name="DeviceOperationType_GAS_S" xml:space="preserve">
+    <value>Writing start of conventional gas day</value>
+  </data>
+	<data name="DeviceOperationType_GSM_G" xml:space="preserve">
+    <value>Reading radio signal</value>
+  </data>
+	<data name="DeviceOperationType_TXP_G" xml:space="preserve">
+    <value>Reading Transmitting Power</value>
+  </data>
+	<data name="DeviceOperationType_IFW_A" xml:space="preserve">
+    <value>Initializing firmware update</value>
+  </data>
+	<data name="DeviceOperationType_SRN_G" xml:space="preserve">
+    <value>Reading Serial number</value>
+  </data>
+	<data name="DeviceOperationType_SRC_G" xml:space="preserve">
+    <value>Reading Associated Meter Informations</value>
+  </data>
+	<data name="DeviceOperationType_SRC_S" xml:space="preserve">
+    <value>Writing Associated Meter Informations</value>
+  </data>
+	<data name="DeviceOperationType_MAE_A" xml:space="preserve">
+    <value>End of PM1 affiliation procedure</value>
+  </data>
+	<data name="DeviceOperationType_MAP_G" xml:space="preserve">
+    <value>Reading PM1 affiliation parameters</value>
+  </data>
+	<data name="DeviceOperationType_MAP_S" xml:space="preserve">
+    <value>Setting PM1 affiliation parameters</value>
+  </data>
+	<data name="DeviceOperationType_MAS_A" xml:space="preserve">
+    <value>Starting PM1 affiliation</value>
+  </data>
+	<data name="DeviceOperationType_LB1_G" xml:space="preserve">
+    <value>Reading PM1 Logbook Count</value>
+  </data>
+	<data name="DeviceOperationType_DL1_G" xml:space="preserve">
+    <value>Reading PM1 Logbook</value>
+  </data>
+	<data name="DeviceOperationType_DL1_R" xml:space="preserve">
+    <value>Reading PM1 Logbook</value>
+  </data>
+	<data name="DeviceOperationType_MRF_G" xml:space="preserve">
+    <value>Reading RF modality</value>
+  </data>
+	<data name="DeviceOperationType_MRF_A" xml:space="preserve">
+    <value>Start Switching Radio Module</value>
+  </data>
+	<data name="DeviceOperationType_MCO_A" xml:space="preserve">
+    <value>Start Switching Orphan Mode</value>
+  </data>
+	<data name="DeviceOperationType_PDR_G" xml:space="preserve">
+    <value>Reading PDR</value>
+  </data>
+	<data name="DeviceOperationType_PDR_S" xml:space="preserve">
+    <value>Writing PDR</value>
+  </data>
+	<data name="DeviceOperationType_CAS_G" xml:space="preserve">
+    <value>Reading Connect call mode</value>
+  </data>
+	<data name="DeviceOperationType_CAS_S" xml:space="preserve">
+    <value>Writing Connect call mode</value>
+  </data>
+	<data name="DeviceOperationType_PIN_G" xml:space="preserve">
+    <value>Reading PIN</value>
+  </data>
+	<data name="DeviceOperationType_PIN_S" xml:space="preserve">
+    <value>Writing PIN</value>
+  </data>
+	<data name="DeviceOperationType_PPP_G" xml:space="preserve">
+    <value>Reading APN credentials</value>
+  </data>
+	<data name="DeviceOperationType_PPP_S" xml:space="preserve">
+    <value>Writing APN credentials</value>
+  </data>
+	<data name="DeviceOperationType_RSD_A" xml:space="preserve">
+    <value>Starting diagnostics reset</value>
+  </data>
+	<data name="DeviceOperationType_RLM_A" xml:space="preserve">
+    <value>Starting metrological log reset</value>
+  </data>
+	<data name="DeviceOperationType_RLE_A" xml:space="preserve">
+    <value>Starting event log reset</value>
+  </data>
+	<data name="DeviceOperationType_SAC_G" xml:space="preserve">
+    <value>Reading remote client reference</value>
+  </data>
+	<data name="DeviceOperationType_SAC_S" xml:space="preserve">
+    <value>Writing remote client reference</value>
+  </data>
+	<data name="DeviceOperationType_DES_G" xml:space="preserve">
+    <value>Reading Call Addressees</value>
+  </data>
+	<data name="DeviceOperationType_DES_S" xml:space="preserve">
+    <value>Writing Call Addressees</value>
+  </data>
+	<data name="DeviceOperationType_SCN_A" xml:space="preserve">
+    <value>Switching state from NOT CONFIGURED to NORMAL</value>
+  </data>
+	<data name="DeviceOperationType_SMN_A" xml:space="preserve">
+    <value>Switching state from MAINTENANCE to NORMAL</value>
+  </data>
+	<data name="DeviceOperationType_SNM_A" xml:space="preserve">
+    <value>Switching state from NORMAL to MAINTENANCE</value>
+  </data>
+	<data name="DeviceOperationType_SNN_A" xml:space="preserve">
+    <value>Switching state from NORMAL to NOT CONFIGURED</value>
+  </data>
+	<data name="DeviceOperationType_SMC_A" xml:space="preserve">
+    <value>Switching state from NOT CONFIGURED to MAINTENANCE</value>
+  </data>
+	<data name="DeviceOperationType_HMS_A" xml:space="preserve">
+    <value>Substitution state activation</value>
+  </data>
+	<data name="DeviceOperationType_STA_G" xml:space="preserve">
+    <value>Reading device state</value>
+  </data>
+	<data name="DeviceOperationType_TCO_A" xml:space="preserve">
+    <value>Starting communication test</value>
+  </data>
+	<data name="DeviceOperationType_TCO_S" xml:space="preserve">
+    <value>Writing communication test parameters</value>
+  </data>
+	<data name="DeviceOperationType_TVA_G" xml:space="preserve">
+    <value>Reading volumes totalizer in error</value>
+  </data>
+	<data name="DeviceOperationType_TVB_G" xml:space="preserve">
+    <value>Reading adjusted volumes totalizer</value>
+  </data>
+	<data name="DeviceOperationType_TVM_G" xml:space="preserve">
+    <value>Reading measured volumes totalizer</value>
+  </data>
+	<data name="DeviceOperationType_TVM_S" xml:space="preserve">
+    <value>Writing measured volumes totalizer</value>
+  </data>
+	<data name="DeviceOperationType_TVB_S" xml:space="preserve">
+    <value>Writing converted volumes totalizer</value>
+  </data>
+	<data name="DeviceOperationType_TZO_G" xml:space="preserve">
+    <value>Reading time zone</value>
+  </data>
+	<data name="DeviceOperationType_TZO_S" xml:space="preserve">
+    <value>Writing time zone</value>
+  </data>
+	<data name="DeviceOperationType_UFW_A" xml:space="preserve">
+    <value>Firmware update</value>
+  </data>
+	<data name="DeviceOperationType_UFW_G" xml:space="preserve">
+    <value>Reading habilitation to firmware update</value>
+  </data>
+	<data name="DeviceOperationType_VFW_A" xml:space="preserve">
+    <value>Starting loaded firmware update validation</value>
+  </data>
+	<data name="DeviceOperationType_PSH_A" xml:space="preserve">
+    <value>Starting PM1 push data</value>
+  </data>
+	<data name="DeviceOperationType_PGV_S" xml:space="preserve">
+    <value>Writing Configuration valve</value>
+  </data>
+	<data name="DeviceOperationType_PGV_G" xml:space="preserve">
+    <value>Reading Configuration valve</value>
+  </data>
+	<data name="DeviceOperationType_SGC_S" xml:space="preserve">
+    <value>Writing threshold for the number of days without Communication</value>
+  </data>
+	<data name="DeviceOperationType_SGC_G" xml:space="preserve">
+    <value>Reading threshold for the number of days without Communication</value>
+  </data>
+	<data name="DeviceOperationType_TAT_G" xml:space="preserve">
+    <value>Threshold for fraud attempts</value>
+  </data>
+	<data name="DeviceOperationType_VEP_S" xml:space="preserve">
+    <value>Write Enable valve</value>
+  </data>
+	<data name="DeviceOperationType_VEP_G" xml:space="preserve">
+    <value>Reading Enable valve</value>
+  </data>
+	<data name="DeviceOperationType_SVL_G" xml:space="preserve">
+    <value>Reading valve output state</value>
+  </data>
+	<data name="DeviceOperationType_SVL_A" xml:space="preserve">
+    <value>Start Closing Valve</value>
+  </data>
+	<data name="DeviceOperationType_CSV_A" xml:space="preserve">
+    <value>Switching Valve</value>
+  </data>
+	<data name="DeviceOperationType_CSV_S" xml:space="preserve">
+    <value>Switching Valve</value>
+  </data>
+	<data name="DeviceOperationType_CVL_G" xml:space="preserve">
+    <value>Reading valve control state</value>
+  </data>
+	<data name="DeviceOperationType_CVL_A" xml:space="preserve">
+    <value>Enabling valve reconnection</value>
+  </data>
+	<data name="DeviceOperationType_VCC_G" xml:space="preserve">
+    <value>Reading Valve Closing Cause</value>
+  </data>
+	<data name="DeviceOperationType_LTP_S" xml:space="preserve">
+    <value>Writing Leak Test Parameters</value>
+  </data>
+	<data name="DeviceOperationType_LTP_G" xml:space="preserve">
+    <value>Reading Leak Test Parameters</value>
+  </data>
+	<data name="DeviceOperationType_FWH_G" xml:space="preserve">
+    <value>Reading Firmware Version H</value>
+  </data>
+	<data name="DeviceOperationType_FWL_G" xml:space="preserve">
+    <value>Reading Firmware Version L</value>
+  </data>
+	<data name="DeviceOperationType_S1T_G" xml:space="preserve">
+    <value>Reading Sensor 1 Type</value>
+  </data>
+	<data name="DeviceOperationType_S1V_G" xml:space="preserve">
+    <value>Reading Sensor 1</value>
+  </data>
+	<data name="DeviceOperationType_S1S_G" xml:space="preserve">
+    <value>Reading Sensor 1 Alarm Status</value>
+  </data>
+	<data name="DeviceOperationType_S2T_G" xml:space="preserve">
+    <value>Reading Sensor 2 Type</value>
+  </data>
+	<data name="DeviceOperationType_S2V_G" xml:space="preserve">
+    <value>Reading Sensor 2</value>
+  </data>
+	<data name="DeviceOperationType_S2S_G" xml:space="preserve">
+    <value>Reading Sensor 2 Alarm Status</value>
+  </data>
+	<data name="DeviceOperationType_LGS_G" xml:space="preserve">
+    <value>Reading Log Status</value>
+  </data>
+	<data name="DeviceOperationType_DIV_G" xml:space="preserve">
+    <value>Reading Digital Input Value</value>
+  </data>
+	<data name="DeviceOperationType_BRE_G" xml:space="preserve">
+    <value>Reading EVCD Battery</value>
+  </data>
+	<data name="DeviceOperationType_BRM_G" xml:space="preserve">
+    <value>Reading Modem Battery</value>
+  </data>
+	<data name="DeviceOperationType_AL1_G" xml:space="preserve">
+    <value>Reading Alarm 1 Threshold</value>
+  </data>
+	<data name="DeviceOperationType_AL1_S" xml:space="preserve">
+    <value>Writing Alarm 1 Threshold</value>
+  </data>
+	<data name="DeviceOperationType_AL2_G" xml:space="preserve">
+    <value>Reading Alarm 2 Threshold</value>
+  </data>
+	<data name="DeviceOperationType_AL2_S" xml:space="preserve">
+    <value>Writing Alarm 2 Threshold</value>
+  </data>
+	<data name="DeviceOperationType_RCS_G" xml:space="preserve">
+    <value>Reading Call Strategy</value>
+  </data>
+	<data name="DeviceOperationType_RCS_S" xml:space="preserve">
+    <value>Writing Call Strategy</value>
+  </data>
+	<data name="DeviceOperationType_LT1_G" xml:space="preserve">
+    <value>Reading Sensor 1 Low Threshold</value>
+  </data>
+	<data name="DeviceOperationType_LT1_S" xml:space="preserve">
+    <value>Writing Sensor 1 Low Threshold</value>
+  </data>
+	<data name="DeviceOperationType_UT1_G" xml:space="preserve">
+    <value>Reading Sensor 1 High Threshold</value>
+  </data>
+	<data name="DeviceOperationType_UT1_S" xml:space="preserve">
+    <value>Writing Sensor 1 High Threshold</value>
+  </data>
+	<data name="DeviceOperationType_LT2_G" xml:space="preserve">
+    <value>Reading Sensor 2 Low Threshold</value>
+  </data>
+	<data name="DeviceOperationType_LT2_S" xml:space="preserve">
+    <value>Writing Sensor 2 Low Threshold</value>
+  </data>
+	<data name="DeviceOperationType_UT2_G" xml:space="preserve">
+    <value>Reading Sensor 2 High Threshold</value>
+  </data>
+	<data name="DeviceOperationType_UT2_S" xml:space="preserve">
+    <value>Writing Sensor 2 High Threshold</value>
+  </data>
+	<data name="DeviceOperationType_C1S_S" xml:space="preserve">
+    <value>Writing Settings for Pu and Pd Logging</value>
+  </data>
+	<data name="DeviceOperationType_C1E_G" xml:space="preserve">
+    <value>Checking logging is active</value>
+  </data>
+	<data name="DeviceOperationType_C1E_S" xml:space="preserve">
+    <value>Start Logging</value>
+  </data>
+	<data name="DeviceOperationType_ICC_G" xml:space="preserve">
+    <value>Reading ICCID</value>
+  </data>
+	<data name="DeviceOperationType_ICC_S" xml:space="preserve">
+    <value>Writing ICCID</value>
+  </data>
+	<data name="DeviceOperationType_RPL_A" xml:space="preserve">
+    <value>Reset of PM1 Logbook</value>
+  </data>
+	<data name="DeviceOperationType_FBT_T" xml:space="preserve">
+    <value>Firmware update</value>
+  </data>
+	<data name="DeviceOperationType_NED_G" xml:space="preserve">
+    <value>Reading not enrolled detected meters count</value>
+  </data>
+	<data name="DeviceOperationType_NED_R" xml:space="preserve">
+    <value>Reading not enrolled detected meters</value>
+  </data>
+	<data name="DeviceOperationType_RNE_A" xml:space="preserve">
+    <value>Reset not enrolled detected meter list</value>
+  </data>
+	<data name="DeviceOperationType_EDL_G" xml:space="preserve">
+    <value>Reading enrolled detected meters count</value>
+  </data>
+	<data name="DeviceOperationType_EDL_R" xml:space="preserve">
+    <value>Downloading enrolled detected meters</value>
+  </data>
+	<data name="DeviceOperationType_RED_A" xml:space="preserve">
+    <value>Reset enrolled detected meters list</value>
+  </data>
+	<data name="DeviceOperationType_WHL_G" xml:space="preserve">
+    <value>Reading White List meters count</value>
+  </data>
+	<data name="DeviceOperationType_WHL_R" xml:space="preserve">
+    <value>Downloading White List meters</value>
+  </data>
+	<data name="DeviceOperationType_RWH_A" xml:space="preserve">
+    <value>Reset White list</value>
+  </data>
+	<data name="DeviceOperationType_BLL_G" xml:space="preserve">
+    <value>Reading Black List meters count</value>
+  </data>
+	<data name="DeviceOperationType_BLL_R" xml:space="preserve">
+    <value>Downloading Black List</value>
+  </data>
+	<data name="DeviceOperationType_RBL_A" xml:space="preserve">
+    <value>Start resetting Black List</value>
+  </data>
+	<data name="DeviceOperationResult_Successful" xml:space="preserve">
+    <value>Operation success</value>
+  </data>
+	<data name="DeviceOperationResult_Unsuccessful" xml:space="preserve">
+    <value>Operation failed</value>
+  </data>
+	<data name="DeviceOperationResult_Unapplicable" xml:space="preserve">
+    <value>Unapplicable operation</value>
+  </data>
+	<data name="DeviceOperationSkippedBecauseNotNecessary" xml:space="preserve">
+    <value>Operation not performed because the value was already present in the device</value>
+  </data>
+	<data name="DeviceOperationSkippedBecauseNotApplicable" xml:space="preserve">
+    <value>Operation not performed because not applicable</value>
+  </data>
+	<data name="FileTypes_AllFiles_FileDialogFilter" xml:space="preserve">
+    <value>All Files (*.*)|*.*</value>
+  </data>
+	<data name="FileTypes_DOC_FileDialogFilter" xml:space="preserve">
+    <value>Word Files (*.doc; *.docx)|*.doc; *.docx</value>
+  </data>
+	<data name="FileTypes_FileDialogFilter" xml:space="preserve">
+    <value>Sound Files (*.wav;*.3gpp)|*.wav;*.3gpp</value>
+  </data>
+	<data name="FileTypes_JPG_FileDialogFilter" xml:space="preserve">
+    <value>Image Files(*.bmp;*.jpg;*.jpeg;*.gif;*.png;*.tiff;*.wmf)|*.bmp;*.jpg;*.jpeg;*.gif;*.png;*.tiff;*.wmf</value>
+  </data>
+	<data name="FileTypes_PDF_FileDialogFilter" xml:space="preserve">
+    <value>PDF Files (*.pdf)|*.pdf</value>
+  </data>
+	<data name="FileTypes_TXT_FileDialogFilter" xml:space="preserve">
+    <value>Plain Text Files (*.txt)|*.txt</value>
+  </data>
+	<data name="FileTypes_WMV_FileDialogFilter" xml:space="preserve">
+    <value>Video Files (*.wmv)|*.wmv</value>
+  </data>
+	<data name="FileTypes_XLS_FileDialogFilter" xml:space="preserve">
+    <value>Excel Files (*.xls; *.xlsx)|*.xls; *.xlsx</value>
+  </data>
+	<data name="FileTypes_XML_FileDialogFilter" xml:space="preserve">
+    <value>XML Files (*.xml; *.xaml; *.xslt)|*.xml; *.xaml; *.xslt</value>
+  </data>
+	<data name="FileTypes_WAV_FileDialogFilter" xml:space="preserve">
+    <value>Sound Files (*.wav;*.3gpp;*.3gp)|*.wav;*.3gpp;*.3gp</value>
+  </data>
+	<data name="FileTypes_EXE_FileDialogFilter" xml:space="preserve">
+    <value>Executables Files (*.exe)|*.exe</value>
+  </data>
+	<data name="PhysicalChannelBaudRates_BaudRate2400" xml:space="preserve">
+    <value>2400 Bps</value>
+  </data>
+	<data name="PhysicalChannelBaudRates_BaudRate2400Or4800" xml:space="preserve">
+    <value>2400 or 4800 Bps</value>
+  </data>
+	<data name="PhysicalChannelBaudRates_BaudRate4800" xml:space="preserve">
+    <value>4800 Bps</value>
+  </data>
+	<data name="PhysicalChannelBaudRates_Disabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+	<data name="DeviceAssociationType_Management" xml:space="preserve">
+    <value>Management</value>
+  </data>
+	<data name="DeviceAssociationType_InstallerMaintainer" xml:space="preserve">
+    <value>Installer/Maintainer</value>
+  </data>
+	<data name="FirmwareOperations_FullUpgrade" xml:space="preserve">
+    <value>Full upgrade</value>
+  </data>
+	<data name="FirmwareOperations_RecoverLastUpgrade" xml:space="preserve">
+    <value>Recover last upgrade</value>
+  </data>
+	<data name="DeviceAssociationType_Public" xml:space="preserve">
+    <value>Public</value>
+  </data>
+	<data name="DeviceOperationType_DLE_R" xml:space="preserve">
+    <value>Download Events</value>
+  </data>
+	<data name="DeviceOperationType_DLM_R" xml:space="preserve">
+    <value>Download Metrological Events</value>
+  </data>
+	<data name="DeviceOperationType_DLP_G" xml:space="preserve">
+    <value>Reading daily load entries count</value>
+  </data>
+	<data name="DeviceOperationType_DLP_R" xml:space="preserve">
+    <value>Downloading daily load entries</value>
+  </data>
+	<data name="DeviceOperationType_LBE_G" xml:space="preserve">
+    <value>Reading Logbook entries count</value>
+  </data>
+	<data name="DeviceOperationType_LEC_G" xml:space="preserve">
+    <value>Reading event logbook counter</value>
+  </data>
+	<data name="DeviceOperationType_LMC_G" xml:space="preserve">
+    <value>Reading metrological event logbook counter</value>
+  </data>
+	<data name="DeviceOperationType_LBM_G" xml:space="preserve">
+    <value>Reading metrological log entries count</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_1" xml:space="preserve">
+    <value>Device reset</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_10" xml:space="preserve">
+    <value>Clock synchronization failed</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_100" xml:space="preserve">
+    <value>Firmware update: activation successful</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_101" xml:space="preserve">
+    <value>Firmware update: activation failed</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_102" xml:space="preserve">
+    <value>Valve closed due to loss</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_103" xml:space="preserve">
+    <value>Valve closed due to removed battery</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_104" xml:space="preserve">
+    <value>Valve closed due to a low value</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_105" xml:space="preserve">
+    <value>Valve closed due to a measure system fault</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_106" xml:space="preserve">
+    <value>Invalid valve password</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_107" xml:space="preserve">
+    <value>Valve closed due to any communication for a configurable time</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_108" xml:space="preserve">
+    <value>New valve password scheduled</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_109" xml:space="preserve">
+    <value>Valve ready for connection due to valid password</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_11" xml:space="preserve">
+    <value>Non metrological clock synchronization</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_110" xml:space="preserve">
+    <value>Valve ready for connection due to successful communication</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_111" xml:space="preserve">
+    <value>Valve: start of reconnection window</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_112" xml:space="preserve">
+    <value>Valve: end of reconnection window</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_113" xml:space="preserve">
+    <value>Valve closed, but there are leakages</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_114" xml:space="preserve">
+    <value>Valve: unable to open or to close</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_115" xml:space="preserve">
+    <value>Disconnection of one or more physical modules</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_116" xml:space="preserve">
+    <value>Extern application of interfering field: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_117" xml:space="preserve">
+    <value>Extern application of interfering field: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_118" xml:space="preserve">
+    <value>Access to the electronic part</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_119" xml:space="preserve">
+    <value>Decryption: error</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_12" xml:space="preserve">
+    <value>Clock synchronization</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_120" xml:space="preserve">
+    <value>Authentication: error</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_121" xml:space="preserve">
+    <value>Not authorized access</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_122" xml:space="preserve">
+    <value>Cryptographic keys programming</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_123" xml:space="preserve">
+    <value>Cryptographic keys activation</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_124" xml:space="preserve">
+    <value>Unauthorized battery removal</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_125" xml:space="preserve">
+    <value>Database Reset</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_126" xml:space="preserve">
+    <value>Database Reset after firmware update</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_127" xml:space="preserve">
+    <value>Corrupted database</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_128" xml:space="preserve">
+    <value>Master key updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_129" xml:space="preserve">
+    <value>Management client key (KEYC) updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_13" xml:space="preserve">
+    <value>Local communication session: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_130" xml:space="preserve">
+    <value>Installer/Maintainer key (KEYT) updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_131" xml:space="preserve">
+    <value>Guarantor authority client key (KEYS) updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_132" xml:space="preserve">
+    <value>Gateway client key (KEYN) updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_133" xml:space="preserve">
+    <value>Broadcasting client key (KEYM) updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_134" xml:space="preserve">
+    <value>PM1 Power Level: increased</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_135" xml:space="preserve">
+    <value>PM1 Power Level: decreased</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_136" xml:space="preserve">
+    <value>PM1 Power Level: maximum reached</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_137" xml:space="preserve">
+    <value>PM1 Power Level: minimum reached</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_138" xml:space="preserve">
+    <value>PM1 Channel: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_139" xml:space="preserve">
+    <value>PM1 Active mode: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_14" xml:space="preserve">
+    <value>Local communication session: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_140" xml:space="preserve">
+    <value>PM1 Active mode: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_141" xml:space="preserve">
+    <value>PM1 Orphaned mode: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_142" xml:space="preserve">
+    <value>PM1 Orphaned mode: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_144" xml:space="preserve">
+    <value>PM1: PIB updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_145" xml:space="preserve">
+    <value>PM1: MIB updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_146" xml:space="preserve">
+    <value>PM1: Synchronous access modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_147" xml:space="preserve">
+    <value>PM1: Synchronous period modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_148" xml:space="preserve">
+    <value>PM1: Maintenance window modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_149" xml:space="preserve">
+    <value>PM1: Orphaned mode: threshold modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_15" xml:space="preserve">
+    <value>Metrological parameter configuration</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_150" xml:space="preserve">
+    <value>PM1: affiliation parameters modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_151" xml:space="preserve">
+    <value>Secondary address RF Module modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_152" xml:space="preserve">
+    <value>Valve: PGV configuration modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_153" xml:space="preserve">
+    <value>Start of conventional gas day updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_154" xml:space="preserve">
+    <value>Billing period updated</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_155" xml:space="preserve">
+    <value>Push Scheduler 1: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_156" xml:space="preserve">
+    <value>Push Setup 1: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_157" xml:space="preserve">
+    <value>Push Scheduler 2: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_158" xml:space="preserve">
+    <value>Push Setup 2: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_159" xml:space="preserve">
+    <value>Push Scheduler 3: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_16" xml:space="preserve">
+    <value>Non metrologic configuration parameter</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_160" xml:space="preserve">
+    <value>Push Setup 3: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_161" xml:space="preserve">
+    <value>Push Scheduler 4: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_162" xml:space="preserve">
+    <value>Push Setup 4: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_163" xml:space="preserve">
+    <value>Installer/Maintainer: user modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_164" xml:space="preserve">
+    <value>Installer/Maintainer: activation</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_165" xml:space="preserve">
+    <value>Frame Counter threshold: modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_166" xml:space="preserve">
+    <value>Clock parameters modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_167" xml:space="preserve">
+    <value>Synchronization algorithm modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_168" xml:space="preserve">
+    <value>Measure point identifier (PDR) modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_169" xml:space="preserve">
+    <value>Base temperature modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_17" xml:space="preserve">
+    <value>Configuration: programming session start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_170" xml:space="preserve">
+    <value>Replacement temperature modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_171" xml:space="preserve">
+    <value>Remote connection: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_172" xml:space="preserve">
+    <value>Remote connection: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_173" xml:space="preserve">
+    <value>Remote connection: timeout</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_174" xml:space="preserve">
+    <value>Maintenance window: hardware failure</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_175" xml:space="preserve">
+    <value>Maintenance window: software failure</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_176" xml:space="preserve">
+    <value>Maintenance window: activation</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_177" xml:space="preserve">
+    <value>Maintenance window: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_178" xml:space="preserve">
+    <value>Manual activation of the remote connection</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_179" xml:space="preserve">
+    <value>Valve closed due to maximum fraud attempts reached</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_18" xml:space="preserve">
+    <value>Configuration: closing programming session succeeded</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_180" xml:space="preserve">
+    <value>Valve closed due to too much time for battery substitution</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_181" xml:space="preserve">
+    <value>Installation/Maintenance Technician association disabled (Global Script id=5)</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_19" xml:space="preserve">
+    <value>Configuration: closing programming session failed</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_2" xml:space="preserve">
+    <value>Reset metrological event log</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_20" xml:space="preserve">
+    <value>Measure algorithm error: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_21" xml:space="preserve">
+    <value>Measure algorithm error: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_22" xml:space="preserve">
+    <value>General device failure: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_23" xml:space="preserve">
+    <value>General device failure: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_24" xml:space="preserve">
+    <value>No useful value for differential pressure: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_25" xml:space="preserve">
+    <value>No useful value for differential pressure: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_26" xml:space="preserve">
+    <value>Metrological logbook full</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_27" xml:space="preserve">
+    <value>Metrological logbook full ≥ 90%</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_28" xml:space="preserve">
+    <value>Unit measure and extern conversion error: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_29" xml:space="preserve">
+    <value>Unit measure and extern conversion error: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_3" xml:space="preserve">
+    <value>Reset event log</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_30" xml:space="preserve">
+    <value>Valve closed due to a remote/local command</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_31" xml:space="preserve">
+    <value>Valve opened</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_32" xml:space="preserve">
+    <value>Gas conversion factor above the maximum threshold: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_33" xml:space="preserve">
+    <value>Gas conversion factor above the maximum threshold: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_34" xml:space="preserve">
+    <value>Gas conversion factor below the minimum threshold: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_35" xml:space="preserve">
+    <value>Gas conversion factor below the minimum threshold: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_36" xml:space="preserve">
+    <value>Gas flow below the minimum threshold (cut-off): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_37" xml:space="preserve">
+    <value>Gas flow below the minimum threshold  (cut-off): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_38" xml:space="preserve">
+    <value>Gas flow above the maximum threshold (Qmax): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_39" xml:space="preserve">
+    <value>Gas flow above the maximum threshold (Qmax): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_4" xml:space="preserve">
+    <value>Auxiliary input #N transition from off to on</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_40" xml:space="preserve">
+    <value>Flow greater than the maximum value allowed (out of work range): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_41" xml:space="preserve">
+    <value>Flow greater than the maximum value allowed (out of work range): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_42" xml:space="preserve">
+    <value>Reverse gas flow: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_43" xml:space="preserve">
+    <value>Reverse gas flow: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_44" xml:space="preserve">
+    <value>Gas pressure application limit above the maximum threshold value: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_45" xml:space="preserve">
+    <value>Gas pressure application limit above the maximum threshold value: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_46" xml:space="preserve">
+    <value>Gas pressure application limit below the minimum threshold value: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_47" xml:space="preserve">
+    <value>Gas pressure application limit below the minimum threshold value: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_48" xml:space="preserve">
+    <value>Gas pressure above the maximum physical value allowed (out of physical range): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_49" xml:space="preserve">
+    <value>Gas pressure above the maximum physical value allowed (out of physical range): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_5" xml:space="preserve">
+    <value>Auxiliary input #N transition from on to off</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_50" xml:space="preserve">
+    <value>Gas pressure below the minimum physical value allowed (out of physical range): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_51" xml:space="preserve">
+    <value>Gas pressure below the minimum physical value allowed (out of physical range): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_52" xml:space="preserve">
+    <value>Pressure failure: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_53" xml:space="preserve">
+    <value>Pressure failure: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_54" xml:space="preserve">
+    <value>Gas temperature application limit above the maximum threshold value: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_55" xml:space="preserve">
+    <value>Gas temperature application limit above the maximum threshold value: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_56" xml:space="preserve">
+    <value>Gas temperature application limit below the minimum threshold value: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_57" xml:space="preserve">
+    <value>Gas temperature application limit below the minimum threshold value: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_58" xml:space="preserve">
+    <value>Gas temperature above the maximum physical value allowed (out of physical range): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_59" xml:space="preserve">
+    <value>Gas temperature above the maximum physical value allowed (out of physical range): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_6" xml:space="preserve">
+    <value>Auxiliary input cables integrity detection #N transition from off to on</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_60" xml:space="preserve">
+    <value>Gas temperature below the minimum physical value allowed (out of physical range): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_61" xml:space="preserve">
+    <value>Gas temperature below the minimum physical value allowed (out of physical range): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_62" xml:space="preserve">
+    <value>Temperature failure: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_63" xml:space="preserve">
+    <value>Temperature failure: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_64" xml:space="preserve">
+    <value>Gas chromatograph failure: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_65" xml:space="preserve">
+    <value>Gas chromatograph failure: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_66" xml:space="preserve">
+    <value>Memory failure</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_67" xml:space="preserve">
+    <value>UNI/TS device status modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_68" xml:space="preserve">
+    <value>Password modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_69" xml:space="preserve">
+    <value>Default password restored</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_7" xml:space="preserve">
+    <value>Auxiliary input cables integrity detection #N transition from on to off</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_70" xml:space="preserve">
+    <value>Power supply – critical lack: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_71" xml:space="preserve">
+    <value>Power supply - critical lack: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_72" xml:space="preserve">
+    <value>Power supply – Primary supply lack: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_73" xml:space="preserve">
+    <value>Power supply – Primary supply lack: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_74" xml:space="preserve">
+    <value>Power supply – Battery level &lt; 10%: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_75" xml:space="preserve">
+    <value>Power supply – Battery level &lt; 10%: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_76" xml:space="preserve">
+    <value>Power supply – CA Power failure(out of range) for more than 30 min: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_77" xml:space="preserve">
+    <value>Power supply – CA Power failure(out of range) for more than 30 min: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_78" xml:space="preserve">
+    <value>Primary meter failure: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_79" xml:space="preserve">
+    <value>Primary meter failure: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_8" xml:space="preserve">
+    <value>New tariff plan activation</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_80" xml:space="preserve">
+    <value>Fraud attempt detected: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_81" xml:space="preserve">
+    <value>Fraud attempt detected: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_82" xml:space="preserve">
+    <value>Print error: start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_83" xml:space="preserve">
+    <value>Print error: end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_84" xml:space="preserve">
+    <value>Remote communication module failure</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_85" xml:space="preserve">
+    <value>Critical software error</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_86" xml:space="preserve">
+    <value>DST (daylight savings): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_87" xml:space="preserve">
+    <value>DST (daylight savings): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_88" xml:space="preserve">
+    <value>General error (push): start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_89" xml:space="preserve">
+    <value>General error (push): end</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_9" xml:space="preserve">
+    <value>New tariff plan programmed</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_90" xml:space="preserve">
+    <value>Closing billing period - periodic</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_91" xml:space="preserve">
+    <value>Closing billing period – tariff plan modified</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_92" xml:space="preserve">
+    <value>Closing billing period – local sporadic request</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_93" xml:space="preserve">
+    <value>Closing billing period – remote sporadic request</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_94" xml:space="preserve">
+    <value>Battery level above the critical value</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_95" xml:space="preserve">
+    <value>Battery level below the critical value</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_96" xml:space="preserve">
+    <value>New firmware update started</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_97" xml:space="preserve">
+    <value>New firmware activation date set</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_98" xml:space="preserve">
+    <value>Firmware update: verification OK</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_EventCode_99" xml:space="preserve">
+    <value>Firmware update: verification failed</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Diagn" xml:space="preserve">
+    <value>Diagnostics</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Diagn_Unit" xml:space="preserve">
+    <value>bit (32)</value>
+  </data>
+	<data name="MiniDLLogParametersValues_G2" xml:space="preserve">
+    <value>Pressure / Temperature</value>
+  </data>
+	<data name="MiniDLLogParametersValues_G2_Unit" xml:space="preserve">
+    <value>bar gauge / kelvin</value>
+  </data>
+	<data name="MiniDLLogParametersValues_G1" xml:space="preserve">
+    <value>Pressure</value>
+  </data>
+	<data name="MiniDLLogParametersValues_G1_Unit" xml:space="preserve">
+    <value>bar gauge</value>
+  </data>
+	<data name="MiniDLLogParametersValues_TFSmaxG1" xml:space="preserve">
+    <value>Time over max threshold Sensor 1</value>
+  </data>
+	<data name="MiniDLLogParametersValues_TFSmaxG1_Unit" xml:space="preserve">
+    <value>sec</value>
+  </data>
+	<data name="MiniDLLogParametersValues_TFSmaxG2" xml:space="preserve">
+    <value>Time over max threshold sensor 2</value>
+  </data>
+	<data name="MiniDLLogParametersValues_TFSmaxG2_Unit" xml:space="preserve">
+    <value>sec</value>
+  </data>
+	<data name="MiniDLLogParametersValues_TFSminG1" xml:space="preserve">
+    <value>Time over min threshold sensor 1</value>
+  </data>
+	<data name="MiniDLLogParametersValues_TFSminG1_Unit" xml:space="preserve">
+    <value>sec</value>
+  </data>
+	<data name="MiniDLLogParametersValues_TFSminG2" xml:space="preserve">
+    <value>Time over min threshold sensor 2</value>
+  </data>
+	<data name="MiniDLLogParametersValues_TFSminG2_Unit" xml:space="preserve">
+    <value>sec</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Undefined" xml:space="preserve">
+    <value>Undefined</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Undefined_Unit" xml:space="preserve">
+    <value>Undefined</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vb" xml:space="preserve">
+    <value>Vb totalizer</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vb_Unit" xml:space="preserve">
+    <value>m3</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vm" xml:space="preserve">
+    <value>Vm totalizer</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vme" xml:space="preserve">
+    <value>Vme totalizer</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vme_Unit" xml:space="preserve">
+    <value>m3</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vm_Unit" xml:space="preserve">
+    <value>m3</value>
+  </data>
+	<data name="DeviceOperationType_LS3_R" xml:space="preserve">
+    <value>Download Log 1</value>
+  </data>
+	<data name="DeviceOperationType_LS4_R" xml:space="preserve">
+    <value>Download Log 2</value>
+  </data>
+	<data name="DeviceOperationType_LS5_R" xml:space="preserve">
+    <value>Download Log 3</value>
+  </data>
+	<data name="DeviceModelNames_DIGICOM_GATEWAY" xml:space="preserve">
+    <value>DIGICOM GATEWAY</value>
+  </data>
+	<data name="DeviceModelNames_FIORENTINI_EXPLORER_MINIDL" xml:space="preserve">
+    <value>FIORENTINI EXPLORER MINI-DL</value>
+  </data>
+	<data name="DeviceModelNames_FIORENTINI_EXPLORER_MINIEVCD" xml:space="preserve">
+    <value>FIORENTINI EXPLORER MINI-EVCD</value>
+  </data>
+	<data name="DeviceModelNames_LANDISGYR_169" xml:space="preserve">
+    <value>LANDIS+GYR G450</value>
+  </data>
+	<data name="DeviceModelNames_SAMGAS_RSE_169" xml:space="preserve">
+    <value>FIORENTINI RSE 169</value>
+  </data>
+	<data name="DeviceModelNames_SAMGAS_RSE_GSM" xml:space="preserve">
+    <value>FIORENTINI RSE GSM</value>
+  </data>
+	<data name="DeviceModelNames_TEXNOPARK_RSE_GSM" xml:space="preserve">
+    <value>TEXNOPARK RSE GSM</value>
+  </data>
+	<data name="DeviceModelNames_FIORENTINI_HME_GSM" xml:space="preserve">
+    <value>FIORENTINI HM-E</value>
+  </data>
+	<data name="DeviceModelNames_SAMGAS_RSE_NBIOT" xml:space="preserve">
+    <value>FIORENTINI RSE NBIOT</value>
+  </data>
+	<data name="DeviceModelNames_ITRON_GALLUS_CELL" xml:space="preserve">
+    <value>ITRON GALLUS CELL</value>
+  </data>
+	<data name="DeviceModelNames_ITRON_RF1_SVG" xml:space="preserve">
+    <value>ITRON RF1 sV G</value>
+  </data>
+	<data name="DeviceModelNames_TERRANOVA_169" xml:space="preserve">
+    <value>TNV Device 169</value>
+  </data>
+	<data name="DeviceModelNames_TERRANOVA_GATEWAY" xml:space="preserve">
+    <value>TNV Device GATEWAY</value>
+  </data>
+	<data name="DeviceModelNames_TECNOSYSTEM_DRONE_KOMPACT" xml:space="preserve">
+    <value>TECNOSYSTEM DRONE KOMPACT</value>
+  </data>
+	<data name="DeviceModelNames_TECNOSYSTEM_NEXT" xml:space="preserve">
+    <value>TECNOSYSTEM NEXT</value>
+  </data>
+	<data name="DeviceModelNames_UNDEFINED" xml:space="preserve">
+    <value>UNDEFINED</value>
+  </data>
+	<data name="MiniDLAddressTypes_Disable" xml:space="preserve">
+    <value>Disable</value>
+  </data>
+	<data name="MiniDLAddressTypes_SMS" xml:space="preserve">
+    <value>SMS</value>
+  </data>
+	<data name="MiniDLAddressTypes_TCP" xml:space="preserve">
+    <value>TCP</value>
+  </data>
+	<data name="MiniDLAlarmTypes_Disable" xml:space="preserve">
+    <value>Disable</value>
+  </data>
+	<data name="MiniDLAlarmTypes_Event" xml:space="preserve">
+    <value>Event</value>
+  </data>
+	<data name="MiniDLAlarmTypes_Event_Alarm" xml:space="preserve">
+    <value>Event Alarm</value>
+  </data>
+	<data name="EMiniDLRetryStrategies_Alternate" xml:space="preserve">
+    <value>Alternate</value>
+  </data>
+	<data name="EMiniDLRetryStrategies_Sequential" xml:space="preserve">
+    <value>Sequential</value>
+  </data>
+	<data name="CommunicationTypes_GPRS" xml:space="preserve">
+    <value>GPRS</value>
+  </data>
+	<data name="CommunicationTypes_GSM" xml:space="preserve">
+    <value>GSM</value>
+  </data>
+	<data name="CommunicationTypes_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+	<data name="DeviceModelNames_FIORENTINI_EXPLORER_PLUS" xml:space="preserve">
+    <value>FIORENTINI EXPLORER PLUS</value>
+  </data>
+	<data name="DeviceModelNames_TECNOSYSTEM_CUBO" xml:space="preserve">
+    <value>TECNOSYSTEM CUBO</value>
+  </data>
+	<data name="DeviceModelNames_FIORENTINI_HM" xml:space="preserve">
+    <value>FIORENTINI HM</value>
+  </data>
+	<data name="DeviceModelNames_METERITALIA_ECOR4" xml:space="preserve">
+    <value>METER ITALIA ECOR 4</value>
+  </data>
+	<data name="DeviceModelNames_ELGAS_PICO_ELCOR_G16" xml:space="preserve">
+    <value>ELGAS PICOELCOR</value>
+  </data>
+	<data name="DeviceModelNames_CPL_CONCORDIA_F4" xml:space="preserve">
+    <value>CPL CONCORDIA F4</value>
+  </data>
+	<data name="DeviceModelNames_FAST_GENIUS" xml:space="preserve">
+    <value>FAST GENIUS</value>
+  </data>
+	<data name="DeviceModelNames_CPL_CONCORDIA_EGX" xml:space="preserve">
+    <value>CPL CONCORDIA E-GX</value>
+  </data>
+	<data name="DeviceModelNames_METERITALIA_ECOR3" xml:space="preserve">
+    <value>METER ITALIA ECOR 3</value>
+  </data>
+	<data name="DeviceModelNames_METERITALIA_ECOR3_9600" xml:space="preserve">
+    <value>CPL ECOR3 (9600 Bd)</value>
+  </data>
+	<data name="DeviceModelNames_METERITALIA_ECOR3_19200" xml:space="preserve">
+    <value>CPL ECOR3 (19200 Bd)</value>
+  </data>
+	<data name="DeviceModelNames_METERITALIA_ECOR3_38400" xml:space="preserve">
+    <value>CPL ECOR3 (38400 Bd)</value>
+  </data>
+	<data name="DeviceModelNames_TIESSE_GATEWAY" xml:space="preserve">
+    <value>TIESSE SG-X250</value>
+  </data>
+	<data name="DeviceModelNames_MENOWATT_GATEWAY" xml:space="preserve">
+    <value>MENOWATT GATEWAY</value>
+  </data>
+	<data name="DeviceModelNames_TECNOSYSTEM_PITAGORA" xml:space="preserve">
+    <value>TECNOSYSTEM PITAGORA</value>
+  </data>
+	<data name="ImageTransferMode_Full" xml:space="preserve">
+    <value>Full</value>
+  </data>
+	<data name="ImageTransferMode_Remaining" xml:space="preserve">
+    <value>Remaining</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_Analogue" xml:space="preserve">
+    <value>analogue</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_AnalogueError" xml:space="preserve">
+    <value>Analogue error</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_BatterySubstitution" xml:space="preserve">
+    <value>Battery substitution</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_ColdRestart" xml:space="preserve">
+    <value>cold restart</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_CommunicationEvent" xml:space="preserve">
+    <value>communication event</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_ConfigurationChange" xml:space="preserve">
+    <value>configuration change</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_ConfigurationDataModified" xml:space="preserve">
+    <value>configuration data modified</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_Counter" xml:space="preserve">
+    <value>counter</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_Digital" xml:space="preserve">
+    <value>digital</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_EvtRegErase" xml:space="preserve">
+    <value>Erase Event Registry</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_GeneralAlarm" xml:space="preserve">
+    <value>General Alarm</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_HWReset" xml:space="preserve">
+    <value>HW Reset</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_LowBattery" xml:space="preserve">
+    <value>Low Battery</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_MaintenanceStatus" xml:space="preserve">
+    <value>maintenance status</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_NewFWActivated" xml:space="preserve">
+    <value>new fw activated</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_NewFWReceived" xml:space="preserve">
+    <value>new fw received</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_NormalOperatingStatusON" xml:space="preserve">
+    <value>Normal Operating status ON</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_OperatorIntervention" xml:space="preserve">
+    <value>operator intervention</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_PowerOff" xml:space="preserve">
+    <value>power off</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_ProgKeyActivation" xml:space="preserve">
+    <value>Prog key activation</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_Reset" xml:space="preserve">
+    <value>reset historical data</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_RTCError" xml:space="preserve">
+    <value>RTC error</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_SetDateTime" xml:space="preserve">
+    <value>set date&amp;time</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_StartEndCalibration" xml:space="preserve">
+    <value>start/end calibration</value>
+  </data>
+	<data name="MiniDLAlarmOrEventKind_WarmRestart" xml:space="preserve">
+    <value>warm restart</value>
+  </data>
+	<data name="AlarmStatus_Alarm" xml:space="preserve">
+    <value>Alarm</value>
+  </data>
+	<data name="AlarmStatus_ReturnAlarm" xml:space="preserve">
+    <value>Return Alarm</value>
+  </data>
+	<data name="MiniDLLoggingTypes_MeanValue" xml:space="preserve">
+    <value>Average</value>
+  </data>
+	<data name="MiniDLLoggingTypes_Statistical" xml:space="preserve">
+    <value>Statistic</value>
+  </data>
+	<data name="CloneConfigurationMode_Export" xml:space="preserve">
+    <value>Export</value>
+  </data>
+	<data name="CloneConfigurationMode_Import" xml:space="preserve">
+    <value>Import</value>
+  </data>
+	<data name="DeviceOperationType_ADB_R" xml:space="preserve">
+    <value>Download Alarms</value>
+  </data>
+	<data name="DeviceOperationType_BTC_A" xml:space="preserve">
+    <value>Starting battery change</value>
+  </data>
+	<data name="DeviceOperationType_BC0_A" xml:space="preserve">
+    <value>Starting battery change</value>
+  </data>
+	<data name="DeviceOperationType_BC1_A" xml:space="preserve">
+    <value>Starting battery change</value>
+  </data>
+	<data name="DeviceOperationType_BI0_S" xml:space="preserve">
+    <value>Writing main battery initial capacity</value>
+  </data>
+	<data name="DeviceOperationType_BI1_S" xml:space="preserve">
+    <value>Writing secondary battery initial capacity</value>
+  </data>
+	<data name="DeviceOperationType_BCR_A" xml:space="preserve">
+    <value>Ending battery change</value>
+  </data>
+	<data name="DeviceOperationType_CLA_G" xml:space="preserve">
+    <value>Reading device class</value>
+  </data>
+	<data name="DeviceOperationType_CST_A" xml:space="preserve">
+    <value>Device status commutation</value>
+  </data>
+	<data name="DeviceOperationType_DBG_A" xml:space="preserve">
+    <value>DBG_A Debug Operations</value>
+  </data>
+	<data name="DeviceOperationType_DBG_G" xml:space="preserve">
+    <value>DBG_G Debug Operations</value>
+  </data>
+	<data name="DeviceOperationType_DBG_R" xml:space="preserve">
+    <value>DBG_R Debug Operations</value>
+  </data>
+	<data name="DeviceOperationType_DBG_S" xml:space="preserve">
+    <value>DBG_S Debug Operations</value>
+  </data>
+	<data name="DeviceOperationType_DLM_G" xml:space="preserve">
+    <value>Reading metrological events</value>
+  </data>
+	<data name="DeviceOperationType_DPH_G" xml:space="preserve">
+    <value>Reading Hourly Pressure Trace </value>
+  </data>
+	<data name="DeviceOperationType_DQB_G" xml:space="preserve">
+    <value>Reading Trace Hourly Converted Flow</value>
+  </data>
+	<data name="DeviceOperationType_DQM_G" xml:space="preserve">
+    <value>Reading Trace Hourly Measured Flow</value>
+  </data>
+	<data name="DeviceOperationType_DTH_G" xml:space="preserve">
+    <value>Reading Hourly Temperature Trace</value>
+  </data>
+	<data name="DeviceOperationType_DUMMY_G" xml:space="preserve">
+    <value>DUMMY_G Operation Type</value>
+  </data>
+	<data name="DeviceOperationType_DUMMY_S" xml:space="preserve">
+    <value>DUMMY_G Operation Type</value>
+  </data>
+	<data name="DeviceOperationType_EDB_R" xml:space="preserve">
+    <value>Download Events</value>
+  </data>
+	<data name="DeviceOperationType_FAI_A" xml:space="preserve">
+    <value>Image activation</value>
+  </data>
+	<data name="DeviceOperationType_FAT_G" xml:space="preserve">
+    <value>Reading Image transfer authorization</value>
+  </data>
+	<data name="DeviceOperationType_FAT_S" xml:space="preserve">
+    <value>Enabling Image transfer</value>
+  </data>
+	<data name="DeviceOperationType_FIT_A" xml:space="preserve">
+    <value>Initialising Image transfer</value>
+  </data>
+	<data name="DeviceOperationType_FST_G" xml:space="preserve">
+    <value>Reading Image transfer status</value>
+  </data>
+	<data name="DeviceOperationType_FVI_A" xml:space="preserve">
+    <value>Image verification</value>
+  </data>
+	<data name="DeviceOperationType_GDI_G" xml:space="preserve">
+    <value>Reading general informations</value>
+  </data>
+	<data name="DeviceOperationType_PRH_G" xml:space="preserve">
+    <value>Reading Hourly Pressure</value>
+  </data>
+	<data name="DeviceOperationType_PRI_G" xml:space="preserve">
+    <value>Reading Instantaneous Pressure</value>
+  </data>
+	<data name="DeviceOperationType_QBH_G" xml:space="preserve">
+    <value>Reading Average Hourly Converted Flow</value>
+  </data>
+	<data name="DeviceOperationType_QBI_G" xml:space="preserve">
+    <value>Reading Instantaneous Converted Flow</value>
+  </data>
+	<data name="DeviceOperationType_QMH_G" xml:space="preserve">
+    <value>Reading Hourly Measured Flow</value>
+  </data>
+	<data name="DeviceOperationType_QMI_G" xml:space="preserve">
+    <value>Reading Instantaneous Measured Flow</value>
+  </data>
+	<data name="DeviceOperationType_RCR_G" xml:space="preserve">
+    <value>Reading remote client references</value>
+  </data>
+	<data name="DeviceOperationType_RCR_S" xml:space="preserve">
+    <value>Writing remote client references</value>
+  </data>
+	<data name="DeviceOperationType_TEH_G" xml:space="preserve">
+    <value>Reading Hourly temperature</value>
+  </data>
+	<data name="DeviceOperationType_TEI_G" xml:space="preserve">
+    <value>Reading instantaneous temperature</value>
+  </data>
+	<data name="DeviceOperationType_TEL_G" xml:space="preserve">
+    <value>Reading Phone References</value>
+  </data>
+	<data name="DeviceOperationType_TEL_S" xml:space="preserve">
+    <value>Writing Phone Reference</value>
+  </data>
+	<data name="DeviceOperationType_SMO_G" xml:space="preserve">
+    <value>Reading modem status</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_200" xml:space="preserve">
+    <value>Valve Opening</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_201" xml:space="preserve">
+    <value>Valve Closing as per scheduler</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_202" xml:space="preserve">
+    <value>Valve Closing for Tampering</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_203" xml:space="preserve">
+    <value>Valve Closing as per Command</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_204" xml:space="preserve">
+    <value>Valve Closing for Battery Change time-out</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_205" xml:space="preserve">
+    <value>Window opening for battery change: Start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_206" xml:space="preserve">
+    <value>Window opening for battery change: End</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_207" xml:space="preserve">
+    <value>GSM Windows Opening: Start</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_208" xml:space="preserve">
+    <value>GSM Windows Opening: End</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_210" xml:space="preserve">
+    <value>I/M Windows Opening</value>
+  </data>
+	<data name="DLMSUniTSEventCodes_DigicomEventCode_211" xml:space="preserve">
+    <value>I/M Windows Closing</value>
+  </data>
+	<data name="DeviceIMSetupPermissions_BatteryAuthorizationChangeInIMAllowed" xml:space="preserve">
+    <value>Battery Authorization Change In IM Allowed</value>
+  </data>
+	<data name="DeviceIMSetupPermissions_DatabaseResetAllowed" xml:space="preserve">
+    <value>Database Reset Allowed</value>
+  </data>
+	<data name="DeviceIMSetupPermissions_MetrologicalEventLogResetAllowed" xml:space="preserve">
+    <value>Metrological EventLog Reset Allowed</value>
+  </data>
+	<data name="DeviceIMSetupPermissions_MetrologicaParametersChangeAllowed" xml:space="preserve">
+    <value>Metrological Parameters Change Allowed</value>
+  </data>
+	<data name="DeviceIMSetupPermissions_PM1SetAndActionsAllowed" xml:space="preserve">
+    <value>PM1 Set And Actions Allowed</value>
+  </data>
+	<data name="DeviceIMSetupPermissions_SetAndActionsAllowed" xml:space="preserve">
+    <value>Set And Actions Allowed</value>
+  </data>
+	<data name="DeviceIMSetupPermissions_TimeSynchronizationAllowed" xml:space="preserve">
+    <value>Time Synchronization Allowed</value>
+  </data>
+	<data name="DeviceIMSetupPermissions_ValveManagementAllowed" xml:space="preserve">
+    <value>Valve Management Allowed</value>
+  </data>
+	<data name="NetStatus_Connected" xml:space="preserve">
+    <value>Connected</value>
+  </data>
+	<data name="NetStatus_Connecting" xml:space="preserve">
+    <value>Connecting</value>
+  </data>
+	<data name="NetStatus_Disconnected" xml:space="preserve">
+    <value>Disconnected</value>
+  </data>
+	<data name="MiniDLLoggingStrategies_Circular" xml:space="preserve">
+    <value>Circular</value>
+  </data>
+	<data name="MiniDLLoggingStrategies_StopWhenFull" xml:space="preserve">
+    <value>Stop When Full</value>
+  </data>
+	<data name="DeviceOperationType_LGI_G" xml:space="preserve">
+    <value>Logging settings</value>
+  </data>
+	<data name="DeviceOperationType_LGI_S" xml:space="preserve">
+    <value>Logging settings</value>
+  </data>
+	<data name="DeviceOperationType_LOE_S" xml:space="preserve">
+    <value>Stop Logging</value>
+  </data>
+	<data name="DeviceOperationType_LOS_S" xml:space="preserve">
+    <value>Start Logging</value>
+  </data>
+	<data name="BatteryTypes_Double" xml:space="preserve">
+    <value>Double battery</value>
+  </data>
+	<data name="BatteryTypes_Single" xml:space="preserve">
+    <value>Single battery</value>
+  </data>
+	<data name="DeviceModelNames_FIORENTINI_EXPLORER_MINI" xml:space="preserve">
+    <value>FIORENTINI EXPLORER MINI</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_30h" xml:space="preserve">
+    <value>Generic</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_31h" xml:space="preserve">
+    <value>Out of Configured Thresholds</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_32h" xml:space="preserve">
+    <value>Out of Metrological Range</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_33h" xml:space="preserve">
+    <value>Programming</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_34h" xml:space="preserve">
+    <value>Modification of a relevant parameter</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_35h" xml:space="preserve">
+    <value>Generic Damage</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_36h" xml:space="preserve">
+    <value>Primary Power Source OFF</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_37h" xml:space="preserve">
+    <value>Battery Low</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_38h" xml:space="preserve">
+    <value>Modify Date and Time</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_3Ah" xml:space="preserve">
+    <value>Calculation Error</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_3Bh" xml:space="preserve">
+    <value>Data Reset</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_3Ch" xml:space="preserve">
+    <value>Seal deactivated</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_3Dh" xml:space="preserve">
+    <value>Synch error</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_3Eh" xml:space="preserve">
+    <value>Reset Events Log</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_3Fh" xml:space="preserve">
+    <value>Daylight Saving Time Setting</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_40h" xml:space="preserve">
+    <value>Events Buffer Full</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_41h" xml:space="preserve">
+    <value>Tariff Plan Setting</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_42h" xml:space="preserve">
+    <value>New Tariff Plan starting date</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_43h" xml:space="preserve">
+    <value>New Software Download</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_44h" xml:space="preserve">
+    <value>New Software Utilization Starting Date</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_45h" xml:space="preserve">
+    <value>Closing time for switch</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_46h" xml:space="preserve">
+    <value>Tampering Attempt</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_47h" xml:space="preserve">
+    <value>Status Change</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_48h" xml:space="preserve">
+    <value>Setting Failure</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_49h" xml:space="preserve">
+    <value>Flow Cut-off </value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_4Ah" xml:space="preserve">
+    <value>Pressure Cut-off</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_4Bh" xml:space="preserve">
+    <value>Stop volumes calculation at the reference temperature</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_4Ch" xml:space="preserve">
+    <value>Safety parameter modification</value>
+  </data>
+	<data name="CTRUnitsEventCode_EventCode_4Dh" xml:space="preserve">
+    <value>Battery Change</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_80" xml:space="preserve">
+    <value>Auto-synch</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_81" xml:space="preserve">
+    <value>Exceeding DIG Flow </value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_82" xml:space="preserve">
+    <value>DIG Message sent</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_83" xml:space="preserve">
+    <value>Request of activity suspension for sensors replacement</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_84" xml:space="preserve">
+    <value>Sensor Replacement</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_86" xml:space="preserve">
+    <value>Sensor Calibration</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_87" xml:space="preserve">
+    <value>P Sensor Calibration</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_88" xml:space="preserve">
+    <value>Meter Calibration</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_8A" xml:space="preserve">
+    <value>Leakage Detected</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_8B" xml:space="preserve">
+    <value>Config display</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_8C" xml:space="preserve">
+    <value>Communication Module Replacement</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_8D" xml:space="preserve">
+    <value>Anomalous Consumption</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_8E" xml:space="preserve">
+    <value>Factory Reset</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecEventCode_8F" xml:space="preserve">
+    <value>Invalid software received</value>
+  </data>
+	<data name="CTRUnitsEventCode_TecnosystemEventCode_80" xml:space="preserve">
+    <value>Send postcard</value>
+  </data>
+	<data name="CTRUnitsEventCode_TecnosystemEventCode_8B" xml:space="preserve">
+    <value>New software  authentication failed</value>
+  </data>
+	<data name="CTRUnitsEventCode_TecnosystemEventCode_8E" xml:space="preserve">
+    <value>Modem blocked</value>
+  </data>
+	<data name="CTRUnitsEventCode_TecnosystemEventCode_8F" xml:space="preserve">
+    <value>Modem error</value>
+  </data>
+	<data name="CTRUnitsEventCode_TecnosystemEventCode_90" xml:space="preserve">
+    <value>Device reset</value>
+  </data>
+	<data name="CTRUnitsEventCode_TecnosystemEventCode_FD" xml:space="preserve">
+    <value>Tecnosystem PicoElcor custom event 0xFD</value>
+  </data>
+	<data name="CTRUnitsEventCode_TecnosystemEventCode_FE" xml:space="preserve">
+    <value>Tecnosystem PicoElcor custom event 0xFE</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_AccessRightsSyncError" xml:space="preserve">
+    <value>AccessRightsSyncError</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_AlarmLogged" xml:space="preserve">
+    <value>Alarm Logged</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_AlarmSensor1" xml:space="preserve">
+    <value>Alarm Sensor1</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_AlarmSensor2" xml:space="preserve">
+    <value>Alarm Sensor2</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_AllErrors" xml:space="preserve">
+    <value>All Errors</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_BatteryLevelCritical" xml:space="preserve">
+    <value>Battery Level Critical</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_BatteryLevelLessThan10Percent" xml:space="preserve">
+    <value>Battery Level Less Than 10 Percent</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_BatteryLife" xml:space="preserve">
+    <value>Battery Life</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_BlinkaAuthenticationFailure" xml:space="preserve">
+    <value>Blinka Authentication Failure</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_BlinkaError" xml:space="preserve">
+    <value>Blinka Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_BrownOutReset" xml:space="preserve">
+    <value>Brown Out Reset</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CCTimeSyncError" xml:space="preserve">
+    <value>CCTime Sync Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CFactorHigh" xml:space="preserve">
+    <value>C Factor High</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CFactorLow" xml:space="preserve">
+    <value>C Factor Low</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ClockSynchronizationFailed" xml:space="preserve">
+    <value>Clock Synchronization Failed</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_Comm" xml:space="preserve">
+    <value>Comm</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CommBoardFailure" xml:space="preserve">
+    <value>Comm Board Failure</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CommunicationError" xml:space="preserve">
+    <value>Communication Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ConvConsoHigh" xml:space="preserve">
+    <value>Conv Conso High</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ConversionError" xml:space="preserve">
+    <value>Conversion Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ConverterAlarm" xml:space="preserve">
+    <value>Converter Alarm</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ConvFlowHigh" xml:space="preserve">
+    <value>Conv Flow High</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ConvFlowLow" xml:space="preserve">
+    <value>Conv Flow Low</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CopyOfLeastSignificantBitOfUNITSDeviceStatus" xml:space="preserve">
+    <value>Copy Of Least Significant Bit Of UNITS Device Status</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CRCIndex" xml:space="preserve">
+    <value>CRC Index</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CRCKernel" xml:space="preserve">
+    <value>CRC Kernel</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CRCParam" xml:space="preserve">
+    <value>CRC Param</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_DatabaseCorrupt" xml:space="preserve">
+    <value>Database Corrupt</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_DaylightSavingsActive" xml:space="preserve">
+    <value>Daylight Saving Time Active</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_DigitalInput1Status" xml:space="preserve">
+    <value>Digital Input 1 Status</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_DigitalInput2Status" xml:space="preserve">
+    <value>Digital Input 2 Status</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_EventLogComplete" xml:space="preserve">
+    <value>Event Log Complete</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_EventLogEqualOrMoreThan90Percent" xml:space="preserve">
+    <value>Event Log Equal TO Or More Than 90Percent</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ExternalMeasureConversionUnitFailure" xml:space="preserve">
+    <value>External Measure Conversion Unit Failure</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ExternalMemoryError" xml:space="preserve">
+    <value>External Memory Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ExternalPower" xml:space="preserve">
+    <value>External Power</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ExternalPower30Min" xml:space="preserve">
+    <value>External Power 30Min</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_FCFWCRCError" xml:space="preserve">
+    <value>FCFWCRC Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_FCParametersCRCError" xml:space="preserve">
+    <value>FC Parameters CRC Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_FlowOutOfRange" xml:space="preserve">
+    <value>Flow Out Of Range</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GasConversionFactorBelowMinimum" xml:space="preserve">
+    <value>Gas Conversion Factor Below Minimum</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GasFlowRateAboveMaximum" xml:space="preserve">
+    <value>Gas Flow Rate Above Maximum</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GasFlowRateBelowMinimum" xml:space="preserve">
+    <value>Gas Flow Rate Below Minimum</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GasPressureApplicationLimitAboveMaximum" xml:space="preserve">
+    <value>Gas Pressure Application Limit Above Maximum</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GasPressureApplicationLimitBelowMinimum" xml:space="preserve">
+    <value>Gas Pressure Application Limit Below Minimum</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GasTemperatureApplicationLimitAboveMaximum" xml:space="preserve">
+    <value>Gas Temperature Application Limit Above Maximum</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GasTemperatureApplicationLimitBelowMinimum" xml:space="preserve">
+    <value>Gas Temperature Application Limit Below Minimum</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GeneralAlarm" xml:space="preserve">
+    <value>General Alarm</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GenericFailure" xml:space="preserve">
+    <value>Generic Failure</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GenericFailureOrSevereSoftwareError" xml:space="preserve">
+    <value>Generic Failure Or Severe Software Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_GSMGPRSRegistrationFailure" xml:space="preserve">
+    <value>GSM GPRS Registration Failure</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_IflagTampering" xml:space="preserve">
+    <value>I flag Tampering</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_IncorrectPassword" xml:space="preserve">
+    <value>Incorrect Password</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_IncorrectPIN" xml:space="preserve">
+    <value>Incorrect PIN</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_IncorrectRemoteIP" xml:space="preserve">
+    <value>Incorrect Remote IP</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_IncorrectRemotePort" xml:space="preserve">
+    <value>Incorrect Remote Port</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_LFCoherence" xml:space="preserve">
+    <value>LF Coherence</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_MANUFMode" xml:space="preserve">
+    <value>MANUF Mode</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_MeasurementAlgorithmInError" xml:space="preserve">
+    <value>Measurement Algorithm In Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_MeasureOutOfPhysicalWorkingRange" xml:space="preserve">
+    <value>Measure Out Of Physical Working Range</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_MemoryError" xml:space="preserve">
+    <value>Memory Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_MetrologicalEventLogComplete" xml:space="preserve">
+    <value>Metrological Event Log Complete</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_MetrologicalEventLogEqualOrMoreThan90Percent" xml:space="preserve">
+    <value>Metrological Event Log Equal Or More Than9 0Percent</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_MetrolTask" xml:space="preserve">
+    <value>Metrological Task</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_MisalignedClock" xml:space="preserve">
+    <value>Misaligned Clock</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_Mode1" xml:space="preserve">
+    <value>Mode 1</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_Mode2" xml:space="preserve">
+    <value>Mode 2</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_NetworkNoConnection" xml:space="preserve">
+    <value>Network No Connection</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_NetworkNotFound" xml:space="preserve">
+    <value>Network Not Found</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_NoConnectionWithConverter" xml:space="preserve">
+    <value>No Connection With Converter</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_NoExternalPower" xml:space="preserve">
+    <value>No External Power</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_NoRegistration" xml:space="preserve">
+    <value>No Registration</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_OnOff1" xml:space="preserve">
+    <value>On Off1</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_OnOff2" xml:space="preserve">
+    <value>On Off2</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_OtherNetworkFailures" xml:space="preserve">
+    <value>Other Network Failures</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_OtherSIMCardError" xml:space="preserve">
+    <value>Other SIM Card Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_OverOrReverseFlow" xml:space="preserve">
+    <value>Over Or Reverse Flow</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ParamLog90Percent" xml:space="preserve">
+    <value>Param Log 90Percent</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ParamLogFull" xml:space="preserve">
+    <value>Param Log Full</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PasswordSyncError" xml:space="preserve">
+    <value>Password Sync Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PowerACMainsPowerFailureAboveLimitForMoreThan30Minutes" xml:space="preserve">
+    <value>Power AC Mains Power Failure Above Limit For More Than 30 Minutes</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PowerBatteryLevelBelow10Percent" xml:space="preserve">
+    <value>Power Battery Level Below 10Percent</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PowerMainPowerOutage" xml:space="preserve">
+    <value>Main Power Outage</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PowerModemBattery" xml:space="preserve">
+    <value>Power Modem Battery</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PressureHigh" xml:space="preserve">
+    <value>Pressure High</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PressureHighWarning" xml:space="preserve">
+    <value>Pressure High Warning</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PressureLow" xml:space="preserve">
+    <value>Pressure Low</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PressureLowWarning" xml:space="preserve">
+    <value>Pressure Low Warning</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PressureOutOfRange" xml:space="preserve">
+    <value>Pressure Out Of Range</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_PressureSensor" xml:space="preserve">
+    <value>Pressure Sensor</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_RemoteCommunicationModuleFailure" xml:space="preserve">
+    <value>Remote Communication Module Failure</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_Reserved1" xml:space="preserve">
+    <value>Reserved 1</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_Reserved2" xml:space="preserve">
+    <value>Reserved 2</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_Reserved3" xml:space="preserve">
+    <value>Reserved 3</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_RTCError" xml:space="preserve">
+    <value>RTC Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_SelfCheckWDT" xml:space="preserve">
+    <value>Self Check WDT</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_SensorBroken" xml:space="preserve">
+    <value>Sensor Broken</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_SevereSoftwareError" xml:space="preserve">
+    <value>Severe Software Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_SIMCardLock" xml:space="preserve">
+    <value>SIM Card Lock</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_SocketOpeningError" xml:space="preserve">
+    <value>Socket Opening Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_StackError" xml:space="preserve">
+    <value>Stack Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TamperingDetected" xml:space="preserve">
+    <value>Tampering Detected</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TemperatureHigh" xml:space="preserve">
+    <value>Temperature High</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TemperatureHighWarning" xml:space="preserve">
+    <value>Temperature High Warning</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TemperatureLow" xml:space="preserve">
+    <value>Temperature Low</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TemperatureLowWarning" xml:space="preserve">
+    <value>Temperature Low Warning</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TemperatureSensor" xml:space="preserve">
+    <value>Temperature Sensor</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TempOutOfRange" xml:space="preserve">
+    <value>Temperature Out Of Range</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TimeGreaterThan2h" xml:space="preserve">
+    <value>Time Greater Than 2h</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_UnconvFlowHigh" xml:space="preserve">
+    <value>Unconverted Flow High</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_UnconvFlowLow" xml:space="preserve">
+    <value>Unconverted Flow Low</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ValveError" xml:space="preserve">
+    <value>Valve Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ValveErrorClosing" xml:space="preserve">
+    <value>Valve ErrorClosing</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ValveErrorOpening" xml:space="preserve">
+    <value>Valve Error Opening</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CCMBTimeSyncError" xml:space="preserve">
+    <value>CC/MB Time Sync Error</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ModemClockSynchronizationFailed" xml:space="preserve">
+    <value>Time synchronization failure</value>
+  </data>
+	<data name="LogValueType_Diagnostics" xml:space="preserve">
+    <value>Diagnostics</value>
+  </data>
+	<data name="LogValueType_Float" xml:space="preserve">
+    <value>Float</value>
+  </data>
+	<data name="LogValueType_Int" xml:space="preserve">
+    <value>Int</value>
+  </data>
+	<data name="MiniDLAlarmOrEventAnalogInputValues_AA_AlarmThresholdHighHigh" xml:space="preserve">
+    <value>AA Alarm Threshold High High</value>
+  </data>
+	<data name="MiniDLAlarmOrEventAnalogInputValues_A_AlarmThresholdHigh" xml:space="preserve">
+    <value>A Alarm Threshold High</value>
+  </data>
+	<data name="MiniDLAlarmOrEventAnalogInputValues_BB_AlarmThresholdLowLow" xml:space="preserve">
+    <value>BB Alarm Threshold Low Low</value>
+  </data>
+	<data name="MiniDLAlarmOrEventAnalogInputValues_B_AlarmThresholdLow" xml:space="preserve">
+    <value>B Alarm Threshold Low</value>
+  </data>
+	<data name="MiniDLAlarmOrEventAnalogInputValues_EXC_MaximumExcursionThreshold" xml:space="preserve">
+    <value>EXC Maximum Excursion Threshold</value>
+  </data>
+	<data name="MiniDLAlarmOrEventAnalogInputValues_FLI_FaultThresholdLow" xml:space="preserve">
+    <value>FLI Fault Threshold Low</value>
+  </data>
+	<data name="MiniDLAlarmOrEventAnalogInputValues_FLS_FaultThresholdHigh" xml:space="preserve">
+    <value>FLS Fault Threshold High</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_Analogue" xml:space="preserve">
+    <value>Analogue</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_AnalogueError" xml:space="preserve">
+    <value>Analogue Error</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_BatterySubstitution" xml:space="preserve">
+    <value>Battery Substitution</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_ColdRestart" xml:space="preserve">
+    <value>Cold Restart</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_CommunicationEvent" xml:space="preserve">
+    <value>Communication Event</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_ConfigurationChange" xml:space="preserve">
+    <value>ConfigurationChange</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_ConfigurationDataModified" xml:space="preserve">
+    <value>Configuration Data Modified</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_Counter" xml:space="preserve">
+    <value>Counter</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_Digital" xml:space="preserve">
+    <value>Digital</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_EvtRegErase" xml:space="preserve">
+    <value>Erase Event Registry</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_GeneralAlarm" xml:space="preserve">
+    <value>General Alarm</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_HWReset" xml:space="preserve">
+    <value>Hw Reset</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_LowBattery" xml:space="preserve">
+    <value>Low Battery</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_MaintenanceStatus" xml:space="preserve">
+    <value>Maintenance Status</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_NewFWActivated" xml:space="preserve">
+    <value>New Fw Activated</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_NewFWReceived" xml:space="preserve">
+    <value>New Fw Received</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_NormalOperatingStatusON" xml:space="preserve">
+    <value>Normal Operating Status ON</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_OperatorIntervention" xml:space="preserve">
+    <value>Operator Intervention</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_PowerOff" xml:space="preserve">
+    <value>Power Off</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_ProgKeyActivation" xml:space="preserve">
+    <value>Program Key Activation</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_RTCError" xml:space="preserve">
+    <value>RTC Error</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_SetDateTime" xml:space="preserve">
+    <value>Set Date Time</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_StartEndCalibration" xml:space="preserve">
+    <value>Start End Calibration</value>
+  </data>
+	<data name="MiniDLAlarmOrEventTypes_WarmRestart" xml:space="preserve">
+    <value>Warm Restart</value>
+  </data>
+	<data name="MiniDLBatteryChangeEvents_Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+	<data name="MiniDLBatteryChangeEvents_Modem1Battery" xml:space="preserve">
+    <value>Modem1 Battery</value>
+  </data>
+	<data name="MiniDLBatteryChangeEvents_Modem2Batteries" xml:space="preserve">
+    <value>Modem 2 Batteries</value>
+  </data>
+	<data name="MiniDLBatteryTypes_Evcd" xml:space="preserve">
+    <value>EVCD</value>
+  </data>
+	<data name="MiniDLBatteryTypes_Modem" xml:space="preserve">
+    <value>Modem</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_GsmNetworkSignalLow" xml:space="preserve">
+    <value>GSM Network Signal Low</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_OutgoingCallsTerminatedWithoutEOC" xml:space="preserve">
+    <value>Outgoing Calls Terminated Without EOC</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_PinMissing" xml:space="preserve">
+    <value>Missing PIN</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_PinWrong" xml:space="preserve">
+    <value>Wrong PIN</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_PukRequired" xml:space="preserve">
+    <value>PUK Required</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_RegistrationFailed" xml:space="preserve">
+    <value>Registration Failed</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_SimCCIDNotApproved" xml:space="preserve">
+    <value>SIM CCID Not Approved</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_SimMissingOrNotWorking" xml:space="preserve">
+    <value>SIM Missing Or Not Working</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_SmsDispatchError" xml:space="preserve">
+    <value>SMS Dispatching Error</value>
+  </data>
+	<data name="MiniDLCommunicationEvents_SwitchOnFailure" xml:space="preserve">
+    <value>Switch On Failure</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_CO" xml:space="preserve">
+    <value>CO</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_CO2" xml:space="preserve">
+    <value>CO2</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_GRGR" xml:space="preserve">
+    <value>GRGR</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_H2" xml:space="preserve">
+    <value>H2</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_HV" xml:space="preserve">
+    <value>HV</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_N2" xml:space="preserve">
+    <value>N2</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_PD" xml:space="preserve">
+    <value>PD</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_PDFLT" xml:space="preserve">
+    <value>PDFLT</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_PGR" xml:space="preserve">
+    <value>PGR</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_PS" xml:space="preserve">
+    <value>PS</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_RHOS_P" xml:space="preserve">
+    <value>RHOS_P</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_TD" xml:space="preserve">
+    <value>TD</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_TDFLT" xml:space="preserve">
+    <value>TDFLT</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_TGR" xml:space="preserve">
+    <value>TGR</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_TH" xml:space="preserve">
+    <value>TH</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_THS" xml:space="preserve">
+    <value>THS</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_TS" xml:space="preserve">
+    <value>TS</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_ZFormula" xml:space="preserve">
+    <value>Z Formula</value>
+  </data>
+	<data name="MiniDLConfigurationDataChangeEvents_ZS_P" xml:space="preserve">
+    <value>ZS_P</value>
+  </data>
+	<data name="MiniDLLogParametersValues_G1_Analogue" xml:space="preserve">
+    <value>Pressure</value>
+  </data>
+	<data name="MiniDLLogParametersValues_G2_Analogue" xml:space="preserve">
+    <value>Pressure / Temperature</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Undefined_Analogue" xml:space="preserve">
+    <value>Undefined</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Undefined_Counter" xml:space="preserve">
+    <value>Undefined</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vb_Counter" xml:space="preserve">
+    <value>Vb totalizer</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vme_Counter" xml:space="preserve">
+    <value>Vme totalizer</value>
+  </data>
+	<data name="MiniDLLogParametersValues_Vm_Counter" xml:space="preserve">
+    <value>Vm totalizer</value>
+  </data>
+	<data name="MiniDLResetHistoricalDataEvents_LogID1" xml:space="preserve">
+    <value>Log ID1</value>
+  </data>
+	<data name="MiniDLResetHistoricalDataEvents_LogID2" xml:space="preserve">
+    <value>Log ID2</value>
+  </data>
+	<data name="MiniDLResetHistoricalDataEvents_LogID3" xml:space="preserve">
+    <value>Log ID3</value>
+  </data>
+	<data name="MiniDLStartEndCalibrationOperations_Abandon" xml:space="preserve">
+    <value>Abort</value>
+  </data>
+	<data name="MiniDLStartEndCalibrationOperations_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+	<data name="DeviceOperationType_CLV_G" xml:space="preserve">
+    <value>Reading Calibration Value</value>
+  </data>
+	<data name="DeviceOperationType_CLB_A" xml:space="preserve">
+    <value>Start Calibration</value>
+  </data>
+	<data name="DeviceOperationType_CLF_A" xml:space="preserve">
+    <value>Writing First Calibration Point</value>
+  </data>
+	<data name="DeviceOperationType_CLS_A" xml:space="preserve">
+    <value>Writing Second Calibration Point</value>
+  </data>
+	<data name="DeviceOperationType_CLE_A" xml:space="preserve">
+    <value>Saving Calibration</value>
+  </data>
+	<data name="DeviceOperationType_CLC_A" xml:space="preserve">
+    <value>Cancelling Calibration</value>
+  </data>
+	<data name="MiniDLDigitalInputAlarmTypes_Alarm" xml:space="preserve">
+    <value>Alarm</value>
+  </data>
+	<data name="MiniDLDigitalInputAlarmTypes_AlarmEvent" xml:space="preserve">
+    <value>Alarm Event</value>
+  </data>
+	<data name="MiniDLDigitalInputAlarmTypes_Disable" xml:space="preserve">
+    <value>Disable</value>
+  </data>
+	<data name="MiniDLDigitalInputAlarmTypes_Event" xml:space="preserve">
+    <value>Event</value>
+  </data>
+	<data name="DeviceOperationType_DIA_G" xml:space="preserve">
+    <value>Reading Digital Inputs Alarms</value>
+  </data>
+	<data name="DeviceOperationType_DIA_S" xml:space="preserve">
+    <value>Writing MiniDL Digital Inputs Alarms</value>
+  </data>
+	<data name="MiniDLDigitalOutputMode_Diagnostics" xml:space="preserve">
+    <value>Diagnostics</value>
+  </data>
+	<data name="MiniDLDigitalOutputMode_PulseRepetition" xml:space="preserve">
+    <value>Pulse Repetition</value>
+  </data>
+	<data name="MiniDLDigitalOutputMode_RemoteCommand" xml:space="preserve">
+    <value>Remote Command</value>
+  </data>
+	<data name="MiniDLDigitalOutputPrescalers_Prescaler0001" xml:space="preserve">
+    <value>0.001</value>
+  </data>
+	<data name="MiniDLDigitalOutputPrescalers_Prescaler001" xml:space="preserve">
+    <value>0.01</value>
+  </data>
+	<data name="MiniDLDigitalOutputPrescalers_Prescaler01" xml:space="preserve">
+    <value>0.1</value>
+  </data>
+	<data name="MiniDLDigitalOutputPrescalers_Prescaler1" xml:space="preserve">
+    <value>1</value>
+  </data>
+	<data name="MiniDLDigitalOutputPrescalers_Prescaler10" xml:space="preserve">
+    <value>10</value>
+  </data>
+	<data name="MiniDLDigitalOutputPrescalers_Prescaler100" xml:space="preserve">
+    <value>100</value>
+  </data>
+	<data name="MiniDLDigitalOutputPrescalers_Prescaler1000" xml:space="preserve">
+    <value>1000</value>
+  </data>
+	<data name="DeviceOperationType_DO1_G" xml:space="preserve">
+    <value>Reading Digital Output 1 settings</value>
+  </data>
+	<data name="DeviceOperationType_DO1_S" xml:space="preserve">
+    <value>Writing Digital Output 1 settings</value>
+  </data>
+	<data name="DeviceOperationType_DO2_G" xml:space="preserve">
+    <value>Reading Digital Output 2 settings</value>
+  </data>
+	<data name="DeviceOperationType_DO2_S" xml:space="preserve">
+    <value>Writing Digital Output 2 settings</value>
+  </data>
+	<data name="MiniDLDigitalOutputCommandState_Closed" xml:space="preserve">
+    <value>Closed</value>
+  </data>
+	<data name="MiniDLDigitalOutputCommandState_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+	<data name="MiniDLCompressibilityFormula_ISO12213_3" xml:space="preserve">
+    <value>ISO 12213-3</value>
+  </data>
+	<data name="MiniDLDigitalOutputVolumeIdentifier_NotConfigured" xml:space="preserve">
+    <value>Not Configured</value>
+  </data>
+	<data name="MiniDLDigitalOutputVolumeIdentifier_Vb" xml:space="preserve">
+    <value>Vb</value>
+  </data>
+	<data name="MiniDLDigitalOutputVolumeIdentifier_Vm" xml:space="preserve">
+    <value>Vm</value>
+  </data>
+	<data name="DeviceOperationType_DAN_G" xml:space="preserve">
+    <value>Reading analysis data</value>
+  </data>
+	<data name="DeviceOperationType_DAN_S" xml:space="preserve">
+    <value>Writing analysis data</value>
+  </data>
+	<data name="DeviceOperationType_PIV_G" xml:space="preserve">
+    <value>Reading pulse weight data</value>
+  </data>
+	<data name="DeviceOperationType_PIV_S" xml:space="preserve">
+    <value>Writing pulse weight data</value>
+  </data>
+	<data name="UnitMeasures_Undefined" xml:space="preserve">
+    <value />
+  </data>
+	<data name="UnitMeasures_Constants_Null_Constants" xml:space="preserve">
+    <value>&lt;null&gt;</value>
+  </data>
+	<data name="UnitMeasures_Constants_Null" xml:space="preserve">
+    <value>&lt;null&gt;</value>
+  </data>
+	<data name="UnitMeasures_Constants_Percent_Constants" xml:space="preserve">
+    <value>%</value>
+  </data>
+	<data name="UnitMeasures_Constants_Percent" xml:space="preserve">
+    <value>%</value>
+  </data>
+	<data name="UnitMeasures_Density_Kg_m3_Density" xml:space="preserve">
+    <value>Kg/m3</value>
+  </data>
+	<data name="UnitMeasures_Density_Kg_m3" xml:space="preserve">
+    <value>Kg/m3</value>
+  </data>
+	<data name="UnitMeasures_Density_lbm_ft3_Density" xml:space="preserve">
+    <value>lbm/ft3</value>
+  </data>
+	<data name="UnitMeasures_Density_lbm_ft3" xml:space="preserve">
+    <value>lbm/ft3</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_Btu_hr_EnergyFlowRate" xml:space="preserve">
+    <value>Btu/hr</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_Btu_hr" xml:space="preserve">
+    <value>Btu/hr</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_Btu_s_EnergyFlowRate" xml:space="preserve">
+    <value>Btu/s</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_Btu_s" xml:space="preserve">
+    <value>Btu/s</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_KCal_hr_EnergyFlowRate" xml:space="preserve">
+    <value>KCal/hr</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_KCal_hr" xml:space="preserve">
+    <value>KCal/hr</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_KCal_s_EnergyFlowRate" xml:space="preserve">
+    <value>KCal/s</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_KCal_s" xml:space="preserve">
+    <value>KCal/s</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_KJ_hr_EnergyFlowRate" xml:space="preserve">
+    <value>KJ/hr</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_KJ_hr" xml:space="preserve">
+    <value>KJ/hr</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_KJ_s_EnergyFlowRate" xml:space="preserve">
+    <value>KJ/s</value>
+  </data>
+	<data name="UnitMeasures_EnergyFlowRate_KJ_s" xml:space="preserve">
+    <value>KJ/s</value>
+  </data>
+	<data name="UnitMeasures_Flowrate_ft3_hr_Flowrate" xml:space="preserve">
+    <value>ft3/hr</value>
+  </data>
+	<data name="UnitMeasures_Flowrate_ft3_hr" xml:space="preserve">
+    <value>ft3/hr</value>
+  </data>
+	<data name="UnitMeasures_Flowrate_ft3_s_Flowrate" xml:space="preserve">
+    <value>ft3/s</value>
+  </data>
+	<data name="UnitMeasures_Flowrate_ft3_s" xml:space="preserve">
+    <value>ft3/s</value>
+  </data>
+	<data name="UnitMeasures_Flowrate_m3_hr_Flowrate" xml:space="preserve">
+    <value>m3/hr</value>
+  </data>
+	<data name="UnitMeasures_Flowrate_m3_hr" xml:space="preserve">
+    <value>m3/hr</value>
+  </data>
+	<data name="UnitMeasures_Flowrate_m3_s_Flowrate" xml:space="preserve">
+    <value>m3/s</value>
+  </data>
+	<data name="UnitMeasures_Flowrate_m3_s" xml:space="preserve">
+    <value>m3/s</value>
+  </data>
+	<data name="UnitMeasures_Flow_dm3_Flow" xml:space="preserve">
+    <value>dm3</value>
+  </data>
+	<data name="UnitMeasures_Flow_dm3" xml:space="preserve">
+    <value>dm3</value>
+  </data>
+	<data name="UnitMeasures_Flow_ft3_Flow" xml:space="preserve">
+    <value> ft3</value>
+  </data>
+	<data name="UnitMeasures_Flow_ft3" xml:space="preserve">
+    <value> ft3</value>
+  </data>
+	<data name="UnitMeasures_Flow_in3_Flow" xml:space="preserve">
+    <value>in3</value>
+  </data>
+	<data name="UnitMeasures_Flow_in3" xml:space="preserve">
+    <value>in3</value>
+  </data>
+	<data name="UnitMeasures_Flow_m3_Flow" xml:space="preserve">
+    <value>m3</value>
+  </data>
+	<data name="UnitMeasures_Flow_m3" xml:space="preserve">
+    <value>m3</value>
+  </data>
+	<data name="UnitMeasures_Heating_Value_Btu_ft3_Heating" xml:space="preserve">
+    <value>Btu/ft3</value>
+  </data>
+	<data name="UnitMeasures_Heating_Value_Btu_ft3" xml:space="preserve">
+    <value>Btu/ft3</value>
+  </data>
+	<data name="UnitMeasures_Heating_Value_Kcal_m3_Heating" xml:space="preserve">
+    <value>Kcal/m3</value>
+  </data>
+	<data name="UnitMeasures_Heating_Value_Kcal_m3" xml:space="preserve">
+    <value>Kcal/m3</value>
+  </data>
+	<data name="UnitMeasures_Heating_Value_KJ_dm3_Heating" xml:space="preserve">
+    <value>KJ/dm3</value>
+  </data>
+	<data name="UnitMeasures_Heating_Value_KJ_dm3" xml:space="preserve">
+    <value>KJ/dm3</value>
+  </data>
+	<data name="UnitMeasures_Heating_Value_MJ_m3_Heating" xml:space="preserve">
+    <value>MJ/m3</value>
+  </data>
+	<data name="UnitMeasures_Heating_Value_MJ_m3" xml:space="preserve">
+    <value>MJ/m3</value>
+  </data>
+	<data name="UnitMeasures_Lenght_Ft_Lenght" xml:space="preserve">
+    <value>ft</value>
+  </data>
+	<data name="UnitMeasures_Lenght_Ft" xml:space="preserve">
+    <value>ft</value>
+  </data>
+	<data name="UnitMeasures_Lenght_In_Lenght" xml:space="preserve">
+    <value>in</value>
+  </data>
+	<data name="UnitMeasures_Lenght_In" xml:space="preserve">
+    <value>in</value>
+  </data>
+	<data name="UnitMeasures_Lenght_M_Lenght" xml:space="preserve">
+    <value>m</value>
+  </data>
+	<data name="UnitMeasures_Lenght_M" xml:space="preserve">
+    <value>m</value>
+  </data>
+	<data name="UnitMeasures_Lenght_Mm_Lenght" xml:space="preserve">
+    <value>mm</value>
+  </data>
+	<data name="UnitMeasures_Lenght_Mm" xml:space="preserve">
+    <value>mm</value>
+  </data>
+	<data name="UnitMeasures_MassFlowRate_Kg_hr_MassFlowRate" xml:space="preserve">
+    <value>Kg/hr</value>
+  </data>
+	<data name="UnitMeasures_MassFlowRate_Kg_hr" xml:space="preserve">
+    <value>Kg/hr</value>
+  </data>
+	<data name="UnitMeasures_MassFlowRate_Kg_s_MassFlowRate" xml:space="preserve">
+    <value>Kg/s</value>
+  </data>
+	<data name="UnitMeasures_MassFlowRate_Kg_s" xml:space="preserve">
+    <value>Kg/s</value>
+  </data>
+	<data name="UnitMeasures_MassFlowRate_lbm_hr_MassFlowRate" xml:space="preserve">
+    <value>lbm/hr</value>
+  </data>
+	<data name="UnitMeasures_MassFlowRate_lbm_hr" xml:space="preserve">
+    <value>lbm/hr</value>
+  </data>
+	<data name="UnitMeasures_MassFlowRate_lbm_s_MassFlowRate" xml:space="preserve">
+    <value>lbm/s</value>
+  </data>
+	<data name="UnitMeasures_MassFlowRate_lbm_s" xml:space="preserve">
+    <value>lbm/s</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Bar_Pressure" xml:space="preserve">
+    <value>bar</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Bar" xml:space="preserve">
+    <value>bar</value>
+  </data>
+	<data name="UnitMeasures_Pressure_HPa_Pressure" xml:space="preserve">
+    <value>HPa</value>
+  </data>
+	<data name="UnitMeasures_Pressure_HPa" xml:space="preserve">
+    <value>HPa</value>
+  </data>
+	<data name="UnitMeasures_Pressure_inH2O_Pressure" xml:space="preserve">
+    <value>inH2O</value>
+  </data>
+	<data name="UnitMeasures_Pressure_inH2O" xml:space="preserve">
+    <value>inH2O</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Kg_cm2_Pressure" xml:space="preserve">
+    <value>Kg/cm2</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Kg_cm2" xml:space="preserve">
+    <value>Kg/cm2</value>
+  </data>
+	<data name="UnitMeasures_Pressure_KPa_Pressure" xml:space="preserve">
+    <value>KPa</value>
+  </data>
+	<data name="UnitMeasures_Pressure_KPa" xml:space="preserve">
+    <value>KPa</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Mbar_Pressure" xml:space="preserve">
+    <value>mbar</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Mbar" xml:space="preserve">
+    <value>mbar</value>
+  </data>
+	<data name="UnitMeasures_Pressure_mmH2O_Pressure" xml:space="preserve">
+    <value>mmH2O</value>
+  </data>
+	<data name="UnitMeasures_Pressure_mmH2O" xml:space="preserve">
+    <value>mmH2O</value>
+  </data>
+	<data name="UnitMeasures_Pressure_MPa_Pressure" xml:space="preserve">
+    <value>MPa</value>
+  </data>
+	<data name="UnitMeasures_Pressure_MPa" xml:space="preserve">
+    <value>MPa</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Pa_Pressure" xml:space="preserve">
+    <value>Pa</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Pa" xml:space="preserve">
+    <value>Pa</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Psi_Pressure" xml:space="preserve">
+    <value>psi</value>
+  </data>
+	<data name="UnitMeasures_Pressure_Psi" xml:space="preserve">
+    <value>psi</value>
+  </data>
+	<data name="UnitMeasures_PulseWeight_Flow_Pulse_PulseWeight" xml:space="preserve">
+    <value>flow/pulse</value>
+  </data>
+	<data name="UnitMeasures_PulseWeight_Flow_Pulse" xml:space="preserve">
+    <value>flow/pulse</value>
+  </data>
+	<data name="UnitMeasures_PulseWeight_Pulse_Flow_PulseWeight" xml:space="preserve">
+    <value>pulse/flow</value>
+  </data>
+	<data name="UnitMeasures_PulseWeight_Pulse_Flow" xml:space="preserve">
+    <value>pulse/flow</value>
+  </data>
+	<data name="UnitMeasures_Temperature_C_Temperature" xml:space="preserve">
+    <value>°C</value>
+  </data>
+	<data name="UnitMeasures_Temperature_C" xml:space="preserve">
+    <value>°C</value>
+  </data>
+	<data name="UnitMeasures_Temperature_F_Temperature" xml:space="preserve">
+    <value>°F</value>
+  </data>
+	<data name="UnitMeasures_Temperature_F" xml:space="preserve">
+    <value>°F</value>
+  </data>
+	<data name="UnitMeasures_Temperature_K_Temperature" xml:space="preserve">
+    <value>°K</value>
+  </data>
+	<data name="UnitMeasures_Temperature_K" xml:space="preserve">
+    <value>°K</value>
+  </data>
+	<data name="UnitMeasures_Temperature_R_Temperature" xml:space="preserve">
+    <value>°R</value>
+  </data>
+	<data name="UnitMeasures_Temperature_R" xml:space="preserve">
+    <value>°R</value>
+  </data>
+	<data name="UnitMeasures_Viscosity_cP_Viscosity" xml:space="preserve">
+    <value>cP</value>
+  </data>
+	<data name="UnitMeasures_Viscosity_cP" xml:space="preserve">
+    <value>cP</value>
+  </data>
+	<data name="UnitMeasures_Viscosity_uP_Viscosity" xml:space="preserve">
+    <value>uP</value>
+  </data>
+	<data name="UnitMeasures_Viscosity_uP" xml:space="preserve">
+    <value>uP</value>
+  </data>
+	<data name="UnitMeasures_Mc" xml:space="preserve">
+    <value>Mc</value>
+  </data>
+	<data name="UnitMeasures_SMc" xml:space="preserve">
+    <value>SMc</value>
+  </data>
+	<data name="UnitMeasures_kW" xml:space="preserve">
+    <value>kW</value>
+  </data>
+	<data name="UnitMeasures_kW_Unit" xml:space="preserve">
+    <value>kW</value>
+  </data>
+	<data name="UnitMeasures_kVA" xml:space="preserve">
+    <value>kVA</value>
+  </data>
+	<data name="UnitMeasures_kVA_Unit" xml:space="preserve">
+    <value>kVA</value>
+  </data>
+	<data name="UnitMeasures_kVar" xml:space="preserve">
+    <value>kvar</value>
+  </data>
+	<data name="UnitMeasures_kVar_Unit" xml:space="preserve">
+    <value>kvar</value>
+  </data>
+	<data name="UnitMeasures_kWh" xml:space="preserve">
+    <value>kWh</value>
+  </data>
+	<data name="UnitMeasures_kWh_Unit" xml:space="preserve">
+    <value>kWh</value>
+  </data>
+	<data name="UnitMeasures_kVarh" xml:space="preserve">
+    <value>kvarh</value>
+  </data>
+	<data name="UnitMeasures_kVarh_Unit" xml:space="preserve">
+    <value>kvarh</value>
+  </data>
+	<data name="DeviceOperationType_CLX_A" xml:space="preserve">
+    <value>Immediate Clock Alignment</value>
+  </data>
+	<data name="DeviceOperationType_RVB_A" xml:space="preserve">
+    <value>Clear VB</value>
+  </data>
+	<data name="DeviceOperationType_RVE_A" xml:space="preserve">
+    <value>Clear VE and VBE</value>
+  </data>
+	<data name="DeviceOperationType_UMS_G" xml:space="preserve">
+    <value>Reading Unit Measures</value>
+  </data>
+	<data name="DeviceOperationType_UMS_S" xml:space="preserve">
+    <value>Writing Unit Measures</value>
+  </data>
+	<data name="MiniDLCalibrationCommand_EndCalibrationAndCancel" xml:space="preserve">
+    <value>End Calibration and Abandon</value>
+  </data>
+	<data name="MiniDLCalibrationCommand_EndCalibrationAndSave" xml:space="preserve">
+    <value>End Calibration and Save</value>
+  </data>
+	<data name="MiniDLCalibrationCommand_SetFullScaleSecondPoint" xml:space="preserve">
+    <value>Set Full-Scale/Second Point</value>
+  </data>
+	<data name="MiniDLCalibrationCommand_SetZeroScaleFirstPoint" xml:space="preserve">
+    <value>Set 0-Scale/First Point</value>
+  </data>
+	<data name="MiniDLCalibrationCommand_StartCalibration" xml:space="preserve">
+    <value>Start Calibration</value>
+  </data>
+	<data name="MiniDLSensors_Sensor1" xml:space="preserve">
+    <value>Sensor 1</value>
+  </data>
+	<data name="MiniDLSensors_Sensor2" xml:space="preserve">
+    <value>Sensor 2</value>
+  </data>
+	<data name="DeviceOperationType_APG_A" xml:space="preserve">
+    <value>Start GSMprofile activation</value>
+  </data>
+	<data name="DeviceOperationType_SNC_A" xml:space="preserve">
+    <value>Switching state from NORMAL to NOT CONFIGURED</value>
+  </data>
+	<data name="PROTValues_IEC21" xml:space="preserve">
+    <value>IEC21</value>
+  </data>
+	<data name="DeviceModelNames_METERSIT_DOMUSNEXT_169_IEC" xml:space="preserve">
+    <value>METERSIT DOMUSNEXT 169</value>
+  </data>
+	<data name="DeviceModelNames_METERSIT_DOMUSNEXT_GSM_IEC" xml:space="preserve">
+    <value>METERSIT DOMUSNEXT GSM</value>
+  </data>
+	<data name="DeviceModelNames_CEWE_PROMETER" xml:space="preserve">
+    <value>CEWE PROMETER</value>
+  </data>
+	<data name="DeviceModelNames_HPMETER_GSM" xml:space="preserve">
+    <value>HP METER GSM</value>
+  </data>
+	<data name="UnitMeasures_L" xml:space="preserve">
+    <value>l</value>
+  </data>
+	<data name="UnitMeasures_L_Unit" xml:space="preserve">
+    <value>l</value>
+  </data>
+	<data name="UnitMeasures_ML" xml:space="preserve">
+    <value>ml</value>
+  </data>
+	<data name="UnitMeasures_ML_Unit" xml:space="preserve">
+    <value>ml</value>
+  </data>
+	<data name="Batteries_First" xml:space="preserve">
+    <value>Primary battery</value>
+  </data>
+	<data name="Batteries_M1" xml:space="preserve">
+    <value>Battery M1</value>
+  </data>
+	<data name="Batteries_M2" xml:space="preserve">
+    <value>Battery M2</value>
+  </data>
+	<data name="Batteries_M3" xml:space="preserve">
+    <value>Battery M3</value>
+  </data>
+	<data name="Batteries_M4" xml:space="preserve">
+    <value>Battery M4</value>
+  </data>
+	<data name="Batteries_Second" xml:space="preserve">
+    <value>Secondary battery</value>
+  </data>
+	<data name="Batteries_Communication" xml:space="preserve">
+    <value>Communication Battery</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_CCMode" xml:space="preserve">
+    <value>CC mode</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_RecordInvalidated" xml:space="preserve">
+    <value>Record invalidated</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TamperBatteryCover" xml:space="preserve">
+    <value>Tamper battery cover</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TamperingOpenhousing" xml:space="preserve">
+    <value>Tampering openhousing</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TamperMagnet" xml:space="preserve">
+    <value>Tamper magnet</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_TamperMetrological" xml:space="preserve">
+    <value>Tamper metrological</value>
+  </data>
+	<data name="NetworkCommunicationProtocols_TCP" xml:space="preserve">
+    <value>TCP</value>
+  </data>
+	<data name="NetworkCommunicationProtocols_UDP" xml:space="preserve">
+    <value>UDP</value>
+  </data>
+	<data name="EnigmaNetworkCouplingStrategy_AutomaticAttachmentToNetwork" xml:space="preserve">
+    <value>Automatic attachment to network</value>
+  </data>
+	<data name="EnigmaNetworkCouplingStrategy_CyclicallyAttemptBetweenAllFourOperators" xml:space="preserve">
+    <value>Cyclically attempt between all four operators</value>
+  </data>
+	<data name="EnigmaNetworkCouplingStrategy_ForcedCouplingFirstOperator" xml:space="preserve">
+    <value>Forced coupling first operator</value>
+  </data>
+	<data name="EnigmaNetworkCouplingStrategy_ForcedCouplingFourthOperator" xml:space="preserve">
+    <value>Forced coupling fourth operator</value>
+  </data>
+	<data name="EnigmaNetworkCouplingStrategy_ForcedCouplingSecondOperator" xml:space="preserve">
+    <value>Forced coupling second operator</value>
+  </data>
+	<data name="EnigmaNetworkCouplingStrategy_ForcedCouplingThirdOperator" xml:space="preserve">
+    <value>Forced coupling third operator</value>
+  </data>
+	<data name="EnigmaDeviceWorkingModeValues_Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+	<data name="EnigmaDeviceWorkingModeValues_Realtime" xml:space="preserve">
+    <value>Realtime</value>
+  </data>
+	<data name="EnigmaPowerSupplyModeValues_Battery" xml:space="preserve">
+    <value>Battery</value>
+  </data>
+	<data name="EnigmaPowerSupplyModeValues_ExternalPowerSupply" xml:space="preserve">
+    <value>External power supply</value>
+  </data>
+	<data name="EnigmaRefreshIntervals_OneSecond" xml:space="preserve">
+    <value>1 second</value>
+  </data>
+	<data name="EnigmaRefreshIntervals_SixtySeconds" xml:space="preserve">
+    <value>60 seconds</value>
+  </data>
+	<data name="EnigmaRefreshIntervals_TenSeconds" xml:space="preserve">
+    <value>10 seconds</value>
+  </data>
+	<data name="EnigmaRefreshIntervals_ThirtySeconds" xml:space="preserve">
+    <value>30 seconds</value>
+  </data>
+	<data name="DeviceOperationType_K96_G" xml:space="preserve">
+    <value>Reading operating and power mode</value>
+  </data>
+	<data name="DeviceOperationType_K96_S" xml:space="preserve">
+    <value>Writing operating and power mode</value>
+  </data>
+	<data name="DeviceOperationType_K21_A" xml:space="preserve">
+    <value>Changing device status</value>
+  </data>
+	<data name="DeviceOperationType_K26_A" xml:space="preserve">
+    <value>Sending Postcard SMS</value>
+  </data>
+	<data name="DeviceOperationType_K60_G" xml:space="preserve">
+    <value>Reading device database</value>
+  </data>
+	<data name="DeviceOperationType_K60_S" xml:space="preserve">
+    <value>Writing device database</value>
+  </data>
+	<data name="DeviceOperationType_K61_G" xml:space="preserve">
+    <value>Reading device diagnostics</value>
+  </data>
+	<data name="DeviceOperationType_K62_G" xml:space="preserve">
+    <value>Reading device status</value>
+  </data>
+	<data name="DeviceOperationType_K63_G" xml:space="preserve">
+    <value>Reading channel 1 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K63_S" xml:space="preserve">
+    <value>Writing channel 1 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K64_G" xml:space="preserve">
+    <value>Reading channel 2 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K64_S" xml:space="preserve">
+    <value>Writing channel 2 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K65_G" xml:space="preserve">
+    <value>Reading channel 3 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K65_S" xml:space="preserve">
+    <value>Writing channel 3 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K66_G" xml:space="preserve">
+    <value>Reading channel 4 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K66_S" xml:space="preserve">
+    <value>Writing channel 4 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K67_G" xml:space="preserve">
+    <value>Reading channel 5 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K67_S" xml:space="preserve">
+    <value>Writing channel 5 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K68_G" xml:space="preserve">
+    <value>Reading channel 6 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K68_S" xml:space="preserve">
+    <value>Writing channel 6 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K69_G" xml:space="preserve">
+    <value>Reading channel 7 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K69_S" xml:space="preserve">
+    <value>Writing channel 7 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6A_G" xml:space="preserve">
+    <value>Reading channel 8 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6A_S" xml:space="preserve">
+    <value>Writing channel 8 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6B_G" xml:space="preserve">
+    <value>Reading channel 9 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6B_S" xml:space="preserve">
+    <value>Writing channel 9 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6C_G" xml:space="preserve">
+    <value>Reading channel 10 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6C_S" xml:space="preserve">
+    <value>Writing channel 10 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6D_G" xml:space="preserve">
+    <value>Reading channel 11 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6D_S" xml:space="preserve">
+    <value>Writing channel 11 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6E_G" xml:space="preserve">
+    <value>Reading channel 12 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K6E_S" xml:space="preserve">
+    <value>Writing channel 12 configuration</value>
+  </data>
+	<data name="DeviceOperationType_K75_G" xml:space="preserve">
+    <value>Reading GPRS configuration</value>
+  </data>
+	<data name="DeviceOperationType_K75_S" xml:space="preserve">
+    <value>Writing GPRS configuration</value>
+  </data>
+	<data name="DeviceOperationType_K76_G" xml:space="preserve">
+    <value>Reading data and sms phone numbers</value>
+  </data>
+	<data name="DeviceOperationType_K76_S" xml:space="preserve">
+    <value>Writing data and sms phone numbers</value>
+  </data>
+	<data name="DeviceOperationType_K77_G" xml:space="preserve">
+    <value>Reading modem and power on strategy</value>
+  </data>
+	<data name="DeviceOperationType_K77_S" xml:space="preserve">
+    <value>Writing modem and power on strategy</value>
+  </data>
+	<data name="DeviceOperationType_FWS_A" xml:space="preserve">
+    <value>Reading last firmware upload status</value>
+  </data>
+	<data name="DeviceOperationType_FWR_A" xml:space="preserve">
+    <value>Reset firmware upload</value>
+  </data>
+	<data name="DeviceOperationType_FWP_A" xml:space="preserve">
+    <value>Restore previous firmware version</value>
+  </data>
+	<data name="EnigmaPostCardReasonValues_Altro" xml:space="preserve">
+    <value>Other</value>
+  </data>
+	<data name="EnigmaPostCardReasonValues_ChiusuraDefinitiva" xml:space="preserve">
+    <value>Permanent closing</value>
+  </data>
+	<data name="EnigmaPostCardReasonValues_ChiusuraTemporanea" xml:space="preserve">
+    <value>Temporary closing</value>
+  </data>
+	<data name="EnigmaPostCardReasonValues_MRIReset" xml:space="preserve">
+    <value>MRI reset</value>
+  </data>
+	<data name="EnigmaPostCardReasonValues_MRISostituzione" xml:space="preserve">
+    <value>MRI substitution</value>
+  </data>
+	<data name="EnigmaPostCardReasonValues_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+	<data name="EnigmaPostCardReasonValues_PrimoAvvio" xml:space="preserve">
+    <value>First start</value>
+  </data>
+	<data name="EnigmaPostCardReasonValues_RiavvioDopoInterruzione" xml:space="preserve">
+    <value>Restart after interruption</value>
+  </data>
+	<data name="EnigmaChannelEnableStatus_Disabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+	<data name="EnigmaChannelEnableStatus_Enabled" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+	<data name="DeviceActivityCauses_ArchiveReadings" xml:space="preserve">
+    <value>Archive readings</value>
+  </data>
+	<data name="DeviceModelNames_FIORENTINI_EXPLORER_ZERO" xml:space="preserve">
+    <value>FIORENTINI EXPLORER ZERO</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_80" xml:space="preserve">
+    <value>Annullamento della procedura di configurazione</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_81" xml:space="preserve">
+    <value>Guasto dell'apparato</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_82" xml:space="preserve">
+    <value>Guasto del sensore di pressione</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_83" xml:space="preserve">
+    <value>Guasto del sensore di temperatura</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_84" xml:space="preserve">
+    <value>Cambiamento di stato a NON-CONFIGURATO</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_85" xml:space="preserve">
+    <value>Cambiamento di stato a NORMALE</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_86" xml:space="preserve">
+    <value>Cambiamento di stato a PROGRAMMAZIONE</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_87" xml:space="preserve">
+    <value>Cambiamento di stato a MANUTENZIONE</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_88" xml:space="preserve">
+    <value>Warm restart dell'apparato</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_89" xml:space="preserve">
+    <value>Cold restart dell'apparato</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_8D" xml:space="preserve">
+    <value>Accensione modem fallita</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_8E" xml:space="preserve">
+    <value>Terminazione automa senza invio dati</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_8F" xml:space="preserve">
+    <value>Reset tempo di vita nanopico</value>
+  </data>
+	<data name="CTRUnitsEventCode_FiotecV2EventCode_9A" xml:space="preserve">
+    <value>Registro eventi al 90%</value>
+  </data>
+	<data name="DLMSPM1OrphanNetworkStatusMode_Inactive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+	<data name="DLMSPM1OrphanNetworkStatusMode_Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+	<data name="EnigmaModemStatus_Blocked" xml:space="preserve">
+    <value>Blocked</value>
+  </data>
+	<data name="EnigmaModemStatus_Off" xml:space="preserve">
+    <value>Powered Off</value>
+  </data>
+	<data name="EnigmaModemStatus_On" xml:space="preserve">
+    <value>Powered On</value>
+  </data>
+	<data name="EnigmaModemConfigurationStatus_Configured" xml:space="preserve">
+    <value>Configured</value>
+  </data>
+	<data name="EnigmaModemConfigurationStatus_GPRSConnected" xml:space="preserve">
+    <value>GPRS connected</value>
+  </data>
+	<data name="EnigmaModemConfigurationStatus_GSMConnected" xml:space="preserve">
+    <value>GSM connected</value>
+  </data>
+	<data name="EnigmaModemConfigurationStatus_Off" xml:space="preserve">
+    <value>OFF</value>
+  </data>
+	<data name="EnigmaModemConfigurationStatus_On" xml:space="preserve">
+    <value>ON</value>
+  </data>
+	<data name="EnigmaModemConfigurationStatus_Registered" xml:space="preserve">
+    <value>Registered</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_16" xml:space="preserve">
+    <value>Alarm 16</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_BATTERY" xml:space="preserve">
+    <value>Alarm Battery</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH1_AC" xml:space="preserve">
+    <value>Alarm CH1 AC</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH1_DC" xml:space="preserve">
+    <value>Alarm CH1 DC</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH2_AC" xml:space="preserve">
+    <value>Alarm CH2 AC</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH2_DC" xml:space="preserve">
+    <value>Alarm CH2 DC</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH3_AC" xml:space="preserve">
+    <value>Alarm CH3 AC</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH3_DC" xml:space="preserve">
+    <value>Alarm CH3 DC</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH4_AC" xml:space="preserve">
+    <value>Alarm CH4 AC</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH4_DC" xml:space="preserve">
+    <value>Alarm CH4 DC</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH_FREQ" xml:space="preserve">
+    <value>Alarm CH FREQ</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_CH_OFF" xml:space="preserve">
+    <value>Alarm CH OFF</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_DIAGNOSTICS" xml:space="preserve">
+    <value>Alarm Diagnostics</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_EXT_POWERLINE" xml:space="preserve">
+    <value>Alarm EXT Power Line</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_ALARM_PERMANENT_DATA" xml:space="preserve">
+    <value>Alarm Permanent Data</value>
+  </data>
+	<data name="CurrentDiagnosticsValues_HARDWARE_FAILURE" xml:space="preserve">
+    <value>Hardware Failure</value>
+  </data>
+	<data name="FirmwareUploadStatus_FirmwareActivationCompleted" xml:space="preserve">
+    <value>Firmware activation completed</value>
+  </data>
+	<data name="FirmwareUploadStatus_FirmwareActivationFailed" xml:space="preserve">
+    <value>Firmware activation failed</value>
+  </data>
+	<data name="FirmwareUploadStatus_FirmwareActivationStarted" xml:space="preserve">
+    <value>Firmware activation started</value>
+  </data>
+	<data name="FirmwareUploadStatus_FirmwareConsistencyCheckFailed" xml:space="preserve">
+    <value>Firmware compatibility check failed</value>
+  </data>
+	<data name="FirmwareUploadStatus_FirmwareConsistencyCheckInProgress" xml:space="preserve">
+    <value>Firmware compatibility check in progress</value>
+  </data>
+	<data name="FirmwareUploadStatus_FirmwareConsistencyCheckSucceeded" xml:space="preserve">
+    <value>Firmware compatibility check succeded</value>
+  </data>
+	<data name="FirmwareUploadStatus_PreviousFirmwareReactivation" xml:space="preserve">
+    <value>Reactivation previous firmware</value>
+  </data>
+	<data name="FirmwareUploadStatus_UploadCompleted" xml:space="preserve">
+    <value>Upload completed</value>
+  </data>
+	<data name="FirmwareUploadStatus_UploadInactive" xml:space="preserve">
+    <value>Upload Inactive</value>
+  </data>
+	<data name="FirmwareUploadStatus_UploadInProgress" xml:space="preserve">
+    <value>Upload in progress</value>
+  </data>
+	<data name="FirmwareUploadStatus_OtherCodesAvailable" xml:space="preserve">
+    <value>Other codes available</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_80" xml:space="preserve">
+    <value>(UNI) Programmazione fallita o mancata chiusura della stessa</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_81" xml:space="preserve">
+    <value>(UNI) Guasto apparato</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_82" xml:space="preserve">
+    <value>(UNI) Guasto</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_83" xml:space="preserve">
+    <value>(UNI) Guasto T</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_84" xml:space="preserve">
+    <value>(UNI) Apparato da configurare</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_85" xml:space="preserve">
+    <value>(UNI) Apparato funzionante : stato Normale</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_86" xml:space="preserve">
+    <value>(UNI) Apparato in configurazione</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_8D" xml:space="preserve">
+    <value>CPL evento 8D</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEcorEventCode_8E" xml:space="preserve">
+    <value>CPL evento 8E</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEgEventCode_80" xml:space="preserve">
+    <value>Nuovo software metrologico</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEgEventCode_81" xml:space="preserve">
+    <value>Nuovo software applicativo</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEgEventCode_82" xml:space="preserve">
+    <value>Sigillo attivo</value>
+  </data>
+	<data name="CTRUnitsEventCode_CplEgEventCode_83" xml:space="preserve">
+    <value>Reset software</value>
+  </data>
+	<data name="CTRUnitsEventCode_ElgasPicoelcorEventCode_FD" xml:space="preserve">
+    <value>Modifica parametro nell'archivio di configurazione</value>
+  </data>
+	<data name="CTRUnitsEventCode_ElgasPicoelcorEventCode_FE" xml:space="preserve">
+    <value>Modifica parametro nell'archivio di stato</value>
+  </data>
+	<data name="Calibro_G10" xml:space="preserve">
+    <value>G10 (16 mc/h)</value>
+  </data>
+	<data name="Calibro_G100" xml:space="preserve">
+    <value>G100 (160 mc/h)</value>
+  </data>
+	<data name="Calibro_G1000" xml:space="preserve">
+    <value>G1000 (1600 mc/h)</value>
+  </data>
+	<data name="Calibro_G16" xml:space="preserve">
+    <value>G16 (25 mc/h)</value>
+  </data>
+	<data name="Calibro_G160" xml:space="preserve">
+    <value>G160 (250 mc/h)</value>
+  </data>
+	<data name="Calibro_G1600" xml:space="preserve">
+    <value>G1600 (2500 mc/h)</value>
+  </data>
+	<data name="Calibro_G1_6" xml:space="preserve">
+    <value>G1,6 (2,5 mc/h)</value>
+  </data>
+	<data name="Calibro_G25" xml:space="preserve">
+    <value>G25 (40 mc/h)</value>
+  </data>
+	<data name="Calibro_G250" xml:space="preserve">
+    <value>G250 (400 mc/h)</value>
+  </data>
+	<data name="Calibro_G2500" xml:space="preserve">
+    <value>G2500 (4000 mc/h)</value>
+  </data>
+	<data name="Calibro_G2_5" xml:space="preserve">
+    <value>G2,5 (4 mc/h)</value>
+  </data>
+	<data name="Calibro_G4" xml:space="preserve">
+    <value>G4 (6 mc/h)</value>
+  </data>
+	<data name="Calibro_G40" xml:space="preserve">
+    <value>G40 (65 mc/h)</value>
+  </data>
+	<data name="Calibro_G400" xml:space="preserve">
+    <value>G400 (650 mc/h)</value>
+  </data>
+	<data name="Calibro_G4000" xml:space="preserve">
+    <value>G4000 (6500 mc/h)</value>
+  </data>
+	<data name="Calibro_G6" xml:space="preserve">
+    <value>G6 (10 mc/h)</value>
+  </data>
+	<data name="Calibro_G65" xml:space="preserve">
+    <value>G65 (100 mc/h)</value>
+  </data>
+	<data name="Calibro_G650" xml:space="preserve">
+    <value>G650 (1000 mc/h)</value>
+  </data>
+	<data name="Calibro_G6500" xml:space="preserve">
+    <value>G6500 (10000 mc/h)</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_1_Standard" xml:space="preserve">
+    <value>Reboot with loss of data</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_1_DisconnectControl" xml:space="preserve">
+    <value>Manual button connection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_1_PowerFailures" xml:space="preserve">
+    <value>Under limit voltage (phases average)</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_2_PowerFailures" xml:space="preserve">
+    <value>Under limit voltage L1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_3_PowerFailures" xml:space="preserve">
+    <value>Under limit voltage L2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_4_PowerFailures" xml:space="preserve">
+    <value>Under limit voltage L3</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_1_Fraud" xml:space="preserve">
+    <value>Cover open</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_1_Common" xml:space="preserve">
+    <value>Remote port communication start</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_10_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_100_Standard" xml:space="preserve">
+    <value>Parameters take manufacturing values and billing and load profiles values come to zero.</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_100_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_101_Standard" xml:space="preserve">
+    <value>Season change contract 1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_101_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_102_Standard" xml:space="preserve">
+    <value>Season change contract 2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_102_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_103_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_104_Standard" xml:space="preserve">
+    <value>Manual billing</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_104_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_105_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_106_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_107_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_108_Standard" xml:space="preserve">
+    <value>Reset power max contract1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_108_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_109_Standard" xml:space="preserve">
+    <value>Reset power max contract2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_109_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_110_Standard" xml:space="preserve">
+    <value>Reset load profile</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_110_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_111_Standard" xml:space="preserve">
+    <value>Overflow</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_111_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_112_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_113_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_114_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_115_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_116_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_117_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_118_Configuration" xml:space="preserve">
+    <value>ICP curve parameters</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_118_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_119_Firmware" xml:space="preserve">
+    <value>Firmware comm update</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_119_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_120_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_121_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_122_Configuration" xml:space="preserve">
+    <value>Load profile Config</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_122_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_123_Configuration" xml:space="preserve">
+    <value>Power max IP</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_123_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_124_Configuration" xml:space="preserve">
+    <value>Free registers</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_124_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_125_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_126_Configuration" xml:space="preserve">
+    <value>Auto scroll config</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_126_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_127_Configuration" xml:space="preserve">
+    <value>Manual scroll config</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_129_Configuration" xml:space="preserve">
+    <value>Time expose auto scroll changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_130_Configuration" xml:space="preserve">
+    <value>Return time to auto scroll changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_131_Configuration" xml:space="preserve">
+    <value>Monthly billing config contract 1 changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_132_Configuration" xml:space="preserve">
+    <value>Monthly billing config contract 2 changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_133_Configuration" xml:space="preserve">
+    <value>Daily billing config contract 1 changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_134_Configuration" xml:space="preserve">
+    <value>Daily billing config contract 2 changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_127_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_11_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_11_DisconnectControl" xml:space="preserve">
+    <value>Residual power connection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_12_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_12_DisconnectControl" xml:space="preserve">
+    <value>Critical demand period disconnection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_13_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_13_DisconnectControl" xml:space="preserve">
+    <value>Critical demand period connection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_13_QualityOfService" xml:space="preserve">
+    <value>QoS – Under limit voltage (phases average)</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_14_QualityOfService" xml:space="preserve">
+    <value>QoS – Under limit voltage L1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_15_QualityOfService" xml:space="preserve">
+    <value>QoS – Under limit voltage L2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_16_QualityOfService" xml:space="preserve">
+    <value>QoS – Under limit voltage L3</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_13_DemandManagement" xml:space="preserve">
+    <value>Residual power changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_14_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_14_DisconnectControl" xml:space="preserve">
+    <value>ICP control inhibition enabled</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_14_DemandManagement" xml:space="preserve">
+    <value>Residual power no critical demand period begin</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_15_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_15_DisconnectControl" xml:space="preserve">
+    <value>ICP control inhibition disabled</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_15_DemandManagement" xml:space="preserve">
+    <value>Residual power no critical demand period end</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_16_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_16_DisconnectControl" xml:space="preserve">
+    <value>ICP control mode changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_16_DemandManagement" xml:space="preserve">
+    <value>Subscribed power % decrease critical demand period begin</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_17_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_17_QualityOfService" xml:space="preserve">
+    <value>QoS – Over limit voltage (phases average)</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_18_QualityOfService" xml:space="preserve">
+    <value>QoS – Over limit voltage L1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_19_QualityOfService" xml:space="preserve">
+    <value>QoS – Over limit voltage L2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_20_QualityOfService" xml:space="preserve">
+    <value>QoS – Over limit voltage L3</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_17_DemandManagement" xml:space="preserve">
+    <value>Subscribed power % decrease critical demand period end</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_18_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_18_DemandManagement" xml:space="preserve">
+    <value>Absolute value critical demand period begin</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_19_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_19_DemandManagement" xml:space="preserve">
+    <value>Absolute value critical demand period end</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_2_Standard" xml:space="preserve">
+    <value>Reboot without loss of data</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_2_DisconnectControl" xml:space="preserve">
+    <value>Remote disconnection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_2_Fraud" xml:space="preserve">
+    <value>Cover close</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_2_DemandManagement" xml:space="preserve">
+    <value>Reception order: subscribed power % decrease critical demand period</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_2_Common" xml:space="preserve">
+    <value>Remote port communication end</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_20_Standard" xml:space="preserve">
+    <value>Other Errors</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_21_QualityOfService" xml:space="preserve">
+    <value>QoS – Long power failure</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_22_QualityOfService" xml:space="preserve">
+    <value>QoS – Long power failure L1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_23_QualityOfService" xml:space="preserve">
+    <value>QoS – Long power failure L2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_24_QualityOfService" xml:space="preserve">
+    <value>QoS – Long power failure L3</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_21_DemandManagement" xml:space="preserve">
+    <value>Power limit changed during active demand period</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_22_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_23_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_24_Standard" xml:space="preserve">
+    <value>Official change local time Winter -&gt; Summer</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_24_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_25_Standard" xml:space="preserve">
+    <value>Official change local time Summer -&gt; Winter</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_25_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_26_Standard" xml:space="preserve">
+    <value>Power up</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_26_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_27_Standard" xml:space="preserve">
+    <value>Neutral recovery</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_27_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_28_Standard" xml:space="preserve">
+    <value>Changes to ModBus Address or Baud rate</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_28_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_29_Standard" xml:space="preserve">
+    <value>HAN access profile changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_29_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_Standard" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_PowerContract" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_Firmware" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_Synchronization" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_Configuration" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_DisconnectControl" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_PowerFailures" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_QualityOfService" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_Fraud" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_DemandManagement" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_Common" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_255_Standard" xml:space="preserve">
+    <value>Event log has been cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_3_Standard" xml:space="preserve">
+    <value>Power Down</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_3_DisconnectControl" xml:space="preserve">
+    <value>Remote connection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_3_DemandManagement" xml:space="preserve">
+    <value>Reception order: absolute value critical demand periodn</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_3_Common" xml:space="preserve">
+    <value>Optical port communication start</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_4_Standard" xml:space="preserve">
+    <value>Power down in phase 1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_5_Standard" xml:space="preserve">
+    <value>Power down in phase 2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_6_Standard" xml:space="preserve">
+    <value>Power down in phase 3</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_21_Standard" xml:space="preserve">
+    <value>Power up in phase 1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_22_Standard" xml:space="preserve">
+    <value>Power up in phase 2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_23_Standard" xml:space="preserve">
+    <value>Power up in phase 3</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_30_Standard" xml:space="preserve">
+    <value>Other parameters changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_30_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_31_Standard" xml:space="preserve">
+    <value>Communication ports parameters change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_31_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_32_Standard" xml:space="preserve">
+    <value>Reading password change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_32_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_33_Standard" xml:space="preserve">
+    <value>Parameterization password change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_33_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_34_Standard" xml:space="preserve">
+    <value>Firmware password change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_34_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_35_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_36_Standard" xml:space="preserve">
+    <value>Automatic daylight -saving time change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_36_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_37_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_38_Standard" xml:space="preserve">
+    <value>Load profile capture period change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_38_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_39_Standard" xml:space="preserve">
+    <value>Transform ratio changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_39_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_4_DisconnectControl" xml:space="preserve">
+    <value>Power control disconnection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_4_DemandManagement" xml:space="preserve">
+    <value>Reception order: residual power no critical demand period</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_4_Common" xml:space="preserve">
+    <value>Optical port communication end</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_40_Standard" xml:space="preserve">
+    <value>Clock synchronization mode changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_40_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_41_Standard" xml:space="preserve">
+    <value>Active calendar name change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_41_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_42_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_43_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_44_Standard" xml:space="preserve">
+    <value>Closure command prompted contract 1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_44_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_45_PowerContract" xml:space="preserve">
+    <value>Parameters contract 1 changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_45_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_46_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_47_Standard" xml:space="preserve">
+    <value>Special days table contract 1 passive change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_47_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_48_Standard" xml:space="preserve">
+    <value>Seasons table contract 1 passive change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_48_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_49_Standard" xml:space="preserve">
+    <value>Contract 1 passive cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_49_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_5_DisconnectControl" xml:space="preserve">
+    <value>Manual DCP connection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_5_PowerFailures" xml:space="preserve">
+    <value>Over limit voltage (phases average)</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_6_PowerFailures" xml:space="preserve">
+    <value>Over limit voltage L1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_7_PowerFailures" xml:space="preserve">
+    <value>Over limit voltage L2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_8_PowerFailures" xml:space="preserve">
+    <value>Over limit voltage L3</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_5_Fraud" xml:space="preserve">
+    <value>Current without voltage</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_5_Common" xml:space="preserve">
+    <value>HAN port communication start</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_50_Standard" xml:space="preserve">
+    <value>Automatic billing end contract 1 passive change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_50_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_51_Standard" xml:space="preserve">
+    <value>Activation date contract 1 passive change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_51_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_52_Standard" xml:space="preserve">
+    <value>Closure command prompted contract 2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_52_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_53_Standard" xml:space="preserve">
+    <value>Parameters contract 2 changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_53_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_54_Standard" xml:space="preserve">
+    <value>Special days table contract 2 passive change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_54_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_55_Standard" xml:space="preserve">
+    <value>Seasons table contract 2 passive change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_55_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_56_Standard" xml:space="preserve">
+    <value>Contract 2 passive cleared</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_56_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_57_Standard" xml:space="preserve">
+    <value>Automatic billing end contract 2 passive change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_57_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_58_Standard" xml:space="preserve">
+    <value>Activation date contract 2 passive change</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_58_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_59_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_6_DisconnectControl" xml:space="preserve">
+    <value>ICP no trip current exceeded</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_6_Fraud" xml:space="preserve">
+    <value>Communication Fraud detection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_6_Common" xml:space="preserve">
+    <value>HAN port communication end</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_60_Configuration" xml:space="preserve">
+    <value>Power max IP</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_60_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_61_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_62_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_63_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_64_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_65_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_66_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_67_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_69_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_7_Standard" xml:space="preserve">
+    <value>Neutral loss</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_7_DisconnectControl" xml:space="preserve">
+    <value>Disconnect enabled</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_70_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_71_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_72_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_73_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_75_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_76_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_77_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_78_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_79_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_8_Standard" xml:space="preserve">
+    <value>Low battery</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_8_DisconnectControl" xml:space="preserve">
+    <value>Disconnect disabled</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_80_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_81_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_82_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_83_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_84_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_85_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_86_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_87_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_88_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_89_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_9_Standard" xml:space="preserve">
+    <value>Critical internal error</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_9_DisconnectControl" xml:space="preserve">
+    <value>Residual power disconnection</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_9_PowerFailures" xml:space="preserve">
+    <value>Long power failure</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_10_PowerFailures" xml:space="preserve">
+    <value>Long power failure L1</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_11_PowerFailures" xml:space="preserve">
+    <value>Long power failure L2</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_12_PowerFailures" xml:space="preserve">
+    <value>Long power failure L3</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_90_Standard" xml:space="preserve">
+    <value>Time threshold for voltage sags and swells changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_90_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_91_Standard" xml:space="preserve">
+    <value>Time threshold for long power failures (T’) changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_91_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_92_Standard" xml:space="preserve">
+    <value>Nominal voltage (Vn) changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_92_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_93_Standard" xml:space="preserve">
+    <value>Max voltage level changed (+V)</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_93_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_94_Standard" xml:space="preserve">
+    <value>Min voltage level changed (-V)</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_94_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_95_Standard" xml:space="preserve">
+    <value>Threshold for long power failures changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_95_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_96_PowerContract" xml:space="preserve">
+    <value>Contract Power changed</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_96_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_97_Firmware" xml:space="preserve">
+    <value>Firmware update</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_97_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_98_Synchronization" xml:space="preserve">
+    <value>Clock synchronization</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_98_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_99_Standard" xml:space="preserve">
+    <value>Passwords reset to factory default</value>
+  </data>
+	<data name="DLMSJanzEventCode_EventCode_99_DemandManagement" xml:space="preserve">
+    <value>Reserved for future use</value>
+  </data>
+	<data name="DeviceModelNames_JANZ_C3801R4LRF_NBIOT" xml:space="preserve">
+    <value>JANZ C3801R4LRF NBIOT</value>
+  </data>
+	<data name="DeviceModelNames_JANZ_B2801R2R4LRF_NBIOT" xml:space="preserve">
+    <value>JANZ B2801R2R4LRF NBIOT</value>
+  </data>
+	<data name="DeviceOperationType_MPI_G" xml:space="preserve">
+    <value>Reading metering point ID</value>
+  </data>
+	<data name="DeviceOperationType_MPI_S" xml:space="preserve">
+    <value>Writing metering point ID</value>
+  </data>
+	<data name="UnitMeasures_W" xml:space="preserve">
+    <value>W</value>
+  </data>
+	<data name="UnitMeasures_W_Unit" xml:space="preserve">
+    <value>W</value>
+  </data>
+	<data name="UnitMeasures_VA" xml:space="preserve">
+    <value>VA</value>
+  </data>
+	<data name="UnitMeasures_VA_Unit" xml:space="preserve">
+    <value>VA</value>
+  </data>
+	<data name="UnitMeasures_Var" xml:space="preserve">
+    <value>var</value>
+  </data>
+	<data name="UnitMeasures_Var_Unit" xml:space="preserve">
+    <value>var</value>
+  </data>
+	<data name="UnitMeasures_Wh" xml:space="preserve">
+    <value>Wh</value>
+  </data>
+	<data name="UnitMeasures_Wh_Unit" xml:space="preserve">
+    <value>Wh</value>
+  </data>
+	<data name="UnitMeasures_Varh" xml:space="preserve">
+    <value>varh</value>
+  </data>
+	<data name="UnitMeasures_Varh_Unit" xml:space="preserve">
+    <value>varh</value>
+  </data>
+	<data name="UnitMeasures_A" xml:space="preserve">
+    <value>A</value>
+  </data>
+	<data name="UnitMeasures_A_Unit" xml:space="preserve">
+    <value>A</value>
+  </data>
+	<data name="UnitMeasures_V" xml:space="preserve">
+    <value>V</value>
+  </data>
+	<data name="UnitMeasures_V_Unit" xml:space="preserve">
+    <value>V</value>
+  </data>
+	<data name="UnitMeasures_Hz" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+	<data name="UnitMeasures_Hz_Unit" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+	<data name="UnitMeasures_Percent" xml:space="preserve">
+    <value>Percent</value>
+  </data>
+	<data name="UnitMeasures_Percent_Unit" xml:space="preserve">
+    <value>Percent</value>
+  </data>
+	<data name="UnitMeasures_Seconds" xml:space="preserve">
+    <value>sec</value>
+  </data>
+	<data name="UnitMeasures_Seconds_Unit" xml:space="preserve">
+    <value>sec</value>
+  </data>
+	<data name="DeviceOperationType_TEN_G" xml:space="preserve">
+    <value>Reading energy totalizers</value>
+  </data>
+	<data name="DeviceOperationType_VGI_G" xml:space="preserve">
+    <value>Reading instantaneous values</value>
+  </data>
+	<data name="DeviceOperationType_SPS_G" xml:space="preserve">
+    <value>Reading supply state</value>
+  </data>
+	<data name="DeviceOperationType_CSP_A" xml:space="preserve">
+    <value>Close supply</value>
+  </data>
+	<data name="DeviceOperationType_OSP_A" xml:space="preserve">
+    <value>Open supply</value>
+  </data>
+	<data name="DeviceOperationType_SPC_S" xml:space="preserve">
+    <value>Switching supply state</value>
+  </data>
+	<data name="DeviceOperationType_MRF_S" xml:space="preserve">
+    <value>Switching RF modality</value>
+  </data>
+	<data name="TraceLoadProfilePeriod_Period1200" xml:space="preserve">
+    <value>Period 1200</value>
+  </data>
+	<data name="TraceLoadProfilePeriod_Period1800" xml:space="preserve">
+    <value>Period 1800</value>
+  </data>
+	<data name="TraceLoadProfilePeriod_Period300" xml:space="preserve">
+    <value>Period 300</value>
+  </data>
+	<data name="TraceLoadProfilePeriod_Period3600" xml:space="preserve">
+    <value>Period 3600</value>
+  </data>
+	<data name="TraceLoadProfilePeriod_Period600" xml:space="preserve">
+    <value>Period 600</value>
+  </data>
+	<data name="TraceLoadProfilePeriod_Period900" xml:space="preserve">
+    <value>Period 900</value>
+  </data>
+	<data name="DeviceOperationType_LPS_S" xml:space="preserve">
+    <value>Writing load profile settings</value>
+  </data>
+	<data name="DeviceOperationType_LPS_G" xml:space="preserve">
+    <value>Reading load profile settings</value>
+  </data>
+	<data name="DeviceOperationType_DSE_R" xml:space="preserve">
+    <value>Downloading standard events</value>
+  </data>
+	<data name="DeviceOperationType_DPC_R" xml:space="preserve">
+    <value>Downloading power contract events</value>
+  </data>
+	<data name="DeviceOperationType_DFE_R" xml:space="preserve">
+    <value>Downloading firmware events</value>
+  </data>
+	<data name="DeviceOperationType_DSY_R" xml:space="preserve">
+    <value>Downloading synchronization events</value>
+  </data>
+	<data name="DeviceOperationType_DCO_R" xml:space="preserve">
+    <value>Downloading configuration events</value>
+  </data>
+	<data name="DeviceOperationType_DDC_R" xml:space="preserve">
+    <value>Downloading disconnect control events</value>
+  </data>
+	<data name="DeviceOperationType_DPQ_R" xml:space="preserve">
+    <value>Downloading power quality events</value>
+  </data>
+	<data name="DeviceOperationType_DFQ_R" xml:space="preserve">
+    <value>Downloading finished power quality events</value>
+  </data>
+	<data name="DeviceOperationType_DFD_R" xml:space="preserve">
+    <value>Downloading fraud detection events</value>
+  </data>
+	<data name="DeviceOperationType_DDM_R" xml:space="preserve">
+    <value>Downloading demand management events</value>
+  </data>
+	<data name="DeviceOperationType_DCM_R" xml:space="preserve">
+    <value>Downloading common events</value>
+  </data>
+	<data name="DeviceOperationType_DML_R" xml:space="preserve">
+    <value>Downloading billing profile</value>
+  </data>
+	<data name="DeviceOperationType_DTL_R" xml:space="preserve">
+    <value>Downloading load profile</value>
+  </data>
+	<data name="ModemNetworkStatus_AttachingToGPRSNetwork" xml:space="preserve">
+    <value>Attaching to GPRS Network</value>
+  </data>
+	<data name="ModemNetworkStatus_GPRSSetup" xml:space="preserve">
+    <value>GPRS setup</value>
+  </data>
+	<data name="ModemNetworkStatus_InitializingTCPServerListeningPort" xml:space="preserve">
+    <value>Initializing TCP server listening port</value>
+  </data>
+	<data name="ModemNetworkStatus_InitialSetup" xml:space="preserve">
+    <value>Initial setup</value>
+  </data>
+	<data name="ModemNetworkStatus_NoModemDetected" xml:space="preserve">
+    <value>No modem detected</value>
+  </data>
+	<data name="ModemNetworkStatus_SetupCompleted" xml:space="preserve">
+    <value>Setup completed</value>
+  </data>
+	<data name="ModemNetworkStatus_WaitingForGPRSNetwork" xml:space="preserve">
+    <value>Waiting for GPRS Network</value>
+  </data>
+	<data name="ModemNetworkStatus_WaitingForGSMNetwork" xml:space="preserve">
+    <value>Waiting for GSM Network</value>
+  </data>
+	<data name="ModemNetworkStatus_WaitingForIncomingConnections" xml:space="preserve">
+    <value>Waiting for incoming connections</value>
+  </data>
+	<data name="DeviceOperationType_SMO_S" xml:space="preserve">
+    <value>Writing modem status</value>
+  </data>
+	<data name="DeviceReadingKind_ActiveEnergyExport" xml:space="preserve">
+    <value>Active Energy Export</value>
+  </data>
+	<data name="DeviceReadingKind_ActiveEnergyImport" xml:space="preserve">
+    <value>Active Energy Import</value>
+  </data>
+	<data name="DeviceReadingKind_ActivePower" xml:space="preserve">
+    <value>Active Power</value>
+  </data>
+	<data name="DeviceReadingKind_ActivePowerExport" xml:space="preserve">
+    <value>Active Power Export</value>
+  </data>
+	<data name="DeviceReadingKind_ActivePowerImport" xml:space="preserve">
+    <value>Active Power Import</value>
+  </data>
+	<data name="DeviceReadingKind_ApparentEnergyExport" xml:space="preserve">
+    <value>Apparent Energy Export</value>
+  </data>
+	<data name="DeviceReadingKind_ApparentEnergyImport" xml:space="preserve">
+    <value>Apparent Energy Import</value>
+  </data>
+	<data name="DeviceReadingKind_ApparentPower" xml:space="preserve">
+    <value>Apparent Power</value>
+  </data>
+	<data name="DeviceReadingKind_ApparentPowerExport" xml:space="preserve">
+    <value>Apparent Power Export</value>
+  </data>
+	<data name="DeviceReadingKind_ApparentPowerImport" xml:space="preserve">
+    <value>Apparent Power Import</value>
+  </data>
+	<data name="DeviceReadingKind_Current" xml:space="preserve">
+    <value>Current</value>
+  </data>
+	<data name="DeviceReadingKind_Frequency" xml:space="preserve">
+    <value>Frequency</value>
+  </data>
+	<data name="DeviceReadingKind_LineToLineVoltage" xml:space="preserve">
+    <value>Line To Line Voltage</value>
+  </data>
+	<data name="DeviceReadingKind_PhaseAngle" xml:space="preserve">
+    <value>Phase Angle</value>
+  </data>
+	<data name="DeviceReadingKind_PhaseVoltage" xml:space="preserve">
+    <value>Phase Voltage</value>
+  </data>
+	<data name="DeviceReadingKind_PowerFactor" xml:space="preserve">
+    <value>Power Factor</value>
+  </data>
+	<data name="DeviceReadingKind_ReactiveEnergyCapacitive" xml:space="preserve">
+    <value>Reactive Energy Capacitive</value>
+  </data>
+	<data name="DeviceReadingKind_ReactiveEnergyExport" xml:space="preserve">
+    <value>Reactive Energy Export</value>
+  </data>
+	<data name="DeviceReadingKind_ReactiveEnergyImport" xml:space="preserve">
+    <value>Reactive Energy Import</value>
+  </data>
+	<data name="DeviceReadingKind_ReactiveEnergyInductive" xml:space="preserve">
+    <value>Reactive Energy Inductive</value>
+  </data>
+	<data name="DeviceReadingKind_ReactiveEnergyQI" xml:space="preserve">
+    <value>Reactive Energy QI</value>
+  </data>
+	<data name="DeviceReadingKind_ReactiveEnergyQII" xml:space="preserve">
+    <value>Reactive Energy QII</value>
+  </data>
+	<data name="DeviceReadingKind_ReactiveEnergyQIII" xml:space="preserve">
+    <value>Reactive Energy QIII</value>
+  </data>
+	<data name="DeviceReadingKind_ReactiveEnergyQIV" xml:space="preserve">
+    <value>Reactive Energy QIV</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePower" xml:space="preserve">
+    <value>Reactive Power</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePowerCapacitive" xml:space="preserve">
+    <value>Reactive Power Capacitive</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePowerExport" xml:space="preserve">
+    <value>Reactive Power Export</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePowerImport" xml:space="preserve">
+    <value>Reactive Power Import</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePowerInductive" xml:space="preserve">
+    <value>Reactive Power Inductive</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePowerQI" xml:space="preserve">
+    <value>Reactive Power QI</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePowerQII" xml:space="preserve">
+    <value>Reactive Power QII</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePowerQIII" xml:space="preserve">
+    <value>Reactive Power QIII</value>
+  </data>
+	<data name="DeviceReadingKind_ReactivePowerQIV" xml:space="preserve">
+    <value>Reactive Power QIV</value>
+  </data>
+	<data name="DeviceReadingKind_THDI" xml:space="preserve">
+    <value>THDI</value>
+  </data>
+	<data name="DeviceReadingKind_THDV" xml:space="preserve">
+    <value>THDV</value>
+  </data>
+	<data name="DeviceOperationType_INR_G" xml:space="preserve">
+    <value>Reading internal reference</value>
+  </data>
+	<data name="DeviceOperationType_INR_S" xml:space="preserve">
+    <value>Writing internal reference</value>
+  </data>
+	<data name="DeviceModelNames_METERITALIA_EG4EF4_GSM" xml:space="preserve">
+    <value>METER ITALIA GSM</value>
+  </data>
+	<data name="DeviceModelNames_SICONIA_NBIOT" xml:space="preserve">
+    <value>SICONIA NBIOT</value>
+  </data>
+  <data name="DeviceModelNames_FIORENTINI_EXPLORER_MINIDL" xml:space="preserve">
+   <value>FIORENTINI EXPLORER MINI-DL</value>
+ </data>
+  <data name="DeviceModelNames_DeD_IMP_FC" xml:space="preserve">
+   <value>DeD IMP-FC</value>
+ </data>
+</root>

@@ -1,0 +1,33 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.GPS.GeoPositionUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:gpsControls="clr-namespace:RETIAMM.Device.Controls.GPS"
+             DataContext="{Binding Path=GeoPosition}"
+             xmlns:local="clr-namespace:RETIAMM"            
+             mc:Ignorable="d" 
+             d:DesignHeight="60" d:DesignWidth="550">
+    <UserControl.Resources>
+        <Style x:Key="CommaSignStyle" TargetType="Label">
+            <Setter Property="Margin" Value="{StaticResource UWPOnlyRightMargin}"/>
+            <Setter Property="FontFamily" Value="Arial" />
+            <Setter Property="Foreground" Value="Black" />
+            <Setter Property="Content" Value="&#x0326;" />
+            <Setter Property="FontSize" Value="26" />
+            <Setter Property="Padding" Value="1,5,1,1"/>
+        </Style>
+    </UserControl.Resources>
+    <StackPanel>
+        <Label Content="{StaticResource GeoPosition}" Style="{StaticResource UWPControlLabelStyle}"/>
+        <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Left"
+                    Margin="{StaticResource UWPDeviceFieldDefaultMargin}"
+                    local:ValueInfoBindingExtension.ValidationTemplate="{StaticResource UIPropertyValidationTemplate}"
+                    DataContext="{local:ValueInfoBinding Path=GeoPositionChanged}">
+            <gpsControls:GeoCoordinateUserControl DataContext="{Binding Parent.Latitude}"/>
+            <Label Style="{StaticResource CommaSignStyle}"/>
+            <gpsControls:GeoCoordinateUserControl DataContext="{Binding Parent.Longitude}"/>
+        </StackPanel>
+    </StackPanel>
+</UserControl>

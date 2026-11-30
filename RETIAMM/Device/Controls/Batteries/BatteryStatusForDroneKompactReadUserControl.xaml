@@ -1,0 +1,17 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Batteries.BatteryStatusForDroneKompactReadUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             mc:Ignorable="d" 
+             d:DesignHeight="500" d:DesignWidth="500">
+    <StackPanel>
+        <Label Content="{StaticResource BatteryPercent}"
+                   Style="{StaticResource DeviceFieldLabelStyle}" />
+        <TextBox DataContext="{device:DeviceBinding Path=BatteryPercent}" 
+                     Style="{StaticResource DeviceFieldReadonlyTextboxStyle}" />
+    </StackPanel>
+</UserControl>

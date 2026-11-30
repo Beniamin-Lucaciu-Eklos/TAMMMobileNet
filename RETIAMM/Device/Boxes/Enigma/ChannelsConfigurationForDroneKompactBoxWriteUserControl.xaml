@@ -1,0 +1,99 @@
+﻿<UserControl x:Class="RETIAMM.Device.Boxes.Enigma.ChannelsConfigurationForDroneKompactBoxWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"  xmlns:local="clr-namespace:RETIAMM"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+             xmlns:droneKompactControls="clr-namespace:RETIAMM.Device.Controls.Enigma.DroneKompact"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="1000"
+             d:DesignWidth="600"
+             DataContext="{Binding Path=ChannelsConfigurationViewModel}"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <Style BasedOn="{StaticResource UWPBoxDeviceDataStyle}" TargetType="GroupBox">
+            <Setter Property="Header" Value="{StaticResource ChannelsConfiguration}" />
+        </Style>
+        
+        <Style x:Key="ChannelsConfigurationTabItemStyle" TargetType="controls:UWPTabItem" BasedOn="{StaticResource UWPPrimaryTabItemControlStyle}">
+        </Style>
+    </UserControl.Resources>
+
+    <GroupBox>
+        <controls:UWPTabControl Style="{StaticResource UWPSecondaryTabControlWithDeviceDataStyle}">
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel1ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel1Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel2ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel2Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel3ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel3Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel4ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel4Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel5ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel5Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel6ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel6Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel7ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel7Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel8ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel8Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel9ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel9Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}"
+                                 Header="{StaticResource Channel10ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel10Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}" 
+                                 Header="{StaticResource Channel11ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel11Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+            <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}" 
+                                 Header="{StaticResource Channel12ConfigurationHeader}">
+                <StackPanel>
+                    <droneKompactControls:ChannelConfigurationForDroneKompactWriteUserControl DataContext="{Binding Channel12Configuration}" />
+                </StackPanel>
+            </controls:UWPTabItem>
+        </controls:UWPTabControl>
+    </GroupBox>
+</UserControl>

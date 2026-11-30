@@ -1,0 +1,25 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.AnalysisData.ZFormulaWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="300"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <behaviors:UShortValidator x:Key="ushortValidator" />
+    </UserControl.Resources>
+
+    <StackPanel>
+        <Label Content="{StaticResource ZFormula}" Style="{StaticResource DeviceFieldLabelStyle}" />
+        <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedZFormula}"
+                      DisplayMemberPath="Value"
+                      ItemsSource="{Binding Path=Parent.ZFormulas}"
+                      SelectedItem="{Binding Path=Value,
+                                             UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+    </StackPanel>
+</UserControl>

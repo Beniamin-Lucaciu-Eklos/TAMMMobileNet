@@ -1,0 +1,31 @@
+﻿<controls:MetroWindow
+    x:Class="RETIAMM.Device.Controls.Enigma.DroneKompact.PostCardSMSDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:RETIAMM"
+    xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+    xmlns:dkControls ="clr-namespace:RETIAMM.Device.Controls.Enigma.DroneKompact"
+    xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+    Title="{StaticResource PostcardSMS}"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Width="400"
+    Height="250"
+    ResizeMode="NoResize"
+    ShowMaxRestoreButton="False"
+    WindowStartupLocation="CenterScreen"
+    mc:Ignorable="d">
+
+    <Border Padding="{StaticResource UWPFormContentPadding}">
+        <Border Style="{StaticResource UWPBoxContentBorderDefaultStyle}">
+            <StackPanel>
+                <dkControls:LastPostCardReasonWriteUserControl />
+                
+                <Button x:Name="btnProceed"
+                    Command="{Binding ProceedCommand}"
+                    Content="{StaticResource Proceed}"                   
+                    Style="{StaticResource UWPFlatButtonStyle}"/>
+            </StackPanel>
+        </Border>
+    </Border>
+</controls:MetroWindow>

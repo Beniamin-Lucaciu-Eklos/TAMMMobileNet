@@ -1,0 +1,68 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.CloneConfiguration.CloneSettingsWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignWidth="500"
+             mc:Ignorable="d">
+    <StackPanel>
+        <Label Content="{StaticResource Operation}" Style="{StaticResource DeviceFieldLabelStyle}" />
+        <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedCloneConfigurationMode}"
+                  DisplayMemberPath="Value"
+                  ItemsSource="{Binding Path=Parent.CloneConfigurationModes,
+                                        UpdateSourceTrigger=PropertyChanged}"
+                  SelectedItem="{Binding Path=Value,
+                                         UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+
+        <StackPanel Visibility="{Binding XmlImportFileName.Behavior.Visibility, UpdateSourceTrigger=PropertyChanged}">
+            <Label Content="{StaticResource ImportFile}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <Grid local:ValueInfoBindingExtension.ValidationTemplate="{StaticResource UIPropertyValidationTemplate}" DataContext="{local:ValueInfoBinding Path=XmlImportFileName}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBox Grid.Row="0"
+                         Style="{StaticResource DeviceFieldReadonlyTextboxStyle}"
+                         VerticalContentAlignment="Center"
+                         IsReadOnly="True"
+                         Text="{Binding Path=Value,
+                                        UpdateSourceTrigger=PropertyChanged}" />
+
+                <Button Grid.Row="0"
+                        Grid.Column="1"
+                        Command="{Binding Path=Parent.AcquireImportFileCommand}"
+                        Style="{StaticResource UWPImportButtonStyle}"
+                        ToolTip="{StaticResource BrowseForConfigurationPredefinedFile}" Grid.ColumnSpan="2"
+                        VerticalAlignment="Top"/>
+
+            </Grid>
+        </StackPanel>
+
+        <StackPanel Visibility="{Binding XmlExportFileName.Behavior.Visibility, UpdateSourceTrigger=PropertyChanged}">
+            <Label Content="{StaticResource ExportFile}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <Grid local:ValueInfoBindingExtension.ValidationTemplate="{StaticResource UIPropertyValidationTemplate}" DataContext="{local:ValueInfoBinding Path=XmlExportFileName}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBox Grid.Row="0"
+                         Style="{StaticResource DeviceFieldReadonlyTextboxStyle}"
+                         VerticalContentAlignment="Center"
+                         IsReadOnly="True"
+                         Text="{Binding Path=Value,
+                                        UpdateSourceTrigger=PropertyChanged}" />
+
+                <Button Grid.Row="0"
+                        Grid.Column="1"
+                        Command="{Binding Path=Parent.AcquireExportFileCommand}"
+                        Style="{StaticResource UWPImportButtonStyle}"
+                        VerticalAlignment="Top"
+                        ToolTip="{StaticResource BrowseForConfigurationPredefinedFile}" />
+
+            </Grid>
+        </StackPanel>
+    </StackPanel>
+</UserControl>

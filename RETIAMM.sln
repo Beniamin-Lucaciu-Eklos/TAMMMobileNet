@@ -1,0 +1,341 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2010
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Libraries", "Libraries", "{CB8397B9-9E85-4D15-ABD5-AD844C1751D7}"
+	ProjectSection(SolutionItems) = preProject
+		Libraries\DBEnum.dll = Libraries\DBEnum.dll
+		Libraries\Microsoft.Practices.Unity.dll = Libraries\Microsoft.Practices.Unity.dll
+		Libraries\Microsoft.VC80.CRT.manifest = Libraries\Microsoft.VC80.CRT.manifest
+		Libraries\msvcm80.dll = Libraries\msvcm80.dll
+		Libraries\msvcp80.dll = Libraries\msvcp80.dll
+		Libraries\msvcr110.dll = Libraries\msvcr110.dll
+		Libraries\msvcr80.dll = Libraries\msvcr80.dll
+		Libraries\SimpleOrm.dll = Libraries\SimpleOrm.dll
+		Libraries\SlimCryptoLib.dll = Libraries\SlimCryptoLib.dll
+		Libraries\sqlceca35.dll = Libraries\sqlceca35.dll
+		Libraries\sqlcecompact35.dll = Libraries\sqlcecompact35.dll
+		Libraries\SqlCEDAL.dll = Libraries\SqlCEDAL.dll
+		Libraries\sqlceer35EN.dll = Libraries\sqlceer35EN.dll
+		Libraries\sqlceer35IT.dll = Libraries\sqlceer35IT.dll
+		Libraries\sqlceme35.dll = Libraries\sqlceme35.dll
+		Libraries\sqlceoledb35.dll = Libraries\sqlceoledb35.dll
+		Libraries\sqlceqp35.dll = Libraries\sqlceqp35.dll
+		Libraries\sqlcese35.dll = Libraries\sqlcese35.dll
+		Libraries\System.Data.SqlServerCe.dll = Libraries\System.Data.SqlServerCe.dll
+		Libraries\System.Windows.Interactivity.dll = Libraries\System.Windows.Interactivity.dll
+		Libraries\System.Windows.Interactivity.xml = Libraries\System.Windows.Interactivity.xml
+		Libraries\TAFramework.Configuration.dll = Libraries\TAFramework.Configuration.dll
+		Libraries\TAFramework.Core.dll = Libraries\TAFramework.Core.dll
+		Libraries\TAFramework.Utilities.dll = Libraries\TAFramework.Utilities.dll
+		Libraries\tsmwrap-cs.dll = Libraries\tsmwrap-cs.dll
+		Libraries\tsmwrap.dll = Libraries\tsmwrap.dll
+		Libraries\TUFramework.Configuration.dll = Libraries\TUFramework.Configuration.dll
+		Libraries\TUFramework.DataAccessLayer.dll = Libraries\TUFramework.DataAccessLayer.dll
+		Libraries\TUFramework.Logging.dll = Libraries\TUFramework.Logging.dll
+		Libraries\TUFramework.Utilities.dll = Libraries\TUFramework.Utilities.dll
+		Data Templates\WorkOrderOutcome1.0.xsd = Data Templates\WorkOrderOutcome1.0.xsd
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data Templates", "Data Templates", "{E182C263-E6DC-4FB8-BC7B-6843146F950F}"
+	ProjectSection(SolutionItems) = preProject
+		Data Templates\ConfigurationForImport.169.xml = Data Templates\ConfigurationForImport.169.xml
+		Data Templates\ConfigurationForImport1-HM.xml = Data Templates\ConfigurationForImport1-HM.xml
+		Data Templates\ConfigurationForImport1.1.xml = Data Templates\ConfigurationForImport1.1.xml
+		Data Templates\ConfigurationForImport1.xml = Data Templates\ConfigurationForImport1.xml
+		Data Templates\DeviceKeysDigicomForImportV1.xml = Data Templates\DeviceKeysDigicomForImportV1.xml
+		Data Templates\DeviceKeysForImport - 55AA55AA55AA55AA55AA55AA55AA55AA V1.xml = Data Templates\DeviceKeysForImport - 55AA55AA55AA55AA55AA55AA55AA55AA V1.xml
+		Data Templates\DeviceKeysForImportV1.xml = Data Templates\DeviceKeysForImportV1.xml
+		Data Templates\DeviceKeysForImportV2.xml = Data Templates\DeviceKeysForImportV2.xml
+		Data Templates\DeviceKeysForImportWithKey1V1.xml = Data Templates\DeviceKeysForImportWithKey1V1.xml
+		Data Templates\PreProtectedForImport.xml = Data Templates\PreProtectedForImport.xml
+		Data Templates\RETIAMMBLTypes1.0.xsd = Data Templates\RETIAMMBLTypes1.0.xsd
+		Data Templates\RETIAMMConfiguration1.0.xsd = Data Templates\RETIAMMConfiguration1.0.xsd
+		Data Templates\RETIAMMConfigurationParams1.0.xsd = Data Templates\RETIAMMConfigurationParams1.0.xsd
+		Data Templates\RETIAMMMobile Integration launcher.bat = Data Templates\RETIAMMMobile Integration launcher.bat
+		Data Templates\RETIAMMWorkOrder1.0.xsd = Data Templates\RETIAMMWorkOrder1.0.xsd
+		Data Templates\SampleRETIAMMConfig.xml = Data Templates\SampleRETIAMMConfig.xml
+		Data Templates\twsRETIAMM.sdf = Data Templates\twsRETIAMM.sdf
+		Data Templates\WorkOrderForImport.xml = Data Templates\WorkOrderForImport.xml
+		Data Templates\WorkOrderForImport.xsd = Data Templates\WorkOrderForImport.xsd
+		Data Templates\WorkOrderForImport1.0.xml = Data Templates\WorkOrderForImport1.0.xml
+		Data Templates\WorkOrderOutcome.xml = Data Templates\WorkOrderOutcome.xml
+		Data Templates\WorkOrderOutcome.xsd = Data Templates\WorkOrderOutcome.xsd
+		Data Templates\WorkOrderOutcome1.0.xml = Data Templates\WorkOrderOutcome1.0.xml
+		Data Templates\WorkOrderOutcome1.0.xsd = Data Templates\WorkOrderOutcome1.0.xsd
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Contracts", "RETIAMM.Contracts\RETIAMM.Contracts.csproj", "{28538390-44F9-474D-95F9-278EC6109D0A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Common", "RETIAMM.Common\RETIAMM.Common.csproj", "{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Resources", "RETIAMM.Resources\RETIAMM.Resources.csproj", "{D494DC80-A08A-4363-9667-BA1CC8B1BFED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Comm", "RETIAMM.Comm\RETIAMM.Comm.csproj", "{177531E7-3C0D-4F4D-A351-64FA1D7C702C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.BL", "RETIAMM.BL\RETIAMM.BL.csproj", "{8A499D11-769D-462A-86D1-C6B16B637A72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.MVVM", "RETIAMM.MVVM\RETIAMM.MVVM.csproj", "{99C7DED6-9C74-426A-B505-2086008BE8BD}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED} = {D494DC80-A08A-4363-9667-BA1CC8B1BFED}
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165} = {E29E4589-EBE4-447D-B0E9-9D5A93DFB165}
+		{28538390-44F9-474D-95F9-278EC6109D0A} = {28538390-44F9-474D-95F9-278EC6109D0A}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM", "RETIAMM\RETIAMM.csproj", "{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Client", "RETIAMM.Client\RETIAMM.Client.csproj", "{81F762BC-919C-4754-862E-A9290E0A51EC}"
+	ProjectSection(ProjectDependencies) = postProject
+		{93456811-D2D6-457C-9C11-56CC35928FCE} = {93456811-D2D6-457C-9C11-56CC35928FCE}
+		{8A499D11-769D-462A-86D1-C6B16B637A72} = {8A499D11-769D-462A-86D1-C6B16B637A72}
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F} = {EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690} = {A68A2C3C-34CA-4105-82DA-6F46EAFCD690}
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC} = {7BFF346B-40D7-4EB7-9455-A625D2405DEC}
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED} = {D494DC80-A08A-4363-9667-BA1CC8B1BFED}
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165} = {E29E4589-EBE4-447D-B0E9-9D5A93DFB165}
+		{28538390-44F9-474D-95F9-278EC6109D0A} = {28538390-44F9-474D-95F9-278EC6109D0A}
+		{99C7DED6-9C74-426A-B505-2086008BE8BD} = {99C7DED6-9C74-426A-B505-2086008BE8BD}
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17} = {439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C} = {177531E7-3C0D-4F4D-A351-64FA1D7C702C}
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A} = {74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Comm.Dlms", "RETIAMM.Comm.Dlms\RETIAMM.Comm.Dlms.csproj", "{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Comm.Ctr", "RETIAMM.Comm.Ctr\RETIAMM.Comm.Ctr.csproj", "{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Comm.IEC21", "RETIAMM.Comm.IEC21\RETIAMM.Comm.IEC21.csproj", "{93456811-D2D6-457C-9C11-56CC35928FCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Comm.Enigma", "RETIAMM.Comm.Enigma\RETIAMM.Comm.Enigma.csproj", "{7BFF346B-40D7-4EB7-9455-A625D2405DEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.ClientInternalTest", "RETIAMM.ClientInternalTest\RETIAMM.ClientInternalTest.csproj", "{AB7AF1A3-D000-498D-B15E-6A2BDC987B96}"
+	ProjectSection(ProjectDependencies) = postProject
+		{93456811-D2D6-457C-9C11-56CC35928FCE} = {93456811-D2D6-457C-9C11-56CC35928FCE}
+		{8A499D11-769D-462A-86D1-C6B16B637A72} = {8A499D11-769D-462A-86D1-C6B16B637A72}
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F} = {EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690} = {A68A2C3C-34CA-4105-82DA-6F46EAFCD690}
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC} = {7BFF346B-40D7-4EB7-9455-A625D2405DEC}
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED} = {D494DC80-A08A-4363-9667-BA1CC8B1BFED}
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165} = {E29E4589-EBE4-447D-B0E9-9D5A93DFB165}
+		{28538390-44F9-474D-95F9-278EC6109D0A} = {28538390-44F9-474D-95F9-278EC6109D0A}
+		{99C7DED6-9C74-426A-B505-2086008BE8BD} = {99C7DED6-9C74-426A-B505-2086008BE8BD}
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17} = {439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C} = {177531E7-3C0D-4F4D-A351-64FA1D7C702C}
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A} = {74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Comm.Modbus", "RETIAMM.Comm.Modbus\RETIAMM.Comm.Modbus.csproj", "{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Tools", "RETIAMM.Tools\RETIAMM.Tools.csproj", "{1E2A3958-474A-4F24-ADA6-0DA807AD521E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RETIAMM.Tools.Client", "RETIAMM.Tools.Client\RETIAMM.Tools.Client.csproj", "{61DF60FF-CC82-496E-9D9D-ED51E2102863}"
+	ProjectSection(ProjectDependencies) = postProject
+		{93456811-D2D6-457C-9C11-56CC35928FCE} = {93456811-D2D6-457C-9C11-56CC35928FCE}
+		{8A499D11-769D-462A-86D1-C6B16B637A72} = {8A499D11-769D-462A-86D1-C6B16B637A72}
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690} = {A68A2C3C-34CA-4105-82DA-6F46EAFCD690}
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E} = {1E2A3958-474A-4F24-ADA6-0DA807AD521E}
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC} = {7BFF346B-40D7-4EB7-9455-A625D2405DEC}
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED} = {D494DC80-A08A-4363-9667-BA1CC8B1BFED}
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165} = {E29E4589-EBE4-447D-B0E9-9D5A93DFB165}
+		{28538390-44F9-474D-95F9-278EC6109D0A} = {28538390-44F9-474D-95F9-278EC6109D0A}
+		{99C7DED6-9C74-426A-B505-2086008BE8BD} = {99C7DED6-9C74-426A-B505-2086008BE8BD}
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17} = {439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C} = {177531E7-3C0D-4F4D-A351-64FA1D7C702C}
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A} = {74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{22548D79-4327-4EB8-A296-5D202EC0B954}"
+	ProjectSection(SolutionItems) = preProject
+		ChangeLog.md = ChangeLog.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug Test Features|x86 = Debug Test Features|x86
+		Debug Tools|x86 = Debug Tools|x86
+		Debug|x86 = Debug|x86
+		Release Internal Test|x86 = Release Internal Test|x86
+		Release Tools|x86 = Release Tools|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Debug Test Features|x86.ActiveCfg = Debug Test Features|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Debug Test Features|x86.Build.0 = Debug Test Features|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Debug Tools|x86.ActiveCfg = Debug Test Features|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Debug Tools|x86.Build.0 = Debug Test Features|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Debug|x86.ActiveCfg = Debug|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Debug|x86.Build.0 = Debug|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Release Internal Test|x86.Build.0 = Release|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Release Tools|x86.ActiveCfg = Release|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Release Tools|x86.Build.0 = Release|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Release|x86.ActiveCfg = Release|x86
+		{28538390-44F9-474D-95F9-278EC6109D0A}.Release|x86.Build.0 = Release|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Debug Test Features|x86.Build.0 = Debug|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Debug Tools|x86.Build.0 = Debug|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Debug|x86.ActiveCfg = Debug|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Debug|x86.Build.0 = Debug|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Release Internal Test|x86.Build.0 = Release|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Release Tools|x86.ActiveCfg = Release|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Release Tools|x86.Build.0 = Release|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Release|x86.ActiveCfg = Release|x86
+		{E29E4589-EBE4-447D-B0E9-9D5A93DFB165}.Release|x86.Build.0 = Release|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Debug Test Features|x86.Build.0 = Debug|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Debug Tools|x86.Build.0 = Debug|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Debug|x86.ActiveCfg = Debug|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Debug|x86.Build.0 = Debug|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Release Internal Test|x86.Build.0 = Release|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Release Tools|x86.ActiveCfg = Release|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Release Tools|x86.Build.0 = Release|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Release|x86.ActiveCfg = Release|x86
+		{D494DC80-A08A-4363-9667-BA1CC8B1BFED}.Release|x86.Build.0 = Release|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Debug Test Features|x86.Build.0 = Debug|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Debug Tools|x86.Build.0 = Debug|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Debug|x86.ActiveCfg = Debug|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Debug|x86.Build.0 = Debug|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Release Internal Test|x86.Build.0 = Release|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Release Tools|x86.ActiveCfg = Release|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Release Tools|x86.Build.0 = Release|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Release|x86.ActiveCfg = Release|x86
+		{177531E7-3C0D-4F4D-A351-64FA1D7C702C}.Release|x86.Build.0 = Release|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Debug Test Features|x86.Build.0 = Debug|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Debug Tools|x86.Build.0 = Debug|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Debug|x86.ActiveCfg = Debug|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Debug|x86.Build.0 = Debug|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Release Internal Test|x86.Build.0 = Release|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Release Tools|x86.ActiveCfg = Release|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Release Tools|x86.Build.0 = Release|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Release|x86.ActiveCfg = Release|x86
+		{8A499D11-769D-462A-86D1-C6B16B637A72}.Release|x86.Build.0 = Release|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Debug Test Features|x86.Build.0 = Debug|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Debug Tools|x86.Build.0 = Debug|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Debug|x86.ActiveCfg = Debug|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Debug|x86.Build.0 = Debug|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Release Internal Test|x86.Build.0 = Release|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Release Tools|x86.ActiveCfg = Release|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Release Tools|x86.Build.0 = Release|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Release|x86.ActiveCfg = Release|x86
+		{99C7DED6-9C74-426A-B505-2086008BE8BD}.Release|x86.Build.0 = Release|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Debug Test Features|x86.Build.0 = Debug|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Debug Tools|x86.Build.0 = Debug|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Debug|x86.ActiveCfg = Debug|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Debug|x86.Build.0 = Debug|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Release Internal Test|x86.Build.0 = Release|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Release Tools|x86.ActiveCfg = Release|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Release|x86.ActiveCfg = Release|x86
+		{EFF9B71F-41D2-45A3-8E51-C22848CC5A1F}.Release|x86.Build.0 = Release|x86
+		{81F762BC-919C-4754-862E-A9290E0A51EC}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{81F762BC-919C-4754-862E-A9290E0A51EC}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{81F762BC-919C-4754-862E-A9290E0A51EC}.Debug|x86.ActiveCfg = Debug|x86
+		{81F762BC-919C-4754-862E-A9290E0A51EC}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{81F762BC-919C-4754-862E-A9290E0A51EC}.Release Tools|x86.ActiveCfg = Release|x86
+		{81F762BC-919C-4754-862E-A9290E0A51EC}.Release|x86.ActiveCfg = Release|x86
+		{81F762BC-919C-4754-862E-A9290E0A51EC}.Release|x86.Build.0 = Release|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Debug Test Features|x86.Build.0 = Debug|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Debug Tools|x86.Build.0 = Debug|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Debug|x86.ActiveCfg = Debug|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Debug|x86.Build.0 = Debug|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Release Internal Test|x86.Build.0 = Release|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Release Tools|x86.ActiveCfg = Release|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Release Tools|x86.Build.0 = Release|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Release|x86.ActiveCfg = Release|x86
+		{74CC0FF3-F0CB-4388-9AA6-CEB9BFB1553A}.Release|x86.Build.0 = Release|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Debug Test Features|x86.Build.0 = Debug|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Debug Tools|x86.Build.0 = Debug|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Debug|x86.ActiveCfg = Debug|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Debug|x86.Build.0 = Debug|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Release Internal Test|x86.Build.0 = Release|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Release Tools|x86.ActiveCfg = Release|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Release Tools|x86.Build.0 = Release|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Release|x86.ActiveCfg = Release|x86
+		{A68A2C3C-34CA-4105-82DA-6F46EAFCD690}.Release|x86.Build.0 = Release|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Debug Test Features|x86.Build.0 = Debug|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Debug Tools|x86.Build.0 = Debug|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Debug|x86.ActiveCfg = Debug|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Debug|x86.Build.0 = Debug|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Release Internal Test|x86.Build.0 = Release|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Release Tools|x86.ActiveCfg = Release|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Release Tools|x86.Build.0 = Release|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Release|x86.ActiveCfg = Release|x86
+		{93456811-D2D6-457C-9C11-56CC35928FCE}.Release|x86.Build.0 = Release|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Debug Test Features|x86.Build.0 = Debug|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Debug Tools|x86.Build.0 = Debug|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Debug|x86.ActiveCfg = Debug|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Debug|x86.Build.0 = Debug|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Release Internal Test|x86.Build.0 = Release|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Release Tools|x86.ActiveCfg = Release|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Release Tools|x86.Build.0 = Release|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Release|x86.ActiveCfg = Release|x86
+		{7BFF346B-40D7-4EB7-9455-A625D2405DEC}.Release|x86.Build.0 = Release|x86
+		{AB7AF1A3-D000-498D-B15E-6A2BDC987B96}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{AB7AF1A3-D000-498D-B15E-6A2BDC987B96}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{AB7AF1A3-D000-498D-B15E-6A2BDC987B96}.Debug|x86.ActiveCfg = Debug|x86
+		{AB7AF1A3-D000-498D-B15E-6A2BDC987B96}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{AB7AF1A3-D000-498D-B15E-6A2BDC987B96}.Release Internal Test|x86.Build.0 = Release|x86
+		{AB7AF1A3-D000-498D-B15E-6A2BDC987B96}.Release Tools|x86.ActiveCfg = Release|x86
+		{AB7AF1A3-D000-498D-B15E-6A2BDC987B96}.Release|x86.ActiveCfg = Release|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Debug Test Features|x86.Build.0 = Debug|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Debug Tools|x86.Build.0 = Debug|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Debug|x86.ActiveCfg = Debug|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Debug|x86.Build.0 = Debug|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Release Internal Test|x86.Build.0 = Release|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Release Tools|x86.ActiveCfg = Release|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Release Tools|x86.Build.0 = Release|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Release|x86.ActiveCfg = Release|x86
+		{439BE4E3-A8DF-46D3-AC3E-059FF4DAAC17}.Release|x86.Build.0 = Release|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Debug Tools|x86.Build.0 = Debug|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Debug|x86.ActiveCfg = Debug|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Debug|x86.Build.0 = Debug|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Release Tools|x86.ActiveCfg = Release|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Release Tools|x86.Build.0 = Release|x86
+		{1E2A3958-474A-4F24-ADA6-0DA807AD521E}.Release|x86.ActiveCfg = Release|x86
+		{61DF60FF-CC82-496E-9D9D-ED51E2102863}.Debug Test Features|x86.ActiveCfg = Debug|x86
+		{61DF60FF-CC82-496E-9D9D-ED51E2102863}.Debug Tools|x86.ActiveCfg = Debug|x86
+		{61DF60FF-CC82-496E-9D9D-ED51E2102863}.Debug|x86.ActiveCfg = Debug|x86
+		{61DF60FF-CC82-496E-9D9D-ED51E2102863}.Release Internal Test|x86.ActiveCfg = Release|x86
+		{61DF60FF-CC82-496E-9D9D-ED51E2102863}.Release Tools|x86.ActiveCfg = Release|x86
+		{61DF60FF-CC82-496E-9D9D-ED51E2102863}.Release Tools|x86.Build.0 = Release|x86
+		{61DF60FF-CC82-496E-9D9D-ED51E2102863}.Release|x86.ActiveCfg = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C2322D1-0A79-4A5A-B740-42B79963335D}
+	EndGlobalSection
+EndGlobal

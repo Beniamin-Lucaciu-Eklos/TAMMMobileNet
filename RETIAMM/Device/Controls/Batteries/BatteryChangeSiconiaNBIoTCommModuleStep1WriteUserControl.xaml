@@ -1,0 +1,41 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Batteries.BatteryChangeSiconiaNBIoTCommModuleStep1WriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             MinHeight="{StaticResource DefaultWizardStepHeight}"
+             MaxHeight="{StaticResource DefaultWizardStepHeight}"
+             d:DesignHeight="300"
+             d:DesignWidth="800"
+             mc:Ignorable="d">
+
+    <DockPanel LastChildFill="True">
+        <Button x:Name="btnM1"
+                Command="{Binding CommModuleBatteryChangeStartCommand}"
+                Content="{StaticResource StartOperation}"
+                DockPanel.Dock="Bottom"
+                Style="{StaticResource UWPFlatCenteredButtonStyle}" />
+
+        <StackPanel Margin="0">
+            <Label Style="{StaticResource DeviceFieldDocumentationWithBottomMarginLabelStyle}">
+                <TextBlock Text="{StaticResource SiconiaNBIoTCommModuleBatteryChangeStep1Text1}" TextWrapping="Wrap" />
+            </Label>
+
+            <StackPanel>
+                <Label Content="{StaticResource BatteryChangeMaxDuration}" Style="{StaticResource DeviceFieldLabelStyle}" />
+                <TextBox DataContext="{local:ValueInfoBinding Path=TotOperationDurationMinutes}" 
+                        Style="{StaticResource DeviceUIPropertyTargetValueTextEditStyle}"
+                        MinWidth="200"
+                        HorizontalAlignment="Left">
+                    <i:Interaction.Behaviors>
+                        <behaviors:NumericTextBoxBehavior Validator="{Binding Parent.TotOperationDurationMinutesValidator}" />
+                    </i:Interaction.Behaviors>
+                </TextBox>
+            </StackPanel>
+
+        </StackPanel>
+    </DockPanel>
+</UserControl>

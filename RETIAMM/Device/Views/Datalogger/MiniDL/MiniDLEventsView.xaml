@@ -1,0 +1,87 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.Device.Views.Datalogger.MiniDLEventsView"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:local="clr-namespace:RETIAMM"
+                      xmlns:device="clr-namespace:RETIAMM.Device"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                      xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+                      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                      Title="{Binding Path=HeaderTitle, UpdateSourceTrigger=PropertyChanged}"
+                      Width="600"
+                      Height="700"
+                      d:DesignHeight="400"
+                      d:DesignWidth="700"
+                      ShowMinButton="False"
+                      WindowStartupLocation="CenterScreen"
+                      mc:Ignorable="d">
+
+    <controls:MetroWindow.Resources>
+    </controls:MetroWindow.Resources>
+    
+    <Grid>
+        <DockPanel LastChildFill="True">
+            <Border DockPanel.Dock="Bottom" Style="{StaticResource UWPPrimaryBottomBorderHeaderStyle}">
+                <TextBlock Style="{DynamicResource UWPPrimaryBottomBorderHeaderTextBlockStyle}">
+                            <Run Text="{Binding ElementName=lstBoxEvents, Path=Items.Count, Mode=OneWay}" />
+                            <Run Text="{StaticResource ElementiLetti}" />
+                </TextBlock>
+            </Border>
+
+            <GroupBox Header="{StaticResource EventsDatabaseDownload}" Style="{StaticResource NoHeaderMetroGroupBoxWithoutPadding}">
+                <ListView Name="lstBoxEvents"
+                                      DataContext="{local:ValueInfoBinding Path=SelectedEvent}"
+                                      ItemContainerStyle="{StaticResource UWPDeviceEventsListViewItemStyle}"
+                                      ItemsSource="{Binding Parent.Events}"
+                                      SelectedItem="{Binding Value,
+                                                             UpdateSourceTrigger=PropertyChanged}"
+                                      Style="{StaticResource UWPDeviceEventsListStyle}">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel>
+                                <TextBlock Style="{StaticResource UWPListItemTextBlockWithBottomMarginStyle}" Text="{Binding AlarmTitle}" />
+                                <TextBlock Style="{StaticResource UWPListItemTextBlockWithBottomMarginStyle}" Text="{Binding AlarmDescription}" />
+
+                                <StackPanel Visibility="{Binding Path=HasDiagnostics, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}">
+                                    <!--<Label Content="{StaticResource Diagnostics}" Style="{StaticResource UWPControlLabelStyle}" Margin="{StaticResource UWPListRowContentMargin}" />-->
+
+                                    <Label Content="{StaticResource DigitalInput1Status}"
+                                                       DataContext="{device:DeviceBinding Path=DigitalInput1Status}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource DigitalInput2Status}"
+                                                       DataContext="{device:DeviceBinding Path=DigitalInput2Status}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource GeneralAlarm}"
+                                                       DataContext="{device:DeviceBinding Path=GeneralAlarm}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource BatteryLevelCritical}"
+                                                       DataContext="{device:DeviceBinding Path=BatteryLevelCritical}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource AlarmSensor1}"
+                                                       DataContext="{device:DeviceBinding Path=AlarmSensor1}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource AlarmSensor2}"
+                                                       DataContext="{device:DeviceBinding Path=AlarmSensor2}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource RTCError}"
+                                                       DataContext="{device:DeviceBinding Path=RTCError}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource AlarmLogged}"
+                                                       DataContext="{device:DeviceBinding Path=AlarmLogged}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource CommunicationError}"
+                                                       DataContext="{device:DeviceBinding Path=CommunicationError}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                    <Label Content="{StaticResource ConversionError}"
+                                                       DataContext="{device:DeviceBinding Path=ConversionError}"
+                                                       Style="{StaticResource LogCurrentDiagnosticsFlagStyle}" />
+                                </StackPanel>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </GroupBox>
+        </DockPanel>
+    </Grid>
+</controls:MetroWindow>

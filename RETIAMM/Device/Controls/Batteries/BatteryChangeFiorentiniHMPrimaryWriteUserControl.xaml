@@ -1,0 +1,25 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Batteries.BatteryChangeFiorentiniHMPrimaryWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:wizard="clr-namespace:RETIAMM.MVVM.Wizard;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="690"
+             d:DesignWidth="1200"
+             DataContext="{Binding PrimaryBatteryChangeFiorentiniHMWizard}"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/Wizard/WizardDictionary.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <wizard:WizardView x:Name="wizardHost"
+                       Margin="0"
+                       DockPanel.Dock="Top"
+                       Style="{StaticResource WizardRoundedStyle}" />
+
+</UserControl>

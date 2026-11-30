@@ -1,0 +1,61 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Batteries.BatteryChangeFiorentiniExplorerPlusReadUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="850"
+             d:DesignWidth="1200"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <Style x:Key="ImageStyle" TargetType="{x:Type Image}">
+            <Setter Property="MaxWidth" Value="250" />
+            <Setter Property="Margin" Value="0,0,0,0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+        </Style>
+    </UserControl.Resources>
+
+    <StackPanel>
+        <Label Style="{StaticResource DeviceFieldDocumentationWithBottomMarginLabelStyle}">
+            <TextBlock Text="{StaticResource ExplorerPlusCambioBatteriaStephw1}" TextWrapping="Wrap" />
+        </Label>
+
+        <StackPanel>
+            <Image Source="{x:Static helpers:ResourcesHelper.ImageBatteryExplorerPlus}" Style="{StaticResource ImageStyle}" />
+        </StackPanel>
+
+        <Label Style="{StaticResource DeviceFieldDocumentationWithTopBottomMarginLabelStyle}">
+            <TextBlock Text="{StaticResource ExplorerPlusCambioBatteriaStephw2}" TextWrapping="Wrap" />
+        </Label>
+
+        <Label Style="{StaticResource DeviceFieldDocumentationWithBottomMarginLabelStyle}">
+            <TextBlock Text="{StaticResource ExplorerPlusCambioBatteriaStep1}" TextWrapping="Wrap" />
+        </Label>
+
+        <Image Source="{x:Static helpers:ResourcesHelper.Display1Explorerplus}" Style="{StaticResource ImageStyle}" />
+
+        <Label Style="{StaticResource DeviceFieldDocumentationWithTopBottomMarginLabelStyle}">
+            <TextBlock Text="{StaticResource ExplorerPlusCambioBatteriaStep2}" TextWrapping="Wrap" />
+        </Label>
+
+        <Image Source="{x:Static helpers:ResourcesHelper.DisplayLoginExplorerPlus}" Style="{StaticResource ImageStyle}" />
+
+        <Label Style="{StaticResource DeviceFieldDocumentationWithTopBottomMarginLabelStyle}">
+            <TextBlock Text="{StaticResource ExplorerPlusCambioBatteriaStep3}" TextWrapping="Wrap" />
+        </Label>
+
+        <Label Style="{StaticResource DeviceFieldDocumentationWithBottomMarginLabelStyle}">
+            <TextBlock Text="{StaticResource ExplorerPlusCambioBatteriaStep4}" TextWrapping="Wrap" />
+        </Label>
+
+        <Label Style="{StaticResource DeviceFieldDocumentationWithBottomMarginLabelStyle}">
+            <TextBlock Text="{StaticResource ExplorerPlusCambioBatteriaStep5}" TextWrapping="Wrap" />
+        </Label>
+
+        <Label Style="{StaticResource DeviceFieldDocumentationWithBottomMarginLabelStyle}">
+            <TextBlock Text="{StaticResource ExplorerPlusCambioBatteriaStep6}" TextWrapping="Wrap" />
+        </Label>
+    </StackPanel>
+</UserControl>

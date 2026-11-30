@@ -1,0 +1,94 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.CustomUI.MessageBoxEx"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                      Title="MessageBox"
+                      d:DesignHeight="300"
+                      d:DesignWidth="500"
+                      ResizeMode="NoResize"
+                      ShowCloseButton="False"
+                      ShowIconOnTitleBar="False"
+                      ShowInTaskbar="False"
+                      ShowMaxRestoreButton="False"
+                      ShowMinButton="False"
+                      SizeToContent="WidthAndHeight"
+                      Topmost="True"
+                      WindowStartupLocation="CenterScreen"
+                      mc:Ignorable="d">
+
+    <Window.Resources>
+        <Style BasedOn="{StaticResource {x:Type Button}}" TargetType="{x:Type Button}">
+            <Setter Property="Padding" Value="10,3" />
+            <Setter Property="Margin" Value="10,0" />
+            <Setter Property="MinWidth" Value="90" />
+        </Style>
+
+        <Style x:Key="ImageStyle" TargetType="{x:Type Image}">
+            <Setter Property="Width" Value="32" />
+            <Setter Property="Height" Value="32" />
+            <Setter Property="Margin" Value="0,-8,0,0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+
+        <Style x:Key="MessageTextBlockStyle" TargetType="{x:Type TextBlock}">
+            <Setter Property="Margin" Value="20,0,0,0" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+
+        <Thickness x:Key="TextDescriptionLayoutMargin"
+                   Bottom="0"
+                   Left="25"
+                   Right="25"
+                   Top="30" />
+    </Window.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Margin="{StaticResource TextDescriptionLayoutMargin}">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Image x:Name="image"
+                   Grid.Column="0"
+                   Style="{StaticResource ImageStyle}" />
+            <TextBlock x:Name="txtMessage"
+                       Grid.Column="1"
+                       Style="{StaticResource MessageTextBlockStyle}" />
+
+            <Expander x:Name="expShowAdditionalInformation"
+                      Grid.Row="1"
+                      Grid.Column="1"
+                      Margin="13,0,0,0"
+                      Header="{StaticResource SeeMoreInformation}"
+                      Visibility="Collapsed">
+                <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+                    <TextBlock x:Name="txtAdditionalInformation" TextWrapping="Wrap" />
+                </ScrollViewer>
+            </Expander>
+        </Grid>
+
+        <UniformGrid Grid.Row="1"
+                     Margin="25"
+                     HorizontalAlignment="Center"
+                     Rows="1">
+            <Button x:Name="btnOk" Content="{StaticResource OK}" />
+
+            <Button x:Name="btnYes" Content="{StaticResource Yes}" />
+
+            <Button x:Name="btnNo" Content="{StaticResource No}" />
+
+            <Button x:Name="btnCancel" Content="{StaticResource Cancel}" />
+        </UniformGrid>
+    </Grid>
+</controls:MetroWindow>

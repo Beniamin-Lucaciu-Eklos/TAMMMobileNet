@@ -1,0 +1,134 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Diagnostics.CurrentDiagnosticModemItronGallusCellReadUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:diagnosticsControls="clr-namespace:RETIAMM.Device.Controls.Diagnostics"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="1400"
+             d:DesignWidth="400"
+             mc:Ignorable="d">
+
+    <StackPanel>
+        <Label x:Name="CaptionLabel"
+               Content="{StaticResource ModemDiagnostics}"
+               Style="{StaticResource DeviceFieldLabelStyle}" />
+        
+        <TextBox DataContext="{device:DeviceBinding Path=NoModemDiagnosticsIssues}"
+                 Style="{StaticResource DeviceFieldReadonlyTextboxStyle}" />
+        
+        <Label Content="{StaticResource BatteryLevelLessThan10Percent}"
+               DataContext="{device:DeviceBinding Path=BatteryLevelLessThan10Percent}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+        
+        <Label Content="{StaticResource SocketOpeningError}"
+               DataContext="{device:DeviceBinding Path=SocketOpeningError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource SIMCardLock}"
+               DataContext="{device:DeviceBinding Path=SIMCardLock}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource IncorrectPIN}"
+               DataContext="{device:DeviceBinding Path=IncorrectPIN}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />       
+
+        <Label Content="{StaticResource NetworkNotFound}"
+               DataContext="{device:DeviceBinding Path=NetworkNotFound}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+        
+        <Label Content="{StaticResource ModemClockSynchronizationFailed}"
+               DataContext="{device:DeviceBinding Path=ModemClockSynchronizationFailed}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource EventLogComplete}"
+               DataContext="{device:DeviceBinding Path=EventLogComplete}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+        
+        <Label Content="{StaticResource EventLogEqualOrMoreThan90Percent}"
+               DataContext="{device:DeviceBinding Path=EventLogEqualOrMoreThan90Percent}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource FCFWCRCError}"
+               DataContext="{device:DeviceBinding Path=FCFWCRCError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+        
+        <Label Content="{StaticResource FCParametersCRCError}"
+               DataContext="{device:DeviceBinding Path=FCParametersCRCError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ParamLogFull}"
+               DataContext="{device:DeviceBinding Path=ParamLogFull}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ParamLog90Percent}"
+               DataContext="{device:DeviceBinding Path=ParamLog90Percent}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource DatabaseCorrupt}"
+               DataContext="{device:DeviceBinding Path=DatabaseCorrupt}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource GeneralAlarm}"
+               DataContext="{device:DeviceBinding Path=GeneralAlarm}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource IncorrectRemoteIP}"
+               DataContext="{device:DeviceBinding Path=IncorrectRemoteIP}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource GSMGPRSRegistrationFailure}"
+               DataContext="{device:DeviceBinding Path=GSMGPRSRegistrationFailure}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource IncorrectRemotePort}"
+               DataContext="{device:DeviceBinding Path=IncorrectRemotePort}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource NoRegistration}"
+               DataContext="{device:DeviceBinding Path=NoRegistration}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource OtherSIMCardError}"
+               DataContext="{device:DeviceBinding Path=OtherSIMCardError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource IncorrectPassword}"
+               DataContext="{device:DeviceBinding Path=IncorrectPassword}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+        
+        <Label Content="{StaticResource CCMBTimeSyncError}"
+               DataContext="{device:DeviceBinding Path=CCMBTimeSyncError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource OtherNetworkFailures}"
+               DataContext="{device:DeviceBinding Path=OtherNetworkFailures}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource NetworkNoConnection}"
+               DataContext="{device:DeviceBinding Path=NetworkNoConnection}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource BlinkaAuthenticationFailure}"
+               DataContext="{device:DeviceBinding Path=BlinkaAuthenticationFailure}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource BlinkaError}"
+               DataContext="{device:DeviceBinding Path=BlinkaError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ExternalMemoryError}"
+               DataContext="{device:DeviceBinding Path=ExternalMemoryError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource SelfCheckWDT}"
+               DataContext="{device:DeviceBinding Path=SelfCheckWDT}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource StackError}"
+               DataContext="{device:DeviceBinding Path=StackError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+    </StackPanel>
+</UserControl>

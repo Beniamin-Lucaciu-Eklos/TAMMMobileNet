@@ -1,0 +1,30 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ResourceDictionary.MergedDictionaries>
+
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/DropDownButton.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/Glow.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/FlipView.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/Flyout.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/FlyoutsControl.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/MetroContentControl.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/MetroProgressBar.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/MetroWindow.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/NumericUpDown.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/Pivot.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/ProgressRing.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/RangeSlider.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/SplitButton.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/MetroAnimatedTabControl.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/MetroAnimatedSingleRowTabControl.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/MetroTabControl.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/MetroTabItem.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/Tile.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/ToggleSwitch.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/TransitioningContentControl.xaml" />
+        <ResourceDictionary Source="/RETIAMM.MVVM;component/Themes/Dialogs/BaseMetroDialog.xaml" />
+
+        <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/Colors.xaml" />
+        <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/Fonts.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>

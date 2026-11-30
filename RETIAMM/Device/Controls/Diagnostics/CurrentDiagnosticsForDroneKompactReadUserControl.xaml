@@ -1,0 +1,84 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Diagnostics.CurrentDiagnosticsForDroneKompactReadUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:diagnosticsControls="clr-namespace:RETIAMM.Device.Controls.Diagnostics"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="700"
+             d:DesignWidth="400"
+             mc:Ignorable="d">
+
+    <StackPanel>
+        <Label x:Name="CaptionLabel"
+               Content="{StaticResource CurrentDiagnostics}"
+               Style="{StaticResource DeviceFieldLabelStyle}" />
+
+        <diagnosticsControls:NoCurrentDiagnosticsIssuesReadUserControl />
+
+        <Label Content="{StaticResource AlarmCH1DC}"
+               DataContext="{device:DeviceBinding Path=AlarmCH1DC}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCH2DC}"
+               DataContext="{device:DeviceBinding Path=AlarmCH2DC}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCH3DC}"
+               DataContext="{device:DeviceBinding Path=AlarmCH3DC}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCH4DC}"
+               DataContext="{device:DeviceBinding Path=AlarmCH4DC}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCH1AC}"
+               DataContext="{device:DeviceBinding Path=AlarmCH1AC}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCH2AC}"
+               DataContext="{device:DeviceBinding Path=AlarmCH2AC}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCH3AC}"
+               DataContext="{device:DeviceBinding Path=AlarmCH3AC}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCH4AC}"
+               DataContext="{device:DeviceBinding Path=AlarmCH4AC}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCHOff}"
+               DataContext="{device:DeviceBinding Path=AlarmCHOff}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmCHFreq}"
+               DataContext="{device:DeviceBinding Path=AlarmCHFreq}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmDiagnostics}"
+               DataContext="{device:DeviceBinding Path=AlarmDiagnostics}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmBattery}"
+               DataContext="{device:DeviceBinding Path=AlarmBattery}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmEXTPowerline}"
+               DataContext="{device:DeviceBinding Path=AlarmEXTPowerline}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource AlarmPermanentData}"
+               DataContext="{device:DeviceBinding Path=AlarmPermanentData}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource HardwareFailure}"
+               DataContext="{device:DeviceBinding Path=HardwareFailure}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+        
+        <Label Content="{StaticResource Alarm16}"
+               DataContext="{device:DeviceBinding Path=Alarm16}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+    </StackPanel>
+</UserControl>

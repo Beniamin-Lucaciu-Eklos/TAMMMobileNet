@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema version="1.0"
+            elementFormDefault="qualified"
+            targetNamespace="urn:terranovasoftware.eu:retiammm:odl"
+            xmlns:bt="urn:terranovasoftware.eu:retiammm:businessTypes"
+            xmlns:cfg="urn:terranovasoftware.eu:retiammm:configuration"
+            xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:import schemaLocation="RETIAMMBLTypes1.0.xsd" namespace="urn:terranovasoftware.eu:retiammm:businessTypes"/>
+  <xs:import schemaLocation="RETIAMMConfigurationParams1.0.xsd" namespace="urn:terranovasoftware.eu:retiammm:configuration"/>
+
+  <xs:element name="retiamm">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="version" type="xs:string" minOccurs="1"/>
+        <xs:element name="organizer">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="codpra" type="xs:string" minOccurs="0">
+                <xs:annotation>
+                  <xs:documentation>Work Order Code</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+              <xs:element name="idtll" type="xs:string" minOccurs="0" >
+                <xs:annotation>
+                  <xs:documentation>Device serial number</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+              <xs:element name="mod" type="bt:deviceModelType" minOccurs="0" />
+
+              <xs:element ref ="cfg:params" />
+
+              <xs:element name="activities" minOccurs="0">
+                <xs:complexType>
+                  <xs:annotation>
+                    <xs:documentation>Mandatory activities to be perfomed to complete the work order</xs:documentation>
+                  </xs:annotation>
+                  <xs:sequence>
+                    <xs:element name="activity">
+                      <xs:complexType>
+                        <xs:attribute name="code" type="bt:activityCodeType" use="required">
+                        </xs:attribute>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

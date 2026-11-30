@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <RootNamespace>RETIAMM.Comm</RootNamespace>
+    <AssemblyName>RETIAMM.Comm</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RETIAMM.Common\RetiAMM.Common.csproj" />
+    <ProjectReference Include="..\RETIAMM.Contracts\RETIAMM.Contracts.csproj" />
+    <ProjectReference Include="..\RETIAMM.Resources\RETIAMM.Resources.csproj" />
+    <ProjectReference Include="..\RETIAMM.Comm.CTR\RETIAMM.Comm.CTR.csproj" />
+    <ProjectReference Include="..\RETIAMM.Comm.DLMS\RETIAMM.Comm.DLMS.csproj" />
+    <ProjectReference Include="..\RETIAMM.Comm.Modbus\RETIAMM.Comm.Modbus.csproj" />
+    <ProjectReference Include="..\RETIAMM.Comm.IEC21\RETIAMM.Comm.IEC21.csproj" />
+    <ProjectReference Include="..\RETIAMM.Comm.Enigma\RETIAMM.Comm.Enigma.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\RETIAMM.Client\SharedVersion.cs" Link="SharedVersion.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="DBEnum">
+      <HintPath>..\Libraries\DBEnum.dll</HintPath>
+    </Reference>
+    <Reference Include="tsmwrap">
+      <HintPath>..\Libraries\tsmwrap.dll</HintPath>
+    </Reference>
+    <Reference Include="tsmwrap-cs">
+      <HintPath>..\Libraries\tsmwrap-cs.dll</HintPath>
+    </Reference>
+    <Reference Include="TUFramework.Logging">
+      <HintPath>..\Libraries\TUFramework.Logging.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+﻿<retiamm xmlns:xsi="http://retiamm.terranovasoftware.eu/meterKeys">
+  <version>1</version>
+  <!-- Identifica la versione di file xml -->
+  <keyC>keyC_c123456</keyC>
+  <keyT>11111111111111111111111111111111</keyT>
+  <keyN>keyN_dasdvgdf</keyN>
+  <keyS>dkeyS_fbsfd4334</keyS>
+  <usn0>admin0</usn0>
+  <pwd0>pass0</pwd0>
+  <usn1>admin1</usn1>
+  <pwd1>pass1</pwd1>
+</retiamm>

@@ -1,0 +1,76 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.General.PM1InstallationModeWriteControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <Style x:Key="BitCheckBoxStyle"
+               BasedOn="{StaticResource DeviceWriteFieldCheckBoxStyle}"
+               TargetType="CheckBox">
+        </Style>
+    </UserControl.Resources>
+
+    <StackPanel Orientation="Vertical">
+        <Label Content="{StaticResource Modality}" Style="{StaticResource DeviceFieldLabelStyle}" />
+        <ComboBox x:Name="cmbModalites"
+                  DataContext="{local:ValueInfoBinding Path=SelectedModality}"
+                  DisplayMemberPath="Value"
+                  IsSynchronizedWithCurrentItem="True"
+                  ItemsSource="{Binding Parent.Modalities}"
+                  SelectedItem="{Binding Value,
+                                         UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+        <!--<StackPanel Visibility="Collapsed">
+            <Label Content="{StaticResource ProcessMaximumDuration}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <TextBox x:Name="txtMaximumDurationProcess"
+                     Text="{Binding MaxDurationMinutes}"
+                     Style="{StaticResource DeviceFieldReadonlyTextboxStyle}"/>
+
+            <Label Content="{StaticResource BreakInterPacket}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <TextBox x:Name="txtPauseInterPacket"
+                     Style="{StaticResource DeviceFieldReadonlyTextboxStyle}"
+                     Text="{Binding InterPacketDelay}" />
+
+            <CheckBox x:Name="bit0"
+                      Content="1a - 2400 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit1"
+                      Content="1b - 2400 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit2"
+                      Content="2a - 2400 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit3"
+                      Content="2b - 2400 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit4"
+                      Content="3a - 2400 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit5"
+                      Content="3b - 2400 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit6"
+                      Content="1a - 4800 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit7"
+                      Content="1b - 4800 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit8"
+                      Content="2a - 4800 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit9"
+                      Content="2b - 4800 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit10"
+                      Content="3a - 4800 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+            <CheckBox x:Name="bit11"
+                      Content="3b - 4800 bps"
+                      Style="{StaticResource BitCheckBoxStyle}" />
+        </StackPanel>-->
+    </StackPanel>
+</UserControl>

@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema version="1.0"
+           elementFormDefault="qualified"
+           targetNamespace="urn:terranovasoftware.eu:retiammm:workorderoutcome"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="retiamm">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="version" type="xs:string" minOccurs="1"/>
+        <xs:element name="organizer">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="codpra" type="xs:string" />
+              <xs:element name="idtll" type="xs:string" />
+              <xs:element name="pdr" type="xs:string" />
+              <xs:element name="result" type="xs:unsignedLong" />
+              <xs:element name="message" type="xs:string"/>
+              <xs:element name="deviceinfo">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="manufacturer" type="xs:string" />
+                    <xs:element name="model" type="xs:string" />
+                    <xs:element name="digits" type="xs:int" nillable="true"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="billing">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="vdate" type="xs:string" />
+                    <xs:element name="vb" type="xs:unsignedLong" />
+                    <xs:element name="vm" type="xs:unsignedLong" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="data_archive">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="total_data_to_sync" type="xs:int" />
+                    <xs:element name="odl_downloaded_data" type="xs:int" />
+                    <xs:element name="odl_data_to_sync" type="xs:int" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="activities">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="activity">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="code" type="xs:string" />
+                          <xs:element name="sdate" type="xs:string" />
+                          <xs:element name="edate" type="xs:string" />
+                          <xs:element name="result" type="xs:unsignedShort" />
+                          <xs:element name="operations">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element maxOccurs="unbounded" name="operation">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="code" type="xs:string" />
+                                      <xs:element name="result" type="xs:unsignedShort" />
+                                      <xs:element name="message" type="xs:string" />
+                                      <xs:element name="date" type="xs:string" />
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

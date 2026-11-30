@@ -1,0 +1,18 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Batteries.BatteryM1CTRWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="60"
+             d:DesignWidth="550"
+             mc:Ignorable="d">
+
+    <CheckBox HorizontalAlignment="Left"
+              Content="{StaticResource BatteryM1CTR}"
+              DataContext="{local:ValueInfoBinding Path=BatteryInfoM1,
+                                                   UpdateSourceTrigger=PropertyChanged}"
+              Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+</UserControl>

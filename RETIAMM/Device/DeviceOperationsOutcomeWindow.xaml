@@ -1,0 +1,172 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.Device.DeviceOperationsOutcomeWindow"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:communicationControls="clr-namespace:RETIAMM.Device.Controls.Communication"
+                      xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+                      Title="{StaticResource DeviceOperationsOvercome}"
+                      Width="600"
+                      Height="600"
+                      ShowMinButton="False"
+                      WindowStartupLocation="CenterScreen">
+
+    <Window.Resources>
+        <Style x:Key="DeviceSequenceTextBox"
+               BasedOn="{StaticResource {x:Type TextBox}}"
+               TargetType="{x:Type TextBox}">
+            <Setter Property="IsReadOnly" Value="True" />
+            <Setter Property="Background" Value="{DynamicResource WhiteBrush}" />
+            <Setter Property="Foreground" Value="{DynamicResource BlackBrush}" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+
+        <Style x:Key="DeviceOperationsListBoxStyle"
+               BasedOn="{StaticResource UWPListBoxBaseStyle}"
+               TargetType="{x:Type ListBox}">
+            <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled" />
+        </Style>
+
+        <Style x:Key="OperationOutcomeListBoxItemStyle" TargetType="{x:Type ListBoxItem}">
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border Name="itemBorder"
+                                Style="{StaticResource UWPListItemMainBorderStyle}">
+                            <ContentPresenter />
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Thickness x:Key="BottomBoxMargin" Bottom="10" />
+
+        <Style x:Key="OperationTitleTextBlockStyle" TargetType="TextBlock">
+            <Setter Property="Margin" Value="0,0,0,5" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Text" Value="{Binding Path=Description}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+
+        <Style x:Key="OperationResultDescriptionTextBlockStyle" TargetType="TextBlock">
+            <Setter Property="Margin" Value="0,0,0,0" />
+            <Setter Property="FontSize" Value="{StaticResource ContentFontSize}" />
+            <Setter Property="Text" Value="{Binding Path=ResultShortDescription}" />
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Visibility" Value="{Binding Path=ResultShortDescription, Converter={StaticResource cnv_StringToVisibilityConverter}}" />
+        </Style>
+
+    </Window.Resources>
+
+    <Border Style="{StaticResource UWPFormContentWithoutBorderStyle}">
+        <DockPanel LastChildFill="True" >
+
+            <DockPanel LastChildFill="True">
+                <Grid DockPanel.Dock="Top">
+                    <StackPanel>
+                        <Label Content="{StaticResource Outcome}" Style="{StaticResource UWPControlLabelWithTopMarginStyle}" />
+                        <TextBox 
+                                     Style="{StaticResource DeviceSequenceTextBox}"
+                                     Text="{Binding Outcome,
+                                                    Mode=OneWay}" />                     
+                     
+                    </StackPanel>
+                </Grid>
+
+                <Grid x:Name="grdMiddleOperations" DockPanel.Dock="Top" 
+                      Visibility="{Binding IsCommunicationTestPartVisible.Value, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}"
+                      MinHeight="250">
+                    <Grid.Style>
+                        <Style TargetType="Grid">
+                            <Style.Triggers>
+                                <MultiDataTrigger>
+                                    <MultiDataTrigger.Conditions>
+                                        <Condition Binding="{Binding IsCommunicationTestPartVisible.Value}" Value="True"/>
+                                        <Condition Binding="{Binding IsDeviceOperationsPartVisible.Value}" Value="True"/>
+                                        <Condition Binding="{Binding IsUniTSMonitoringVisible.Value}" Value="True"/>
+                                    </MultiDataTrigger.Conditions>
+                                    <MultiDataTrigger.Setters>
+                                        <Setter Property="Height" Value="250" />
+                                    </MultiDataTrigger.Setters>
+                                </MultiDataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Grid.Style>
+                    <ScrollViewer Style="{StaticResource MainScrollViewerStyle}"                                  
+                                  Margin="{StaticResource UWPOnlyTopMargin}"        
+                                  Visibility="{Binding IsUniTSMonitoringVisible.Value, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}"
+                                  x:Name="communicationPart">
+                        <communicationControls:UnitsMonitoringCommunicationDataReadUserControl DataContext="{Binding UnitsMonitoringCommunicationData}"/>
+                    </ScrollViewer>
+                </Grid>
+
+                <Grid Visibility="{Binding IsDeviceOperationsPartVisible.Value, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>                  
+
+                    <Grid Grid.Row="1">
+                        <GroupBox Header="{StaticResource Operations}" Margin="{StaticResource UWPGroupBoxOnlyTopMargin}" Style="{StaticResource MetroGroupBoxWithoutPadding}" >
+                            <ListBox Name="lbDeviceOperationsOutcome"
+                                         ItemContainerStyle="{StaticResource OperationOutcomeListBoxItemStyle}"
+                                         ItemsSource="{Binding Sequence}"
+                                         KeyboardNavigation.TabNavigation="Continue"
+                                         ScrollViewer.CanContentScroll="True"
+                                         Style="{StaticResource DeviceOperationsListBoxStyle}">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid x:Name="OperationDataTemplate">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto" />
+                                            </Grid.RowDefinitions>
+
+                                            <controls:UWPCircleUserControl Grid.RowSpan="2"
+                                                                                  Grid.Column="0"
+                                                                                  Width="40"
+                                                                                  Height="40"
+                                                                                  Margin="0,0,10,0"
+                                                                                  VerticalAlignment="Center"
+                                                                                  BackgroundColor="{Binding ElementName=OperationDataTemplate,
+                                                                                                            Path=DataContext.Result,
+                                                                                                            UpdateSourceTrigger=PropertyChanged,
+                                                                                                            Converter={StaticResource cnv_DeviceOperationResultBackColor}}" />
+                                            <TextBlock Grid.Column="1" VerticalAlignment="Center">
+                                                    <DockPanel LastChildFill="True">
+                                                        <TextBlock DockPanel.Dock="Bottom" Style="{StaticResource OperationResultDescriptionTextBlockStyle}" />                                                        
+                                                        <TextBlock Grid.Row="0" Style="{StaticResource OperationTitleTextBlockStyle}" />
+                                                    </DockPanel>
+                                                </TextBlock>
+                                        </Grid>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                                <ListBox.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <StackPanel />
+                                    </ItemsPanelTemplate>
+                                </ListBox.ItemsPanel>
+                            </ListBox>
+                        </GroupBox>
+                    </Grid>
+                    <Button Visibility="{Binding IsAuxiliaryCommandAvailable.Value, 
+                                                 UpdateSourceTrigger=PropertyChanged,
+                                                 Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}"
+                            Content="{Binding AuxiliaryCommandText.Value,UpdateSourceTrigger=PropertyChanged}"
+                            Command="{Binding AuxiliaryCommand}"
+                            Grid.Row="2" 
+                            Margin="{StaticResource UWPOnlyTopMargin}"/>
+                </Grid>
+            </DockPanel>
+
+        </DockPanel>
+    </Border>
+</controls:MetroWindow>
+

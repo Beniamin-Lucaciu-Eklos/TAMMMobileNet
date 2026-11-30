@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <RootNamespace>RetiAMM.Invoker</RootNamespace>
+    <AssemblyName>RetiAMM.Invoker</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RETIAMM.Common\RetiAMM.Common.csproj" />
+    <ProjectReference Include="..\RETIAMM.Contracts\RETIAMM.Contracts.csproj" />
+    <ProjectReference Include="..\RETIAMM.Resources\RETIAMM.Resources.csproj" />
+  </ItemGroup>
+</Project>

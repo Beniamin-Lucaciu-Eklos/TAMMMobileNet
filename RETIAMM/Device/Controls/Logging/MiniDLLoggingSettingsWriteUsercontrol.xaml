@@ -1,0 +1,51 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Logging.MiniDLLoggingSettingsWriteUsercontrol"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:loggingControls="clr-namespace:RETIAMM.Device.Controls.Logging"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="840"
+             d:DesignWidth="400"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <behaviors:UShortValidator x:Key="ushortValidator" />
+    </UserControl.Resources>
+    <AdornerDecorator>
+        <StackPanel>        
+            <CheckBox x:Name="chkIsActive"
+                  Content="{StaticResource MessageLogIsActive}"
+                  DataContext="{local:ValueInfoBinding Path=IsLogActive,
+                                                       UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+
+            <Label Content="{StaticResource MaxNumberOfLogRecords}" Style="{StaticResource DeviceFieldLabelWithTopMarginStyle}" />
+            <TextBox DataContext="{local:ValueInfoBinding Path=MaxNumberOfLogRecords}"
+                 IsReadOnly="True"
+                 IsEnabled="{Binding Parent.IsLogActive.Value}"
+                 Style="{StaticResource DeviceUIPropertyTargetValueTextEditStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:NumericTextBoxBehavior Validator="{StaticResource ushortValidator}" />
+                </i:Interaction.Behaviors>
+            </TextBox>
+
+            <loggingControls:LogRateWriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:LoggingTypeWriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:LoggingStrategiesWriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter1WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter2WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter3WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter4WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter5WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter6WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter7WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter8WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter9WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+            <loggingControls:Parameter10WriteUserControl IsEnabled="{Binding IsLogActive.Value}" />
+        
+    </StackPanel>
+    </AdornerDecorator>
+</UserControl>

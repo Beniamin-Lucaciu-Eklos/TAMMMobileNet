@@ -1,0 +1,23 @@
+﻿<Window x:Class="RETIAMM.Test.TestControls"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="TestControls" Height="736" Width="641">
+    <StackPanel>
+        <GroupBox Header="Buttons" Margin="10">
+            <StackPanel>
+                <Button Style="{DynamicResource MetroFlatButton}" Width="200" Margin="10" Content="Primary"/>
+                <Button Style="{DynamicResource SecondaryButtonStyle}" Width="200" Margin="10" Content="Secondary"/>
+                <Button Style="{DynamicResource AccentButtonStyle}" Width="200" Margin="10" Content="Accent"/>
+                <Button Style="{DynamicResource MetroFlatButton}" Width="200" Margin="10" Content="Disabled" IsEnabled="False"/>
+            </StackPanel>
+        </GroupBox>
+        <GroupBox Header="TextBoxes" Margin="10">
+            <StackPanel>
+                <TextBox Margin="20" Text="Normal"/>
+                <TextBox Margin="20" Text="Selected"/>
+                <TextBox Margin="20" Text="Disabled" IsEnabled="False"/>
+                <TextBox Margin="20" Text="Read Only" IsReadOnly="True"/>
+            </StackPanel>            
+        </GroupBox>
+    </StackPanel>
+</Window>

@@ -1,0 +1,17 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.WakeUp.WakeUpWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+    <customUI:TimePicker Margin="{StaticResource UWPDeviceFieldMarginWithRightDefaultMargin}"
+                         ParentWindow="{Binding RelativeSource={RelativeSource Mode=FindAncestor,
+                                                                               AncestorType={x:Type Window}}}"
+                         SelectedTime="{Binding Path=Value,
+                                                Mode=TwoWay,
+                                                UpdateSourceTrigger=PropertyChanged}"
+                         VerticalAlignment="Top"
+                         Style="{StaticResource TimePickerHoursMinutes}"/>
+</UserControl>

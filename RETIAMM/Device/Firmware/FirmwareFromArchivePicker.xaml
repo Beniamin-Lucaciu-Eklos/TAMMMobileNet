@@ -1,0 +1,122 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.Device.Firmware.FirmwareFromArchivePicker"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:local="clr-namespace:RETIAMM"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+                      Title="{StaticResource FirmwareArchive}"
+                      Width="400"
+                      Height="500"
+                      ShowMinButton="False"
+                      WindowStartupLocation="CenterScreen">
+
+    <controls:MetroWindow.Resources>
+        <Style x:Key="FirmwareVersionsListBoxStyle"
+               BasedOn="{StaticResource UWPListBoxBaseStyle}"
+               TargetType="{x:Type ListBox}">
+            <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled" />
+        </Style>
+
+        <Style x:Key="FirmwareVersionListItemStyle" BasedOn="{StaticResource UWPListBoxItemBaseStyle}" TargetType="{x:Type ListBoxItem}">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border Name="itemBorder" Style="{StaticResource UWPListItemMainBorderStyle}">
+                            <ContentPresenter />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="itemBorder" Property="Background" Value="{DynamicResource HighlightBrush}" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="FirmwareImageStyle" TargetType="Image">
+            <Setter Property="Width" Value="48" />
+            <Setter Property="Height" Value="48" />
+            <Setter Property="Margin" Value="0,0,10,0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Source" Value="{x:Static helpers:ResourcesHelper.ImageDownload}" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Path=IsFirmwareImageDownloaded}" Value="True">
+                    <Setter Property="Source" Value="{x:Static helpers:ResourcesHelper.ImageAccepted}" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="FirmwareVersionTextBlockStyle" BasedOn="{StaticResource UWPListItemMainContentTextBlockWithBottomMarginStyle}" TargetType="TextBlock">
+            <Setter Property="Text" Value="{Binding VF, Mode=OneWay}" />
+        </Style>
+
+        <Style x:Key="FirmwareStatusTextBlockStyle" BasedOn="{StaticResource UWPListItemTimestampContentTextBlockStyle}" TargetType="TextBlock">
+            <Setter Property="Text" Value="{StaticResource UIDownloadFromServer}" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Path=IsFirmwareImageDownloaded}" Value="True">
+                    <Setter Property="Text" Value="{StaticResource UIAvailable}" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        
+    </controls:MetroWindow.Resources>
+    <Grid>
+        <DockPanel LastChildFill="True">
+            <Border DockPanel.Dock="Bottom" Style="{StaticResource UWPPrimaryBottomBorderHeaderStyle}">
+                <TextBlock Style="{DynamicResource UWPPrimaryBottomBorderHeaderTextBlockStyle}">
+                            <Run Text="{Binding ElementName=lstBoxFirmwareVersions, Path=Items.Count, Mode=OneWay}" />
+                            <Run Text="{StaticResource UINumberOfElementsFoundFormat}" />
+                </TextBlock>
+            </Border>
+
+            <GroupBox Header="{StaticResource FirmwareArchive}" Style="{StaticResource NoHeaderMetroGroupBoxWithoutPadding}">
+                <ListBox Name="lstBoxFirmwareVersions"
+                                     DataContext="{local:ValueInfoBinding Path=SelectedFirmwareVersion}"
+                                     ItemContainerStyle="{StaticResource FirmwareVersionListItemStyle}"
+                                     ItemsSource="{Binding Parent.FirmwareVersions}"
+                                     SelectedItem="{Binding Value,
+                                                            UpdateSourceTrigger=PropertyChanged}"
+                                     Style="{StaticResource FirmwareVersionsListBoxStyle}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <Image Grid.RowSpan="2"
+                                                   Grid.Column="0"
+                                                   Style="{StaticResource FirmwareImageStyle}" />
+
+                                <TextBlock Grid.Column="1" VerticalAlignment="Center">
+                                                <DockPanel LastChildFill="True">
+                                                    <TextBlock DockPanel.Dock="Bottom" Style="{StaticResource FirmwareStatusTextBlockStyle}" />
+                                                    <TextBlock Style="{StaticResource FirmwareVersionTextBlockStyle}" />
+                                                </DockPanel>
+                                            </TextBlock>
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                    <ListBox.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel />
+                        </ItemsPanelTemplate>
+                    </ListBox.ItemsPanel>
+
+                    <i:Interaction.Triggers>
+                        <i:EventTrigger EventName="MouseDoubleClick">
+                            <i:InvokeCommandAction Command="{Binding Parent.SelectFirmwareVersionCommand}" />
+                        </i:EventTrigger>
+                    </i:Interaction.Triggers>
+                </ListBox>
+            </GroupBox>
+        </DockPanel>
+    </Grid>
+
+</controls:MetroWindow>

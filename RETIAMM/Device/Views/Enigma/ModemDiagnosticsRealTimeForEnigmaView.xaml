@@ -1,0 +1,51 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.Device.Views.Enigma.ModemDiagnosticsRealTimeForEnigmaView"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:device="clr-namespace:RETIAMM.Device"
+                      xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                      xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+                      xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+                      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                      Width="350"
+                      Height="487"
+                      Title="{Binding HeaderTitle}"
+                      WindowStartupLocation="CenterScreen"
+                      ShowMaxRestoreButton="False"
+                      ShowMinButton="False"
+                      mc:Ignorable="d">
+
+    <DockPanel LastChildFill="True" Margin="25">
+        <ScrollViewer x:Name="mainScrollViewer" Style="{StaticResource MainScrollViewerStyle}">
+            <i:Interaction.Behaviors>
+                <behaviors:ScrollToFirstInErrorBehavior />
+            </i:Interaction.Behaviors>
+            <DockPanel LastChildFill="True">
+                <Button Content="{StaticResource Close}" Command="{Binding CloseCommand}"  DockPanel.Dock="Bottom"/>
+                <ProgressBar IsIndeterminate="True"
+                     DockPanel.Dock="Bottom"
+                     Height="20"
+                     Margin="0 -40 0 5"
+                     Visibility="{Binding Path=IsLoadingIndicatorActive.Value, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}"/>
+
+                <StackPanel DockPanel.Dock="Top">
+                    <Label Content="{StaticResource DateAndTime}" Style="{StaticResource DeviceFieldLabelStyle}" />
+                    <TextBox DataContext="{device:DeviceBinding Path=LocalTime}" Style="{StaticResource DeviceFieldShortDateTimeStyle}" />
+
+                    <Label Content="{StaticResource State}" Style="{StaticResource DeviceFieldLabelStyle}" />
+                    <TextBox DataContext="{device:DeviceBinding Path=DeviceStatus}" Style="{StaticResource DeviceFieldReadonlyTextboxStyle}" />
+
+                    <Label Content="{StaticResource ModemStatus}" Style="{StaticResource DeviceFieldLabelStyle}" />
+                    <TextBox DataContext="{device:DeviceBinding Path=ModemStatus}" Style="{StaticResource DeviceFieldReadonlyTextboxStyle}"/>
+
+                    <Label Content="{StaticResource LastGSMSignaldBm}" Style="{StaticResource DeviceFieldLabelStyle}" />
+                    <TextBox DataContext="{device:DeviceBinding Path=GSMSignal}" Style="{StaticResource DeviceFieldReadonlyTextboxStyle}"/>
+
+                    <Label Content="{StaticResource ModemConfigurationStatus}" Style="{StaticResource DeviceFieldLabelStyle}" />
+                    <TextBox DataContext="{device:DeviceBinding Path=ModemConfigurationStatus}" Style="{StaticResource DeviceFieldReadonlyTextboxStyle}"/>
+                </StackPanel>
+            </DockPanel>
+        </ScrollViewer>
+    </DockPanel>
+</controls:MetroWindow>

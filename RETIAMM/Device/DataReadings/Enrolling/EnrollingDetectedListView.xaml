@@ -1,0 +1,88 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.Device.DataReadings.Enrolling.EnrollingDetectedListView"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:local="clr-namespace:RETIAMM"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+                      Title="{Binding Path=HeaderTitle,
+                                      UpdateSourceTrigger=PropertyChanged}"
+                      Width="600"
+                      Height="500"
+                      ShowMinButton="False"
+                      WindowStartupLocation="CenterScreen">
+
+    <controls:MetroWindow.Resources>
+        <Style x:Key="EnrollingDetectedListBoxStyle"
+               BasedOn="{StaticResource UWPListBoxBaseStyle}"
+               TargetType="{x:Type ListBox}">
+            <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled" />
+        </Style>
+
+        <Style x:Key="EnrollingDetectedItemStyle" BasedOn="{StaticResource UWPListBoxItemBaseStyle}" TargetType="{x:Type ListBoxItem}">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border Name="itemBorder" Style="{StaticResource UWPListItemMainBorderStyle}">
+                            <ContentPresenter />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </controls:MetroWindow.Resources>
+
+    <DockPanel LastChildFill="True">
+        <Border DockPanel.Dock="Bottom" Style="{StaticResource UWPPrimaryBottomBorderHeaderStyle}">
+            <TextBlock Style="{DynamicResource UWPPrimaryBottomBorderHeaderTextBlockStyle}">
+                           <Run Text="{Binding ElementName=lstBoxEnrollingDetectedListView, Path=Items.Count, Mode=OneWay}" />
+                           <Run Text="{StaticResource ElementiLetti}" />
+            </TextBlock>
+        </Border>
+
+        <GroupBox Header="{Binding Path=ContentTitle.Value, Mode=OneWay}" Style="{StaticResource NoHeaderMetroGroupBoxWithoutPadding}">
+            <ListBox Name="lstBoxEnrollingDetectedListView"
+                                     DataContext="{local:ValueInfoBinding Path=SelectedEnrollingDetectedLogs}"
+                                     ItemContainerStyle="{StaticResource EnrollingDetectedItemStyle}"
+                                     ItemsSource="{Binding Parent.EnrollingDetectedLogs}"
+                                     SelectedItem="{Binding Value,
+                                                            UpdateSourceTrigger=PropertyChanged}"
+                                     Style="{StaticResource EnrollingDetectedListBoxStyle}">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+
+                            <TextBlock Style="{StaticResource UWPListItemMainContentTextBlockWithBottomMarginStyle}"
+                                                       Text="{Binding Path=PeerLdn}"
+                                                       TextTrimming="None"
+                                                       TextWrapping="Wrap" />
+
+                            <TextBlock Grid.Row="1"
+                                                       Style="{StaticResource UWPListItemTimestampContentTextBlockStyle}"
+                                                       Text="{Binding LocalTimeDescription}" />
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+                <ListBox.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <StackPanel />
+                    </ItemsPanelTemplate>
+                </ListBox.ItemsPanel>
+
+                <i:Interaction.Triggers>
+                    <i:EventTrigger EventName="MouseDoubleClick">
+                        <i:InvokeCommandAction Command="{Binding Parent.SelectedReadingEventLogCommand}" />
+                    </i:EventTrigger>
+                </i:Interaction.Triggers>
+            </ListBox>
+        </GroupBox>
+    </DockPanel>
+
+</controls:MetroWindow>

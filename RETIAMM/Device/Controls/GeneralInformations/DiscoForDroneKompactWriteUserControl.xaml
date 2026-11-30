@@ -1,0 +1,63 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.GeneralInformations.DiscoForDroneKompactWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="90"
+             d:DesignWidth="900"
+             DataContext="{Binding Path=DiscoViewModel}"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <Style x:Key="DeviceUIPropertyEditComboExStyle" TargetType="ComboBox" BasedOn="{StaticResource DeviceUIPropertyEditComboStyle}">
+            <Setter Property="DisplayMemberPath" Value="Value"/>
+            <Setter Property="SelectedItem" Value="{Binding Path=Value, UpdateSourceTrigger=PropertyChanged}" />
+            <Setter Property="Width" Value="250" />
+        </Style>
+    </UserControl.Resources>
+
+        <StackPanel Orientation="Horizontal"
+                    Margin="{StaticResource UWPDeviceFieldDefaultMargin}"
+                local:ValueInfoBindingExtension.ValidationTemplate="{StaticResource UIPropertyValidationTemplate}"   
+                    DataContext="{local:ValueInfoBinding Path=DiscoValuesChange, UpdateSourceTrigger=PropertyChanged}"
+                    HorizontalAlignment="Left">
+        <StackPanel Margin="{StaticResource UWPOnlyRightMargin}">
+            <Label Content="{StaticResource Attribute}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox x:Name="cmbMeasurePointAttribute"
+                          DataContext="{local:ValueInfoBinding Path=Parent.MeasurePointAttribute}"
+                          ItemsSource="{Binding Path=Parent.MeasurePointAttributes, UpdateSourceTrigger=PropertyChanged}"
+                          Style="{StaticResource DeviceUIPropertyEditComboExStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:ComboBoxEditableBehavior />
+                </i:Interaction.Behaviors>
+            </ComboBox>
+        </StackPanel>
+        <StackPanel Margin="{StaticResource UWPOnlyRightMargin}">
+            <Label Content="{StaticResource InternalShunt}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox x:Name="cmbInternalShunt"
+                      DataContext="{local:ValueInfoBinding Path=Parent.InternalShunt}"                        
+                      ItemsSource="{Binding Path=Parent.InternalShunts,
+                                            UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceUIPropertyEditComboExStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:ComboBoxEditableBehavior />
+                </i:Interaction.Behaviors>
+            </ComboBox>
+        </StackPanel>
+
+        <StackPanel Margin="{StaticResource UWPOnlyRightMargin}">
+            <Label Content="{StaticResource ExternalShunt}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox x:Name="txtExternalShunt"
+                     DataContext="{local:ValueInfoBinding Path=Parent.ExternalShunt}"
+                      ItemsSource="{Binding Path=Parent.ExternalShunts,
+                                            UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceUIPropertyEditComboExStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:ComboBoxEditableBehavior />
+                </i:Interaction.Behaviors>
+            </ComboBox>
+        </StackPanel>
+    </StackPanel>
+</UserControl>

@@ -1,0 +1,10 @@
+﻿<retiamm xmlns:xsi="http://retiamm.terranovasoftware.eu/deviceKeys">
+  <!-- Identifica la versione di file xml -->
+  <version>1</version>
+  <keyT>4D5944554D4D59474C4F42414C4B4559</keyT>
+  <keyC>4e5a316e35764b67</keyC>
+  <usn0>admin0</usn0>
+  <pwd0>pass0</pwd0>
+  <usn1>admin1</usn1>
+  <pwd1>pass1</pwd1>
+</retiamm>

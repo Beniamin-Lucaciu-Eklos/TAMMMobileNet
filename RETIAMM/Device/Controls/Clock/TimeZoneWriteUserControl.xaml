@@ -1,0 +1,21 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Clock.TimeZoneWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="80"
+             d:DesignWidth="500"
+             mc:Ignorable="d">
+    <StackPanel>
+        <Label Content="{StaticResource TimeZone}" Style="{StaticResource DeviceFieldLabelStyle}" />
+        <ComboBox DataContext="{local:ValueInfoBinding Path=TimeZone}"
+                  DisplayMemberPath="Value"
+                  ItemsSource="{Binding Path=Parent.TimeZones,
+                                        UpdateSourceTrigger=PropertyChanged}"
+                  SelectedItem="{Binding Path=Value,
+                                         UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+
+    </StackPanel>
+</UserControl>

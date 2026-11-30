@@ -1,0 +1,78 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.GPS.GeoCoordinateUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             mc:Ignorable="d" 
+             d:DesignHeight="100" d:DesignWidth="300">
+    
+    <UserControl.Resources>
+        <behaviors:IntRangeValidator x:Key="intValidator" MinValue="0" MaxValue="59"/>
+
+        <Style TargetType="TextBox" BasedOn="{StaticResource DeviceUIPropertyTextEditStyle}">
+            <Setter Property="Margin" Value="{StaticResource UWPOnlyRightMargin}"/>
+            <Setter Property="MinWidth" Value="50" />
+            <Setter Property="MaxWidth" Value="50" />
+            <Setter Property="VerticalAlignment" Value="Top" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+        </Style>
+
+        <Style x:Key="SignStyle" TargetType="Label">
+            <Setter Property="Margin" Value="{StaticResource UWPOnlyRightMargin}"/>
+            <Setter Property="FontFamily" Value="Arial" />
+            <Setter Property="VerticalAlignment" Value="Top"/>
+            <Setter Property="Foreground" Value="Black" />
+            <Setter Property="FontSize" Value="20" />
+            <Setter Property="Padding" Value="1"/>
+        </Style>
+
+        <Style x:Key="DegreeSignStyle" TargetType="Label" BasedOn="{StaticResource SignStyle}">
+            <Setter Property="Content" Value="&#x00B0;" />
+        </Style>
+
+        <Style x:Key="MinutesSignStyle" TargetType="Label" BasedOn="{StaticResource SignStyle}">
+            <Setter Property="Content" Value="&#x02B9;" />
+        </Style>
+
+        <Style x:Key="SecondsSignStyle" TargetType="Label" BasedOn="{StaticResource SignStyle}">
+            <Setter Property="Content" Value="&#x02BA;" />
+            <Setter Property="Margin" Value="0" />
+        </Style>
+    </UserControl.Resources>
+
+    <StackPanel Orientation="Horizontal">
+        <TextBox x:Name="txtDegrees"
+                 DataContext="{local:ValueInfoBinding Path=Degrees}"
+                 MaxLength="{Binding Path=MaxLength, UpdateSourceTrigger=PropertyChanged}">
+            <i:Interaction.Behaviors>
+                <behaviors:NumericTextBoxBehavior Validator="{Binding Path=Parent.DegreesValidator}" />
+            </i:Interaction.Behaviors>
+        </TextBox>
+
+        <Label x:Name="DegreeSign"            
+               Style="{StaticResource DegreeSignStyle}"/>
+
+        <TextBox DataContext="{local:ValueInfoBinding Path=Minutes}"
+                 MaxLength="{Binding Path=MaxLength, UpdateSourceTrigger=PropertyChanged}">
+            <i:Interaction.Behaviors>
+                <behaviors:NumericTextBoxBehavior Validator="{StaticResource intValidator}" />
+            </i:Interaction.Behaviors>
+        </TextBox>
+
+        <Label x:Name="MinutesSign"            
+               Style="{StaticResource MinutesSignStyle}"/>
+
+        <TextBox DataContext="{local:ValueInfoBinding Path=Seconds}"
+                 MaxLength="{Binding Path=MaxLength, UpdateSourceTrigger=PropertyChanged}">
+            <i:Interaction.Behaviors>
+                <behaviors:NumericTextBoxBehavior Validator="{StaticResource intValidator}" />
+            </i:Interaction.Behaviors>
+        </TextBox>
+
+        <Label x:Name="SecondsSign"            
+               Style="{StaticResource SecondsSignStyle}"/>
+    </StackPanel>
+</UserControl>

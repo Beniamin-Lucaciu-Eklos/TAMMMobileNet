@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<script-pre-protetto xmlns="urn:schemas-uni-ts:11291-11:comandi-pre-protetti:1.0" ldn="YWZ-X-00-00-12345678">
+  <comando id="112312">1234567890AABBCCDDEEFF</comando> 
+    <finestra-manutenzione
+      keymt="AAC55F0CAC5C51894D459573ED033E3A"
+      ui-password="ABCDEFGH"
+      inizio-validita="2013-03-31T11:23:00+02:00"
+      durata-validita="PT3H"
+      diritti="set-action-base gestione-valvola cambio-batteria sincronizzazione-orologio"
+  />
+  </script-pre-protetto>
+

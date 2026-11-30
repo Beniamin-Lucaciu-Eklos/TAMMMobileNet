@@ -1,0 +1,70 @@
+﻿<device:DeviceBaseUserControl x:Class="RETIAMM.SupperView"
+                                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                                xmlns:device="clr-namespace:RETIAMM.Device"
+                                xmlns:sys="clr-namespace:System;assembly=mscorlib"
+                                xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                                xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                                xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                                d:DesignHeight="500"
+                                d:DesignWidth="500"
+                                mc:Ignorable="d">
+    <UserControl.Resources>
+        <sys:Double x:Key="CircleStrokeThicknessValue">1</sys:Double>
+        <Style x:Key="InnerStackPanelStyle" TargetType="StackPanel">
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Margin" Value="20,100" />
+        </Style>
+
+        <Style x:Key="NoDetectedDeviceCustomCircleUserControlStyle" TargetType="{x:Type controls:UWPCircleUserControl}">
+            <Setter Property="Width" Value="100" />
+            <Setter Property="Height" Value="100" />
+            <Setter Property="CircleStrokeSolidColorBrush" Value="{StaticResource GrayBrush3}" />
+            <Setter Property="CircleStrokeThickness" Value="{StaticResource CircleStrokeThicknessValue}" />
+            <Setter Property="Symbol" Value="?" />
+            <Setter Property="SymbolFontSize" Value="80" />
+            <Setter Property="SymbolFontWeight" Value="SemiBold" />
+            <Setter Property="ForegroundColor" Value="{StaticResource GrayBrush3}" />
+        </Style>
+
+        <Style x:Key="NoDetectedDeviceLabelStyle"
+               BasedOn="{StaticResource UWPControlLabelStyle}"
+               TargetType="{x:Type Label}">
+
+            <Setter Property="Margin" Value="0,20,0,0" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="Content" Value="{StaticResource NoDeviceConnected}" />
+            <Setter Property="FontSize" Value="18" />
+            <Setter Property="FontWeight" Value="Medium" />
+        </Style>
+
+        <Style x:Key="MessageNoDetectedDeviceTextBlockStyle" TargetType="{x:Type TextBlock}">
+            <Setter Property="TextWrapping" Value="Wrap" />
+            <Setter Property="TextAlignment" Value="Center" />
+            <Setter Property="Text" Value="{StaticResource MessageInfoNoDeviceConnected}" />
+        </Style>
+    </UserControl.Resources>
+
+    <DockPanel LastChildFill="True">
+        <Border Style="{StaticResource TopBottomBorderStyle}">
+            <Grid Margin="{StaticResource BoxPadding}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="1" Style="{StaticResource InnerStackPanelStyle}">
+                    <controls:UWPCircleUserControl Style="{StaticResource NoDetectedDeviceCustomCircleUserControlStyle}" />
+
+                    <Label Style="{StaticResource NoDetectedDeviceLabelStyle}" />
+
+                    <Label HorizontalAlignment="Center" Style="{StaticResource UWPControlLabelStyle}">
+                        <TextBlock Style="{StaticResource MessageNoDetectedDeviceTextBlockStyle}" />
+                    </Label>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </DockPanel>
+
+</device:DeviceBaseUserControl>

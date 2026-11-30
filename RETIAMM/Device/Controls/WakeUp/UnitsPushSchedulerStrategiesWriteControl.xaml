@@ -1,0 +1,19 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.WakeUp.UnitsPushSchedulerStrategiesWriteControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:wakeUp="clr-namespace:RETIAMM.Device.Controls.WakeUp"
+             d:DesignHeight="500"
+             d:DesignWidth="800"
+             mc:Ignorable="d">
+    <StackPanel>
+        <wakeUp:PushSchedulerExecutionTimeWriteControl DataContext="{Binding PushScheduler1ExecutionTime}"/>
+        <wakeUp:PushSchedulerExecutionTimeWriteControl DataContext="{Binding PushScheduler2ExecutionTime}"/>
+        <wakeUp:PushSchedulerExecutionTimeWriteControl DataContext="{Binding PushScheduler3ExecutionTime}"/>
+        <wakeUp:PushSchedulerExecutionTimeWriteControl DataContext="{Binding PushScheduler4ExecutionTime}"/>
+
+        <wakeUp:WakeUpRandomisationStartIntervalWriteUserControl />
+    </StackPanel>
+</UserControl>

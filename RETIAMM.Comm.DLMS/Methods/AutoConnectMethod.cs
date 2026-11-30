@@ -1,0 +1,36 @@
+﻿using RETIAMM.Contracts.Devices;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using TSM;
+
+namespace RETIAMM.Comm.Dlms.Methods
+{
+    public abstract class AutoConnectMethod : DLMSMethod<sbyte>
+    {
+        public AutoConnectMethod(byte[] obis, int classID, int id, IDevice device, MicroOperationParam microOpeParam, params ModelParam[] modelParams)
+            : base(obis, classID, id, device, microOpeParam, modelParams)
+        {
+        }
+
+        protected override void OnAcquireValue(object value)
+        {
+            //nothing to do here
+        }
+
+        public override TSM.DLMS.TypedValue TypedValue
+        {
+            get
+            {
+                return TSM.DLMS.TypedValue.CreateSimple(Value);
+            }
+        }
+
+        public override void SetValue(IDeviceValues valuesForReading, IDeviceValues valuesForWriting)
+        {
+            SetValue(0);
+        }
+    }
+}

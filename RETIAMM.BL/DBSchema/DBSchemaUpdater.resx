@@ -1,0 +1,333 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DB0_V2" xml:space="preserve">
+    <value>@@@IgnoreErrors CREATE TABLE XMAINPROP(
+	PARAM NVARCHAR(10) NOT NULL,
+	VALPARAM NVARCHAR(255) NULL,
+	DPARAM NVARCHAR(50) NULL,
+	CONSTRAINT XMAINPROP_PK PRIMARY KEY(PARAM)
+);
+@@@IgnoreErrors INSERT INTO XMAINPROP(PARAM, VALPARAM, DPARAM) VALUES('VDAT', '0000', 'Schema version');</value>
+  </data>
+  <data name="DB0_V3" xml:space="preserve">
+    <value>UPDATE tblOrganizerRows SET KCAU ='NI' WHERE KCAU IS NULL;
+    ALTER TABLE tblOrganizerRows
+ALTER COLUMN KCAU nvarchar(2) NOT NULL;
+    </value>
+  </data>
+  <data name="DB0_V4" xml:space="preserve">
+    <value>UPDATE tblOrganizerRows SET TZONE = '110' WHERE TZONE IS NULL;
+ALTER TABLE tblOrganizerRows ALTER COLUMN TZONE NVARCHAR(10) NOT NULL;</value>
+  </data>
+  <data name="DB0_V5" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizerRows ALTER COLUMN GHOD NCHAR(4) NULL;
+    ALTER TABLE tblOrganizerRows ALTER COLUMN WUTT NCHAR(4) NULL;</value>
+  </data>
+  <data name="DB0_V6" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizer ADD COLUMN CompletionDate NVARCHAR(12) NULL;
+    ALTER TABLE tblOrganizerRows DROP COLUMN KOP;
+    ALTER TABLE tblOrganizer ADD COLUMN KOP NVARCHAR(6) NULL;</value>
+  </data>
+  <data name="DB0_V7" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizer DROP COLUMN KMOD;
+    ALTER TABLE tblOrganizer ADD COLUMN MOD NVARCHAR(100) NULL;
+    ALTER TABLE tblOrganizer DROP COLUMN KPROF;
+    ALTER TABLE tblOrganizer ADD COLUMN PROF NVARCHAR(1) NULL; 
+    ALTER TABLE tblOrganizerRows DROP COLUMN KCAU;
+    ALTER TABLE tblOrganizerRows ADD COLUMN CAU NVARCHAR(2) NULL;
+    UPDATE tblOrganizerRows SET CAU ='NI';
+    ALTER TABLE tblOrganizerRows ALTER COLUMN CAU NVARCHAR(2) NOT NULL;
+    ALTER TABLE tblOrganizerRows ALTER COLUMN TZONE NVARCHAR(10) NULL;</value>
+  </data>
+  <data name="DB0_V8" xml:space="preserve">
+    <value>
+      CREATE TABLE tblOperation (IDT INTEGER Identity(1,1) PRIMARY KEY, KID INTEGER NOT NULL, COD NCHAR(5) NOT NULL, RES INT DEFAULT 0, DES NVARCHAR(4000) NULL, DATE NVARCHAR(14) NULL);
+    </value>
+  </data>
+  <data name="DB0_V9" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizerRows ADD COLUMN PMINSTMODE NVARCHAR(2) NULL;
+    ALTER TABLE tblOrganizerRows DROP COLUMN DTAR;
+    ALTER TABLE tblOrganizerRows ADD COLUMN SDATE NVARCHAR(12) NULL;
+    ALTER TABLE tblOrganizerRows ADD COLUMN EDATE NVARCHAR(12) NULL;
+    </value>
+  </data>
+  <data name="DB0_V10" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizer ADD COLUMN FRCO INT NULL;</value>
+    </data>
+  <data name="DB0_V11" xml:space="preserve">
+    <value>CREATE TABLE tblFirmwareVersions (
+	DFR nvarchar(80) NOT NULL,
+	CIA nvarchar(10) NOT NULL,
+	VF nvarchar(10) NOT NULL,
+	FID nvarchar(15) NOT NULL,
+	FLN nvarchar(255) NULL,
+	COST nvarchar(80),
+	UPD nvarchar(14) NULL,
+	PRIMARY KEY(CIA, VF, FID)
+);
+ALTER TABLE tblOrganizerRows ADD FLN nvarchar(255) NULL;
+ALTER TABLE tblOrganizerRows ADD VF nvarchar(10) NULL;
+ALTER TABLE tblOrganizerRows ADD PREPR NTEXT NULL;</value>
+    </data>
+  <data name="DB0_V12" xml:space="preserve">
+    <value>@@@IgnoreErrors ALTER TABLE tblFirmwareVersions DROP COLUMN DAT;
+    @@@IgnoreErrors ALTER TABLE tblFirmwareVersions DROP COLUMN KOP;
+    @@@IgnoreErrors ALTER TABLE tblOrganizerRows ADD FLN nvarchar(255) NULL;
+    @@@IgnoreErrors ALTER TABLE tblOrganizerRows ADD VF nvarchar(10) NULL;
+    @@@IgnoreErrors ALTER TABLE tblOrganizerRows ADD PREPR NTEXT NULL;</value>
+    </data>
+  <data name="DB0_V13" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizer ADD COLUMN CODPRA NVARCHAR(100) NULL;</value>
+    </data>
+  <data name="DB0_V14" xml:space="preserve">
+    <value>DROP TABLE XTABLES;
+    DROP TABLE XSEQUENCES;</value>
+    </data>
+  <data name="DB0_V15" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizer DROP COLUMN DEL;
+    ALTER TABLE tblOrganizer DROP COLUMN IMP;
+    ALTER TABLE tblOrganizerRows DROP COLUMN APNPORT;
+    ALTER TABLE tblOrganizer DROP COLUMN FRCO;</value>
+    </data>
+  <data name="DB0_V16" xml:space="preserve">
+    <value>@@@IgnoreErrors ALTER TABLE tblOrganizerRows ADD FLN nvarchar(255) NULL;
+    @@@IgnoreErrors ALTER TABLE tblOrganizerRows ADD VF nvarchar(10) NULL;
+    @@@IgnoreErrors ALTER TABLE tblOrganizerRows ADD PREPR NTEXT NULL;</value>
+  </data>
+  <data name="DB0_V17" xml:space="preserve">
+    <value>@@@IgnoreErrors DROP TABLE tblAPPS;
+    @@@IgnoreErrors DROP TABLE tblSettings;
+    @@@IgnoreErrors ALTER TABLE tblCFGNEG ADD FASYNC nchar(1) NULL; 
+    @@@IgnoreErrors CREATE TABLE tblUserAccounts(
+      USNACCOUNT NVARCHAR(255) NOT NULL,
+      IDN NVARCHAR(4) NOT NULL,
+	    USN NVARCHAR(16) NOT NULL,
+	    CONSTRAINT tblUserAccounts_PK PRIMARY KEY(USNACCOUNT)
+    );
+    </value>
+  </data>
+  <data name="DB0_V18" xml:space="preserve">
+    <value>@@@IgnoreErrors ALTER TABLE tblOrganizer ALTER COLUMN PROT NVARCHAR(10) NULL;</value>
+  </data>
+  <data name="DB0_V19" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizerRows ADD COLUMN WUTT2 NCHAR(4) NULL;
+    ALTER TABLE tblOrganizerRows ADD COLUMN WUTT3 NCHAR(4) NULL;
+    ALTER TABLE tblOrganizerRows ADD COLUMN WUTT4 NCHAR(4) NULL;</value>
+  </data>
+  <data name="DB0_V20" xml:space="preserve">
+    <value>SELECT 'DUMMY SCRIPT, changes for this version are made by code (Merge ChangeSIM And SwitchSAC Activities)' AS DUMMY;</value>
+  </data>
+  <data name="DB0_V21" xml:space="preserve">
+    <value>@@@IgnoreErrors ALTER TABLE tblOrganizerRows ADD COLUMN WUTTRI NCHAR(4) NULL;</value>
+  </data>
+  <data name="DB0_V22" xml:space="preserve">
+    <value>SELECT 'DOUBLE DUMMY SCRIPT, changes for this version are made by code (Merge ChangeSIM And SwitchSAC Activities)' AS DOUBLEDUMMY;</value>
+  </data>
+  <data name="DB0_V23" xml:space="preserve">
+    <value>ALTER TABLE tblOrganizer ALTER COLUMN PDR NVARCHAR(16) NULL;
+    UPDATE tblOrganizer SET PROT = 'UNDEFINED' WHERE PROT IS NULL;
+    ALTER TABLE tblOrganizer ALTER COLUMN PROT NVARCHAR(10) NOT NULL;</value>
+  </data>
+  <data name="DB0_V24" xml:space="preserve">
+    <value>UPDATE tblOrganizer SET PROF = '1' WHERE PROF IS NULL;
+    ALTER TABLE tblOrganizer ALTER COLUMN PROF NVARCHAR(1) NOT NULL;</value>
+  </data>
+  <data name="DB0_V25" xml:space="preserve">
+    <value>UPDATE tblOperation SET COD = 'SRN_G' WHERE COD = 'LDN_G';</value>
+  </data>
+  <data name="DB0_V26" xml:space="preserve">
+    <value>
+      DROP TABLE tblFirmwareVersions;
+      CREATE TABLE tblFirmwareVersions (
+	                  DFR nvarchar(80) NOT NULL,
+	                  CIA nvarchar(80) NOT NULL,
+	                  VF nvarchar(80) NOT NULL,
+	                  FID nvarchar(80) NOT NULL,
+	                  FLN nvarchar(255) NULL,
+	                  COST nvarchar(80),
+	                  UPD nvarchar(14) NULL,
+	                  PRIMARY KEY(CIA, VF, FID)
+      );
+  </value>
+  </data>
+  <data name="DB0_V27" xml:space="preserve">
+    <value>SELECT 'DUMMY SCRIPT' AS DUMMY;</value>
+  </data>
+  <data name="DB0_V28" xml:space="preserve">
+    <value>
+      DROP TABLE tblFirmwareVersions;
+      CREATE TABLE tblFirmwareVersions (
+	                  DFR nvarchar(80) NOT NULL,
+	                  CIA nvarchar(80) NOT NULL,
+	                  VF nvarchar(80) NOT NULL,
+	                  FID nvarchar(80) NOT NULL,
+	                  FLN nvarchar(255) NULL,
+	                  COST nvarchar(80),
+	                  UPD nvarchar(14) NULL
+      );
+      ALTER TABLE tblFirmwareVersions ADD COLUMN IDT INTEGER Identity(1,1) PRIMARY KEY;
+  </value>
+  </data>
+  <data name="DB0_V29" xml:space="preserve">
+    <value>SELECT 'DOUBLE DUMMY SCRIPT, changes for this version are made by code' AS DOUBLEDUMMY;</value>
+  </data>
+  <data name="DB0_V30" xml:space="preserve">
+    <value>SELECT 'DOUBLE DUMMY SCRIPT, only to increment version' AS DOUBLEDUMMY;</value>
+  </data>
+  <data name="DB0_V31" xml:space="preserve">
+    <value>SELECT 'DOUBLE DUMMY SCRIPT, only to increment version' AS DOUBLEDUMMY;</value>
+  </data>
+  <data name="DB0_V32" xml:space="preserve">
+    <value>
+      ALTER TABLE tblOpe ALTER COLUMN NOM nvarchar(1000) not null;
+      ALTER TABLE tblOpe ALTER COLUMN COG nvarchar(1000) not null;
+      ALTER TABLE tblOpe ALTER COLUMN USN nvarchar(25) not null;
+      ALTER TABLE tblUserAccounts ALTER COLUMN USN nvarchar(25) not null;
+    </value>
+  </data>
+  <data name="DB0_V33" xml:space="preserve">
+    <value>
+     CREATE TABLE tblATC (
+                  IDN nchar(3) NOT NULL,
+                  KATC nchar(6) NOT NULL,
+                  TATC smallint NOT NULL,
+                  DESA nvarchar(255)
+     );
+     CREATE TABLE tblSHUCAR ( 
+                  IDN nchar(3) NOT NULL,
+                  COST nvarchar(80) NOT NULL,
+                  IDCARSH nvarchar(24) NOT NULL, 
+                  DESS nvarchar(255) NOT NULL
+     );
+    </value>
+  </data>
+  <data name="DB0_V34" xml:space="preserve">
+    <value>
+      ALTER TABLE tblOpe ALTER COLUMN CODOP ntext;
+    </value>
+  </data>
+
+  <data name="DB0_V35" xml:space="preserve">
+    <value>
+      ALTER TABLE tblCFGNEG ALTER COLUMN VALPARAM ntext;
+    </value>
+  </data>
+
+</root>

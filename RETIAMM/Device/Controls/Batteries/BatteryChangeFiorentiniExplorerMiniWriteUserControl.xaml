@@ -1,0 +1,82 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Batteries.BatteryChangeFiorentiniExplorerMiniWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="1100"
+             d:DesignWidth="1200"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <Style x:Key="ImageStyle" TargetType="{x:Type Image}">
+            <Setter Property="MaxWidth" Value="250" />
+            <Setter Property="Margin" Value="0,0,0,0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+        </Style>
+    </UserControl.Resources>
+
+    <DockPanel LastChildFill="False">
+        <StackPanel>
+            <Label Style="{StaticResource DeviceFieldDocumentationLabelStyle}">
+                <TextBlock Text="{StaticResource ExplorerMiniCambioBatteriaStephw1}" TextWrapping="Wrap" />
+            </Label>
+
+            <Label Style="{StaticResource DeviceFieldDocumentationWithTopBottomMarginLabelStyle}">
+                <TextBlock Text="{StaticResource ExplorerMiniCambioBatteriaStephw2}" TextWrapping="Wrap" />
+            </Label>
+
+            <Image Source="{x:Static helpers:ResourcesHelper.ImageConnectionBatteryExplorerMini}" Style="{StaticResource ImageStyle}" />
+
+            <Label Style="{StaticResource DeviceFieldDocumentationWithTopBottomMarginLabelStyle}">
+                <TextBlock Text="{StaticResource ExplorerMiniCambioBatteriaStephw3}" TextWrapping="Wrap" />
+            </Label>
+
+            <Image Source="{x:Static helpers:ResourcesHelper.ImageCasingBatteryExplorerMini}" Style="{StaticResource ImageStyle}" />
+
+            <Label Style="{StaticResource DeviceFieldDocumentationWithTopBottomMarginLabelStyle}">
+                <TextBlock Text="{StaticResource ExplorerMiniCambioBatteriaStephw4}" TextWrapping="Wrap" />
+            </Label>
+
+            <Label Style="{StaticResource DeviceFieldDocumentationWithBottomMarginLabelStyle}">
+                <TextBlock Text="{StaticResource ExplorerMiniCambioBatteriaStephw5}" TextWrapping="Wrap" />
+            </Label>
+
+            <Label Style="{StaticResource DeviceFieldDocumentationWithBottomMarginLabelStyle}">
+                <TextBlock Text="{StaticResource ExplorerMiniCambioBatteriaStephw6}" TextWrapping="Wrap" />
+            </Label>
+
+            <Label HorizontalAlignment="Left"
+                       local:ValueInfoBindingExtension.ValidationTemplate="{StaticResource UIPropertyValidationTemplate}"
+                       Content="{StaticResource SelectBatteries}"
+                       DataContext="{local:ValueInfoBinding Path=AnyBatterySelected,
+                                                            UpdateSourceTrigger=PropertyChanged}"
+                       Foreground="Black"
+                       Style="{StaticResource DeviceFieldLabelWithTopMarginStyle}" />
+
+            <RadioButton Style="{StaticResource UIPropertyRadioButtonStyle}"
+                         Content="{StaticResource BatteryEVCD}"
+                         DataContext="{local:ValueInfoBinding Path=EVCDBatterySelected}" />
+            <RadioButton Style="{StaticResource UIPropertyRadioButtonStyle}"
+                         Content="{StaticResource BatteryModem}"
+                         DataContext="{local:ValueInfoBinding Path=ModemBatterySelected}" />
+
+            <StackPanel>
+                <Label Content="{StaticResource BatteryType}"
+                       Foreground="Black"
+                       Style="{StaticResource DeviceFieldLabelWithTopMarginStyle}" />
+                <ComboBox MinWidth="300"
+                          HorizontalAlignment="Left"
+                          DataContext="{local:ValueInfoBinding Path=SelectedBatteryType}"
+                          DisplayMemberPath="Value"
+                          IsEnabled="{Binding Path=Parent.AreBatteryTypesEnabled.Value}"
+                          ItemsSource="{Binding Path=Parent.BatteryTypes,
+                                                UpdateSourceTrigger=PropertyChanged}"
+                          SelectedItem="{Binding Path=Value,
+                                                 UpdateSourceTrigger=PropertyChanged}"
+                          Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+            </StackPanel>
+        </StackPanel>
+    </DockPanel>
+</UserControl>

@@ -1,0 +1,604 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:PresentationOptions="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+                    mc:Ignorable="PresentationOptions"
+                    xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls"
+                    xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers">
+
+    <!-- Vesione e logo -->
+
+    <Style x:Key="UWPAppVersionStyle" TargetType="TextBlock">
+        <Setter Property="Width" Value="220" />
+        <Setter Property="FontSize" Value="9" />
+        <Setter Property="TextAlignment" Value="Center" />
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="Margin" Value="0,0,0,10" />
+    </Style>
+
+    <Style x:Key="UWPLogoRetiAMMLoginStyle" TargetType="Image">
+        <Setter Property="Width" Value="250" />
+        <Setter Property="Height" Value="50" />
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+
+    <Style x:Key="UWPLogoRetiAMMStyle" TargetType="Image" BasedOn="{StaticResource UWPLogoRetiAMMLoginStyle}">
+    </Style>
+
+    <!-- Header -->
+
+    <Style x:Key="UWPHeaderStyle" TargetType="Border">
+        <Setter Property="Background" Value="{StaticResource PrimaryColorBrush}" />
+        <Setter Property="Height" Value="80" />
+    </Style>
+
+    <Style x:Key="UWPHeaderTitleTextBlockStyle" TargetType="TextBlock">
+        <Setter Property="Margin" Value="{StaticResource UWPHeaderTitleTextBlockMargin}" />
+        <Setter Property="FontFamily" Value="Segoe UI Light" />
+        <Setter Property="FontSize" Value="22" />
+        <Setter Property="Foreground" Value="{StaticResource WhiteBrush}" />
+        <Setter Property="Text" Value="{Binding HeaderTitle}" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+
+    <Style x:Key="UWPLeftMenuHeaderStyle" TargetType="Border" BasedOn="{StaticResource UWPHeaderStyle}">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
+
+    <Style x:Key="UserAccountTextBlockStyle" TargetType="TextBlock">
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="FontSize" Value="{StaticResource SmallFontSize}" />
+        <Setter Property="VerticalAlignment" Value="Center"/>
+        <Setter Property="ToolTip" Value="{Binding OperatorID}" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="ToolTipService.Placement" Value="Left" />
+    </Style>
+
+    <Style x:Key="UserAccountCircleStatusStyle" TargetType="controls:UWPCircleUserControl">
+        <Setter Property="Height" Value="15" />
+        <Setter Property="Margin" Value="10,0,0,0" />
+        <Setter Property="ToolTipService.Placement" Value="Left" />
+        <Setter Property="BackgroundColor" Value="{Binding ElementName=statusContent,
+                                                                    Path=DataContext.WebServiceStatus,
+                                                                    UpdateSourceTrigger=PropertyChanged,
+                                                                    Converter={StaticResource cnv_WebServiceStatus}}" />
+        <Setter Property="ToolTip" Value="{Binding ElementName=statusContent,
+                                                            Path=DataContext.WebServiceStatus,
+                                                            UpdateSourceTrigger=PropertyChanged,
+                                                            Converter={StaticResource cnv_WebServiceStatusStringConverter}}" />
+    </Style>
+
+    <Style x:Key="UWPMiniCommandBarButtonStyle" BasedOn="{StaticResource MetroFlatButton}" TargetType="{x:Type Button}">
+        <Setter Property="Height" Value="Auto" />
+        <Setter Property="Width" Value="Auto" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="Margin" Value="10,0,10,0" />
+        <Setter Property="VerticalAlignment" Value="Center"/>
+        <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+
+    <Style x:Key="ConfigurationMiniCommandBarButtonStyle" BasedOn="{StaticResource UWPMiniCommandBarButtonStyle}" TargetType="{x:Type Button}">
+        <Setter Property="TextElement.FontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="FontSize" Value="20"/>
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.SettingsUnicodeString}" />
+    </Style>
+
+    <!-- CommandBar -->
+
+    <Style x:Key="UWPCommandBarStyle" TargetType="Border">
+        <Setter Property="Background" Value="{StaticResource CommandBarBackgroundBrush}" />
+        <Setter Property="Height" Value="96" />
+        <Setter Property="Padding" Value="15,15,15,10" />
+    </Style>
+
+    <Style x:Key="UWPCommandBarFirstButtonGridStyle" TargetType="Grid">
+        <Setter Property="Margin" Value="0" />
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonGridStyle" TargetType="Grid">
+        <Setter Property="Margin" Value="15,0,0,0" />
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonLabelStyle" TargetType="{x:Type Label}">
+        <Setter Property="Foreground" Value="{StaticResource PrimaryColorBrush}" />
+        <Setter Property="VerticalAlignment" Value="Top" />
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="FontSize" Value="10" />
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonBaseStyle" BasedOn="{StaticResource SLTCircleButton}" TargetType="{x:Type Button}">
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="Height" Value="50" />
+        <Setter Property="Width" Value="50" />
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonStandardStyle" TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ContainerStyle" Value="{StaticResource UWPCommandBarButtonGridStyle}"/>
+        <Setter Property="LabelStyle" Value="{StaticResource UWPCommandBarButtonLabelStyle}"/>
+        <Setter Property="Background" Value="{StaticResource PrimaryColorBrush}"/>
+        <Setter Property="FocusedBackground" Value="{StaticResource AccentColorBrush }"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type controls:UWPCommandBarButton}">
+                    <Grid Style="{TemplateBinding ContainerStyle}">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <Button x:Name="PART_Button"
+                                Command="{TemplateBinding Command}" 
+                                Content="{TemplateBinding Content}"
+                                TextElement.FontFamily="{TemplateBinding ButtonFontFamily}"
+                                Style="{StaticResource UWPCommandBarButtonBaseStyle}"
+                                Background="{TemplateBinding Background}"/>
+
+                        <Label x:Name="PART_Label" Content="{TemplateBinding LabelContent}" 
+                               Style="{TemplateBinding LabelStyle}"
+                               Foreground="{Binding ElementName=PART_Button, Path=Background}"
+                               Grid.Row="1" />
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" TargetName="PART_Button" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=FocusedBackground}"/>
+                        </Trigger>
+                        <Trigger Property="IsFocused" Value="True">
+                            <Setter Property="Background" TargetName="PART_Button" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=FocusedBackground}"/>
+                        </Trigger>
+                        <Trigger Property="IsPressed" Value="True">
+                            <Setter Property="Background" TargetName="PART_Button" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=FocusedBackground}"/>
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter Property="Foreground" TargetName="PART_Label" Value="#FFB5B2B5"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonSpecialStyle"
+               BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+               TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="Background" Value="{StaticResource AccentColorBrush}"/>
+        <Setter Property="FocusedBackground" Value="{StaticResource PrimaryColorBrush}"/>
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonRefreshStyle" 
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}" 
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ContainerStyle" Value="{DynamicResource UWPCommandBarFirstButtonGridStyle}"/>
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.RefreshUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource Aggiorna}"/>
+        <Setter Property="Command" Value="{Binding RefreshDeviceContentCommand}" />
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonExportToCsvStyle" 
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}" 
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ContainerStyle" Value="{DynamicResource UWPCommandBarFirstButtonGridStyle}"/>
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.ExportUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource ExportToCsv}"/>
+        <Setter Property="Command" Value="{Binding ExportToCsvCommand}" />
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonProceedStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonSpecialStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.ProceedUnicodeString}" />
+        <Setter Property="Visibility" Value="{Binding ProceedVisibility}" />
+        <Setter Property="Command" Value="{Binding ProceedCommand}" />
+        <Setter Property="LabelContent" Value="{StaticResource Proceed}"/>
+        <Setter Property="HorizontalAlignment" Value="Right"/>
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonSaveStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonSpecialStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.SaveUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource Save}"/>
+    </Style>
+
+    <Style x:Key="UWPCommandBarButtonCompleteStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonSpecialStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.CompleteWorkOrderUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource MessageComplete}" />
+        <Setter Property="Command" Value="{Binding CompleteCommand}" />
+        <Setter Property="HorizontalAlignment" Value="Right"/>
+    </Style>
+
+
+
+    <!-- Controlli base -->
+
+    <Style x:Key="UWPControlLabelStyle" TargetType="{x:Type Label}" BasedOn="{StaticResource MetroLabel}">
+        <Setter Property="Margin" Value="{DynamicResource UWPControlLabelDeafultMargin}"/>
+    </Style>
+
+    <Style x:Key="UWPControlLabelWithTopMarginStyle" TargetType="{x:Type Label}" BasedOn="{StaticResource UWPControlLabelStyle}">
+        <Setter Property="Margin" Value="{DynamicResource UWPControlLabelWithTopMargin}"/>
+    </Style>
+
+    <Style x:Key="UWPControlLabelWhiteStyle" TargetType="{x:Type Label}" BasedOn="{StaticResource UWPControlLabelStyle}">
+        <Setter Property="Foreground" Value="{StaticResource WhiteBrush}"/>
+    </Style>
+
+    <Style x:Key="UWPLabelStyle" TargetType="{x:Type Label}" BasedOn="{StaticResource MetroLabel}">
+        <Setter Property="Margin" Value="0"/>
+    </Style>
+
+    <Style x:Key="UWPTexBlockStyle" TargetType="TextBlock" BasedOn="{StaticResource MetroTextBlock}">
+        <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+    </Style>
+
+    <Style x:Key="UWPFlatCenteredButtonStyle" BasedOn="{StaticResource MetroFlatButton}" TargetType="Button">
+        <Setter Property="Margin" Value="0,0,0,0" />
+        <Setter Property="Padding" Value="80,5,80,5" />
+    </Style>
+
+    <Style x:Key="UWPFlatButtonStyle" BasedOn="{StaticResource UWPFlatCenteredButtonStyle}" TargetType="Button">
+        <Setter Property="Padding" Value="5,5,5,5" />
+        <Setter Property="MinWidth" Value="120" />
+    </Style>
+
+    <Style x:Key="UWPFlatCenteredButtonWithTopMarginStyle" BasedOn="{StaticResource UWPFlatCenteredButtonStyle}" TargetType="Button">
+        <Setter Property="Margin" Value="{DynamicResource UWPControlWithDefaultTopMargin}" />
+    </Style>
+
+    <Thickness x:Key="UWPFlatButtonLeftRightPadding"
+               Left="80"
+               Right="80" />
+
+    <Style x:Key="UWPImportButtonStyle"
+               BasedOn="{StaticResource UWPFlatCenteredButtonStyle}"
+               TargetType="Button">
+        <Setter Property="Width" Value="70" />
+        <Setter Property="MinWidth" Value="0" />
+        <Setter Property="Margin" Value="15,0,0,0" />
+        <Setter Property="Content" Value="..." />
+        <Setter Property="FontSize" Value="23" />
+        <Setter Property="Padding" Value="0, -5, 0, 0" />
+    </Style>
+
+    <Style x:Key="UWPDefaultHeaderStyle" TargetType="{x:Type GroupBox}" BasedOn="{StaticResource NoContentGroupBox}">
+    </Style>
+
+    <Style x:Key="UWPPrimaryHeaderStyle" TargetType="{x:Type GroupBox}" BasedOn="{StaticResource UWPDefaultHeaderStyle}">
+        <Setter Property="Foreground"
+                Value="{DynamicResource WhiteBrush}" />
+        <Setter Property="Background"
+                Value="{DynamicResource PrimaryColorBrush}" />
+        <Setter Property="BorderBrush"
+                Value="{DynamicResource PrimaryColorBrush}" />
+    </Style>
+
+    <Style x:Key="UWPDefaultBorderHeaderStyle" TargetType="{x:Type Border}" >
+        <Setter Property="Background"
+                Value="{StaticResource BoxHeaderBackgroundColorBrush}" />
+        <Setter Property="BorderBrush"
+                Value="{StaticResource BoxBorderColorBrush}" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="Padding" Value="{StaticResource UWPGroupBoxDefaultHeaderPadding}" />
+    </Style>
+
+    <Style x:Key="UWPPrimaryBorderHeaderStyle" TargetType="{x:Type Border}" BasedOn="{StaticResource UWPDefaultBorderHeaderStyle}">
+        <Setter Property="Background"
+                Value="{DynamicResource PrimaryColorBrush}" />
+        <Setter Property="BorderBrush"
+                Value="{DynamicResource PrimaryColorBrush}" />
+    </Style>
+
+    <Style x:Key="UWPPrimaryBottomBorderHeaderStyle" TargetType="{x:Type Border}" BasedOn="{StaticResource UWPPrimaryBorderHeaderStyle}">
+    </Style>
+
+    <Style x:Key="UWPDefaultBorderHeaderTextBlockStyle" TargetType="{x:Type TextBlock}" >
+        <Setter Property="Foreground" Value="{DynamicResource BoxHeaderTextColorBrush}" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="FontFamily" Value="SegoeUI" />
+    </Style>
+
+    <Style x:Key="UWPPrimaryBorderHeaderTextBlockStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource UWPDefaultBorderHeaderTextBlockStyle}">
+        <Setter Property="Foreground" Value="{DynamicResource WhiteBrush}" />
+    </Style>
+
+
+    <Style x:Key="UWPPrimaryBottomBorderHeaderTextBlockStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource UWPPrimaryBorderHeaderTextBlockStyle}">
+        <Setter Property="FontSize" Value="{StaticResource NormalFontSize}" />
+        <Setter Property="FontWeight" Value="Thin" />
+        <Setter Property="Margin" Value="10,0,0,0" />
+    </Style>
+
+    <!-- Liste -->
+
+    <Style x:Key="UWPListBaseStyle" TargetType="{x:Type ListView}">
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="KeyboardNavigation.TabNavigation" Value="Continue" />
+        <Setter Property="ScrollViewer.CanContentScroll" Value="True" />
+        <Setter Property="HorizontalAlignment" Value="Stretch" />
+        <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Auto" />
+        <Setter Property="ScrollViewer.VerticalScrollBarVisibility" Value="Auto" />
+    </Style>
+
+    <Style x:Key="UWPListBoxBaseStyle" TargetType="{x:Type ListBox}">
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="KeyboardNavigation.TabNavigation" Value="Continue" />
+        <Setter Property="ScrollViewer.CanContentScroll" Value="True" />
+        <Setter Property="HorizontalAlignment" Value="Stretch" />
+        <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Auto" />
+        <Setter Property="ScrollViewer.VerticalScrollBarVisibility" Value="Auto" />
+    </Style>
+
+    <Style x:Key="UWPListItemBaseStyle" TargetType="{x:Type ListViewItem}">
+        <Setter Property="Height" Value="Auto" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="VerticalContentAlignment" Value="Stretch" />
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="Padding" Value="0" />
+    </Style>
+
+    <Style x:Key="UWPListBoxItemBaseStyle" TargetType="{x:Type ListBoxItem}">
+        <Setter Property="Height" Value="Auto" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="VerticalContentAlignment" Value="Stretch" />
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="Padding" Value="0" />
+    </Style>
+
+    <Style x:Key="UWPListItemLabelBaseStyle" TargetType="{x:Type Label}" BasedOn="{StaticResource UWPLabelStyle}">
+        <Setter Property="Margin" Value="0"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+
+    <Style x:Key="UWPListItemLabelWithBottomMarginStyle" TargetType="{x:Type Label}" BasedOn="{StaticResource UWPListItemLabelBaseStyle}">
+        <Setter Property="Margin" Value="{StaticResource UWPListRowContentMargin}"/>
+    </Style>
+
+    <Style x:Key="UWPListItemTextBlockBaseStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource UWPTexBlockStyle}">
+        <Setter Property="Margin" Value="0"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+
+    <Style x:Key="UWPListItemTextBlockWithBottomMarginStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource UWPListItemTextBlockBaseStyle}">
+        <Setter Property="Margin" Value="{StaticResource UWPListRowContentMargin}"/>
+    </Style>
+
+    <Style x:Key="UWPDeviceEventsListStyle" BasedOn="{StaticResource UWPListBaseStyle}" TargetType="{x:Type ListView}">
+    </Style>
+
+    <Style x:Key="UWPDeviceEventsListViewItemStyle" BasedOn="{StaticResource UWPListItemBaseStyle}" TargetType="{x:Type ListViewItem}">
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ListViewItem">
+                    <Border Name="itemBorder" Style="{DynamicResource UWPListItemMainBorderStyle}">
+                        <ContentPresenter />
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="UWPListItemMainBorderStyle" TargetType="{x:Type Border}" >
+        <Setter Property="Margin" Value="5,0,5,0" />
+        <Setter Property="Padding" Value="10" />
+        <Setter Property="BorderBrush" Value="{DynamicResource ListBoxSeparatorBrush}" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+    </Style>
+
+    <Style x:Key="UWPListBoxItemMainContentTextBlockStyle" BasedOn="{StaticResource UWPListItemTextBlockBaseStyle}" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="{StaticResource ContentFontSize}" />
+        <Setter Property="FontWeight" Value="Medium" />
+    </Style>
+
+    <Style x:Key="UWPListItemMainContentTextBlockWithBottomMarginStyle" BasedOn="{StaticResource UWPListBoxItemMainContentTextBlockStyle}" TargetType="TextBlock">
+        <Setter Property="Margin" Value="{StaticResource UWPListRowContentMargin}" />
+    </Style>
+
+    <Style x:Key="UWPListItemGeneralContentTextBlockStyle" BasedOn="{StaticResource UWPListItemTextBlockBaseStyle}" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="{StaticResource ContentFontSize}" />
+    </Style>
+
+    <Style x:Key="UWPListItemGeneralContentTextBlockWithBottomMarginStyle" BasedOn="{StaticResource UWPListItemGeneralContentTextBlockStyle}" TargetType="TextBlock">
+        <Setter Property="Margin" Value="{StaticResource UWPListRowContentMargin}" />
+    </Style>
+
+    <Style x:Key="UWPListItemTimestampContentTextBlockStyle" BasedOn="{StaticResource UWPListItemTextBlockBaseStyle}" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="{StaticResource SmallFontSize}" />
+        <Setter Property="FontStyle" Value="Italic" />
+    </Style>
+
+    <Style x:Key="UWPListItemTimestampContentTextBlockWithBottomMarginStyle" BasedOn="{StaticResource UWPListItemTimestampContentTextBlockStyle}" TargetType="TextBlock">
+        <Setter Property="Margin" Value="{StaticResource UWPListRowContentMargin}" />
+    </Style>
+
+    <Style x:Key="UWPListItemCircleContentStyle" TargetType="{x:Type controls:UWPCircleUserControl}">
+        <Setter Property="Height" Value="{StaticResource EventCircleDiameter}" />
+        <Setter Property="Width" Value="{StaticResource EventCircleDiameter}" />
+        <Setter Property="Margin" Value="0,0,10,0" />
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="ForegroundColor" Value="White" />
+        <Setter Property="SymbolFontSize" Value="40" />
+    </Style>
+
+
+    <!-- Box principale form -->
+
+    <Style x:Key="UWPFormContentStyle" TargetType="{x:Type Border}">
+        <Setter Property="Background" Value="{StaticResource FormBackgroundColorBrush}" />
+        <Setter Property="BorderBrush" Value="{StaticResource BoxBorderColorBrush}" />
+        <Setter Property="BorderThickness" Value="0,1,0,0" />
+        <Setter Property="Padding" Value="{StaticResource UWPFormContentPadding}" />
+    </Style>
+
+    <Style x:Key="UWPFormContentWithoutBorderStyle" BasedOn="{StaticResource UWPFormContentStyle}" TargetType="{x:Type Border}">
+        <Setter Property="BorderThickness" Value="0,0,0,0" />
+    </Style>
+
+    <Style x:Key="UWPFormContentWithScrollBarStyle" TargetType="{x:Type Border}" BasedOn="{StaticResource UWPFormContentStyle}">
+        <Setter Property="Padding" Value="0" />
+    </Style>
+
+    <!-- Box dati dispositivo -->
+    <Style x:Key="UWPBoxDeviceDataStyle" BasedOn="{StaticResource {x:Type GroupBox}}" TargetType="GroupBox">
+        <Setter Property="HeaderTemplate" Value="{StaticResource ExtendedGroupBoxHeaderIcon}" />
+        <Setter Property="Margin" Value="{StaticResource UWPGroupBoxOnlyBottomMargin}" />
+    </Style>
+
+    <Style x:Key="UWPBoxContentBorderDefaultStyle" TargetType="Border" >
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Padding" Value="{StaticResource UWPGroupBoxContentBorderDefaultPadding}" />
+    </Style>
+
+    <Style x:Key="UWPBoxContentBorderDeviceDataStyle" BasedOn="{StaticResource UWPBoxContentBorderDefaultStyle}" TargetType="Border" >
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Padding" Value="{StaticResource UWPGroupBoxContentBorderDeviceDataPadding}" />
+    </Style>
+
+    <!-- Controlli lettura dati isola -->
+
+    <Style x:Key="UWPDataReadingContentBorderStyle" TargetType="Border">
+        <Setter Property="Margin" Value="{StaticResource UWPDataReadingsDownloadedInfoMargin}" />
+        <Setter Property="Padding" Value="0,0,0,0" />
+        <Setter Property="Background" Value="{Binding BackgroundCircleSolidBrush}" />
+        <Setter Property="MinWidth" Value="400"/>
+        <Setter Property="MaxWidth" Value="400"/>
+        <Setter Property="BorderThickness" Value="0" />
+    </Style>
+
+    <Style x:Key="UWPDataReadingClickableItemButtonStyle" BasedOn="{StaticResource MetroFlatButton}" TargetType="Button">
+        <Setter Property="Margin" Value="0,0,0,0" />
+        <Setter Property="Height" Value="Auto" />
+        <Setter Property="Width" Value="Auto" />
+        <Setter Property="Foreground" Value="Black" />
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Padding" Value="10" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Style.Triggers>
+            <Trigger Property="IsPressed" Value="True">
+                <Setter Property="Background" Value="{StaticResource AccentColorBrush}" />
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+    <Style x:Key="UWPDataReadingSearchLabelStyle" TargetType="Label">
+        <Setter Property="Width" Value="Auto" />
+        <Setter Property="Height" Value="Auto" />
+        <Setter Property="Margin" Value="0,0,20,0" />
+        <Setter Property="FontSize" Value="40" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="Foreground" Value="{StaticResource WhiteBrush}" />
+        <Setter Property="FontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Style.Triggers>
+            <DataTrigger Binding="{Binding Path=ShowSearch}" Value="True">
+                <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.SearchUnicodeString}" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+
+    <Style x:Key="UWPDataReadingDataReadingsSymbolValueTextBlockStyle" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{StaticResource WhiteBrush}" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="FontSize" Value="16" />
+        <Setter Property="Margin" Value="0,0,0,0" />
+        <Setter Property="Padding" Value="0,0,0,0" />
+        <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+    </Style>
+
+    <Style x:Key="UWPDataReadingDataReadingsTitleTextBlockStyle" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{StaticResource WhiteBrush}" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="Margin" Value="0,5,10,0" />
+        <Setter Property="Padding" Value="0,0,0,0" />
+        <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+    </Style>
+
+    <Style x:Key="UWPDataReadingDataReadingsSubTitleTextBlockStyle" TargetType="TextBlock">
+        <Setter Property="HorizontalAlignment" Value="Right"/>
+        <Setter Property="VerticalAlignment" Value="Bottom"/>
+        <Setter Property="Foreground" Value="{StaticResource WhiteBrush}" />
+        <Setter Property="Margin" Value="0,0,0,0" />
+        <Setter Property="FontStyle" Value="Italic" />
+        <Setter Property="FontSize" Value="10" />
+        <Setter Property="Padding" Value="0,0,0,0" />
+        <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+    </Style>
+
+    <Style x:Key="UWPLinkButtonStyle" TargetType="{x:Type Button}">
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Foreground" Value="{StaticResource PrimaryColorBrush}"/>
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type Button}">
+                    <Border Margin="0"
+                            Background="{TemplateBinding Background}"
+                            BorderThickness="0">
+                        <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                    Margin="{TemplateBinding Padding}"
+                                                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                                    RecognizesAccessKey="True" />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsPressed" Value="True">
+                            <Setter Property="Background" Value="{StaticResource FlatButtonPressedBackgroundBrush}"/>
+                            <Setter Property="Foreground" Value="{StaticResource FlatButtonPressedForegroundBrush}" />
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter Property="Foreground" Value="{StaticResource MetroButtonDisabledForeground}" />
+                            <Setter Property="Background" Value="{StaticResource MetroButtonDisabledBackgroundColor}"/>
+                        </Trigger>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="{StaticResource MetroButtonHoverBackgroundColor}" />
+                            <Setter Property="Foreground" Value="{StaticResource MetroButtonHoverForegroundColor}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Tab -->
+    <Style x:Key="UWPPrimaryTabControlStyle" BasedOn="{StaticResource UWPTabControlStyle}" TargetType="{x:Type controls:UWPTabControl}">
+        <Setter Property="ContentPadding" Value="0" />
+    </Style>
+    <Style x:Key="UWPPrimaryTabItemControlStyle" BasedOn="{StaticResource UWPTabItemStyle}" TargetType="{x:Type controls:UWPTabItem}">
+
+    </Style>
+
+    <Style x:Key="UWPSecondaryTabControlStyle" BasedOn="{StaticResource UWPTabControlStyle}" TargetType="{x:Type controls:UWPTabControl}">
+        <Setter Property="ContentPadding" Value="{StaticResource UWPSecondaryTabContentPadding}" />
+        <Setter Property="HeaderLeftBorderBrush" Value="{StaticResource BoxBorderColorBrush}"/>
+        <Setter Property="HeaderBackgroundBrush" Value="{StaticResource WhiteBrush}"/>
+        <Setter Property="ContentBorderBrush" Value="{StaticResource BoxBorderColorBrush}"/>
+    </Style>
+    <Style x:Key="UWPSecondaryTabItemControlStyle" BasedOn="{StaticResource UWPTabItemStyle}" TargetType="{x:Type controls:UWPTabItem}">
+        <Setter Property="HeaderLeftBorderBrush" Value="{StaticResource BoxBorderColorBrush}"/>
+        <Setter Property="HeaderBackgroundSelectedBrush" Value="{StaticResource BoxHeaderBackgroundColorBrush}"/>
+        <Setter Property="HeaderForegroundSelectedBrush" Value="{StaticResource BoxHeaderTextColorBrush}"/>
+        <Setter Property="Foreground" Value="{StaticResource BoxHeaderTextColorBrush}" />
+    </Style>
+
+    <Style x:Key="UWPSecondaryTabControlWithDeviceDataStyle" BasedOn="{StaticResource UWPSecondaryTabControlStyle}" TargetType="{x:Type controls:UWPTabControl}">
+        <Setter Property="ContentPadding" Value="{StaticResource UWPSecondaryTabWithDeviceDataPadding}" />
+    </Style>
+    <Style x:Key="UWPSecondaryTabItemControlWithDeviceDataStyle" BasedOn="{StaticResource UWPSecondaryTabItemControlStyle}" TargetType="{x:Type controls:UWPTabItem}">
+    </Style>
+
+</ResourceDictionary>

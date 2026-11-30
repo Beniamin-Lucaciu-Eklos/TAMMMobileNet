@@ -1,0 +1,21 @@
+﻿<UserControl x:Class="RETIAMM.Device.Boxes.ValveConfigurationBoxWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="300"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <Style BasedOn="{StaticResource UWPBoxDeviceDataStyle}" TargetType="GroupBox">
+            <Setter Property="Header" Value="{StaticResource ConfigureValve}" />
+        </Style>
+    </UserControl.Resources>
+
+    <GroupBox>
+        <Border x:Name="groupBoxSearch" Style="{StaticResource UWPBoxContentBorderDeviceDataStyle}">
+            <StackPanel x:Name="spContent" />
+        </Border>
+    </GroupBox>
+</UserControl>

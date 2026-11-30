@@ -1,0 +1,86 @@
+﻿<UserControl x:Class="RETIAMM.Device.Boxes.CloneConfigurationParamsBoxWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="900"
+             d:DesignWidth="500"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <Style BasedOn="{StaticResource UWPBoxDeviceDataStyle}" TargetType="GroupBox">
+            <Setter Property="Header" Value="{StaticResource CloneConfigurationParams}" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+        </Style>
+
+        <Style x:Key="CloneConfigCheckBoxStyle"
+               BasedOn="{StaticResource UIPropertyDescriptionCheckboxStyle}"
+               TargetType="CheckBox">
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <!--<Setter Property="IsEnabled" Value="{Binding Path=Value}" />-->
+        </Style>
+    </UserControl.Resources>
+
+    <GroupBox>
+        <Border Style="{StaticResource UWPBoxContentBorderDeviceDataStyle}">
+            <StackPanel x:Name="spContent" >
+                <Label Content="{StaticResource MessageSelectParamatersToBeClone}" Style="{StaticResource UWPControlLabelStyle}" />
+
+                <CheckBox Content="{StaticResource MeteringPointID}"
+                      DataContext="{local:ValueInfoBinding Path=MeteringPointID}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource Disco}"
+                      DataContext="{local:ValueInfoBinding Path=Disco}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource DateAndTime}"
+                      DataContext="{local:ValueInfoBinding Path=DateAndTime}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource TimeZone}"
+                      DataContext="{local:ValueInfoBinding Path=TimeZone}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource DaylightSavings}"
+                      DataContext="{local:ValueInfoBinding Path=DaylightSavings}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource StartOfConventionalGasDay}"
+                      DataContext="{local:ValueInfoBinding Path=StartOfConventionalGasDay}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource AwakeningTime}"
+                      DataContext="{local:ValueInfoBinding Path=WakeUpTime}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource AwakeningTime}"
+                      DataContext="{local:ValueInfoBinding Path=Pm1PushScheduler}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource RemoteClientReferences}"
+                      DataContext="{local:ValueInfoBinding Path=Client}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource EnablingAutoconnect}"
+                      DataContext="{local:ValueInfoBinding Path=AutoConnect}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource APN}"
+                      DataContext="{local:ValueInfoBinding Path=APN}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource PIN}"
+                      DataContext="{local:ValueInfoBinding Path=PIN}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource RadioModules}"
+                      DataContext="{local:ValueInfoBinding Path=RadioModule}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource RFMode}"
+                      DataContext="{local:ValueInfoBinding Path=RfChannel}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource LeakageTest}"
+                      DataContext="{local:ValueInfoBinding Path=LeakageTest}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource ValveConfigField}"
+                      DataContext="{local:ValueInfoBinding Path=ValveConfigField}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource ValveStateField}"
+                      DataContext="{local:ValueInfoBinding Path=ValveStateField}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+                <CheckBox Content="{StaticResource DeviceStatus}"
+                      DataContext="{local:ValueInfoBinding Path=DeviceStatus}"
+                      Style="{StaticResource CloneConfigCheckBoxStyle}" />
+            </StackPanel>
+        </Border>
+    </GroupBox>
+</UserControl>

@@ -1,0 +1,39 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Valve.ValveClosureCauseReadingUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="320"
+             d:DesignWidth="630"
+             mc:Ignorable="d">
+    <StackPanel>
+        <Label Content="{StaticResource ValveClosedDueToCommunicationAbsenceForFewDays}"
+               DataContext="{device:DeviceBinding Path=ValveClosedDueToCommunicationAbsenceForFewDays}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ValveClosedDueToFewTamperingAttempts}"
+               DataContext="{device:DeviceBinding Path=ValveClosedDueToFewTamperingAttempts}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ValveClosedDueToBatteryLevelBelowDefinedValue}"
+               DataContext="{device:DeviceBinding Path=ValveClosedDueToBatteryLevelBelowDefinedValue}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ValveClosedDueToUnauthorizedBatteryChange}"
+               DataContext="{device:DeviceBinding Path=ValveClosedDueToUnauthorizedBatteryChange}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ValveClosedDueToBatteryChangeTimeExceededMaximumLimit}"
+               DataContext="{device:DeviceBinding Path=ValveClosedDueToBatteryChangeTimeExceededMaximumLimit}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ValveClosedDueToMeasuringSystemFault}"
+               DataContext="{device:DeviceBinding Path=ValveClosedDueToMeasuringSystemFault}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ValveClosedDueToRemoteOrLocalCommand}"
+               DataContext="{device:DeviceBinding Path=ValveClosedDueToRemoteOrLocalCommand}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+    </StackPanel>
+</UserControl>

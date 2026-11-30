@@ -1,0 +1,41 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Readings.DataReadingsDownloadedInfoUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+            mc:Ignorable="d">
+
+    <Border x:Name="LayoutContent" Style="{StaticResource UWPDataReadingContentBorderStyle}">
+        <Button Command="{Binding Path=RunCommand}" Style="{StaticResource UWPDataReadingClickableItemButtonStyle}">
+            <Grid x:Name="GridContent">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+
+                <Label Style="{StaticResource UWPDataReadingSearchLabelStyle}" />
+                <Grid Grid.Column="1" VerticalAlignment="Center">
+                    <Grid.RowDefinitions>
+                        <RowDefinition />
+                        <RowDefinition />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="5*" />
+                        <ColumnDefinition Width="4*" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Style="{StaticResource UWPDataReadingDataReadingsSymbolValueTextBlockStyle}" Text="{Binding Path=SymbolValue, UpdateSourceTrigger=PropertyChanged}" />
+                    <TextBlock Grid.Row="1"
+                               Style="{StaticResource UWPDataReadingDataReadingsTitleTextBlockStyle}"
+                               Text="{Binding Path=Title,
+                                              UpdateSourceTrigger=PropertyChanged}" />
+                    <TextBlock Grid.Row="1"
+                               Grid.Column="1"                             
+                               Style="{StaticResource UWPDataReadingDataReadingsSubTitleTextBlockStyle}"
+                               Text="{Binding Path=SubTitle,
+                                              UpdateSourceTrigger=PropertyChanged}" />
+                </Grid>
+
+            </Grid>
+        </Button>
+    </Border>
+</UserControl>

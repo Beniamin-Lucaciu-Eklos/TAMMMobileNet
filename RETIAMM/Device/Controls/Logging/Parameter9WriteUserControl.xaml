@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Logging.Parameter9WriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="300"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+    <AdornerDecorator>
+        <StackPanel>
+            <Label Content="{StaticResource LoggerParameter9}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedLoggerParameter9}"
+                  DisplayMemberPath="Value"
+                  ItemsSource="{Binding Path=Parent.LogParametersValues,
+                                        UpdateSourceTrigger=PropertyChanged}"
+                  SelectedItem="{Binding Path=Value,
+                                         UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+        </StackPanel>
+    </AdornerDecorator>
+</UserControl>

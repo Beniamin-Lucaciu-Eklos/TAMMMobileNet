@@ -1,0 +1,60 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <RootNamespace>RETIAMM.BL</RootNamespace>
+    <AssemblyName>RETIAMM.BL</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RETIAMM.Common\RetiAMM.Common.csproj" />
+    <ProjectReference Include="..\RETIAMM.Comm\RETIAMM.Comm.csproj" />
+    <ProjectReference Include="..\RETIAMM.Contracts\RETIAMM.Contracts.csproj" />
+    <ProjectReference Include="..\RETIAMM.Resources\RETIAMM.Resources.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="9.0.0" />
+    <PackageReference Include="System.ServiceModel.Http" Version="8.1.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\RETIAMM.Client\SharedVersion.cs" Link="SharedVersion.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="DBEnum">
+      <HintPath>..\Libraries\DBEnum.dll</HintPath>
+    </Reference>
+    <Reference Include="SimpleOrm">
+      <HintPath>..\Libraries\SimpleOrm.dll</HintPath>
+    </Reference>
+    <Reference Include="SqlCEDAL">
+      <HintPath>..\Libraries\SqlCEDAL.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SqlServerCe">
+      <HintPath>..\Libraries\System.Data.SqlServerCe.dll</HintPath>
+    </Reference>
+    <Reference Include="TAFramework.Configuration">
+      <HintPath>..\Libraries\TAFramework.Configuration.dll</HintPath>
+    </Reference>
+    <Reference Include="tsmwrap">
+      <HintPath>..\Libraries\tsmwrap.dll</HintPath>
+    </Reference>
+    <Reference Include="tsmwrap-cs">
+      <HintPath>..\Libraries\tsmwrap-cs.dll</HintPath>
+    </Reference>
+    <Reference Include="TUFramework.Configuration">
+      <HintPath>..\Libraries\TUFramework.Configuration.dll</HintPath>
+    </Reference>
+    <Reference Include="TUFramework.DataAccessLayer">
+      <HintPath>..\Libraries\TUFramework.DataAccessLayer.dll</HintPath>
+    </Reference>
+    <Reference Include="TUFramework.Logging">
+      <HintPath>..\Libraries\TUFramework.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="TUFramework.Utilities">
+      <HintPath>..\Libraries\TUFramework.Utilities.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

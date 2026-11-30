@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<retiamm xmlns="urn:terranovasoftware.eu:retiammm:workorderoutcome"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <version>1.0</version>
+  <organizer>
+    <!-- Identificativo pratica -->
+    <codpra></codpra>
+    <!-- Matricola del dispositivo -->
+    <idtll></idtll>
+    <!-- PDR del dispositivo su cui è stato svolto l’intervento -->
+    <pdr></pdr>
+    <!-- esito finale dell'intervento, valori possibili: 0=negativo, 1 = positivo -->
+    <result></result>
+    <!-- dettagli dell'esito finale dell'intervento -->
+    <message></message>
+    <deviceinfo>
+      <!-- Marca del dispositivo su cui è stato svolto l’intervento -->
+      <manufacturer></manufacturer>
+      <!-- Modello del dispositivo su cui è stato svolto l’intervento -->
+      <model></model>
+      <!-- Numero di cifre dei totalizzatori -->
+      <digits></digits>
+    </deviceinfo>
+    <billing>
+      <!-- Data lettura dei Tot. correnti volumi (Vb e/o Vm) nel formato YYYYMMDDhhmm -->
+      <vdate></vdate>
+      <!-- Totalizzatore corrente volumi Vb (SMc) -->
+      <vb></vb>
+      <!-- Totalizzatore corrente volumi Vm (Mc) -->
+      <vm></vm>
+    </billing>
+    <data_archive>
+      <total_data_to_sync>0</total_data_to_sync>
+      <!-- Contatore complessivo di record presenti nell’archivio dati locale ancora da sincronizzare in RETIAMM -->
+      <odl_downloaded_data>0</odl_downloaded_data>
+      <!-- Contatore complessivo di record salvati nell’archivio dati locale relativi al PDR su cui è stato richiesto di svolgere l’intervento -->
+      <odl_data_to_sync>0</odl_data_to_sync>
+      <!-- Contatore complessivo di record salvati nell’archivio dati locale, relativi al PDR su cui è stato richiesto di svolgere l’intervento, ancora da sincronizzare in RETIAMM -->
+    </data_archive>
+    <!-- Tanti quante sono le attività previste nell’intervento -->
+    <activities>
+      <activity>
+        <!--Codice attività eseguita -->
+        <code></code>
+        <!-- data e ora di inizio attività formato 12 cifre YYYYMMDDhhmm -->
+        <sdate></sdate>
+        <!-- data e ora di fine attività formato 12 cifre YYYYMMDDhhmm -->
+        <edate></edate>
+        <!-- esito complessivo dell'attività,valori possibili: 
+0=negativo, 1 = positivo -->
+        <result></result>
+        <!-- Tante quante sono le operazioni svolte nell'esecuzione dell'attività-->
+        <operations>
+          <operation>
+            <!-- identifica il tipo di operazione, vedi descrizione successiva -->
+            <code></code>
+            <!-- esito dell'operazione, valori possibili: 
+0=negativo, 1 = positivo -->
+            <result></result>
+            <!-- dettagli dell'esito operazione -->
+            <message></message>
+            <!-- data e ora di esecuzione dell'operazione formato 14 cifre YYYYMMDDhhmmss -->
+            <date></date>
+          </operation>
+        </operations>
+      </activity>
+    </activities>
+  </organizer>
+</retiamm>

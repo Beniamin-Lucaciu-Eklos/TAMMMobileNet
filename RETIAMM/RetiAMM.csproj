@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <OutputType>WinExe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <RootNamespace>RETIAMM</RootNamespace>
+    <AssemblyName>RETIAMM</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RETIAMM.BL\RETIAMM.BL.csproj" />
+    <ProjectReference Include="..\RETIAMM.Common\RetiAMM.Common.csproj" />
+    <ProjectReference Include="..\RETIAMM.Contracts\RETIAMM.Contracts.csproj" />
+    <ProjectReference Include="..\RETIAMM.MVVM\RETIAMM.MVVM.csproj" />
+    <ProjectReference Include="..\RETIAMM.Resources\RETIAMM.Resources.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="DBEnum"><HintPath>..\Libraries\DBEnum.dll</HintPath></Reference>
+    <Reference Include="SimpleOrm"><HintPath>..\Libraries\SimpleOrm.dll</HintPath></Reference>
+    <Reference Include="System.Windows.Interactivity"><HintPath>..\Libraries\System.Windows.Interactivity.dll</HintPath></Reference>
+    <Reference Include="tsmwrap"><HintPath>..\Libraries\tsmwrap.dll</HintPath></Reference>
+    <Reference Include="TUFramework.Logging"><HintPath>..\Libraries\TUFramework.Logging.dll</HintPath></Reference>
+    <Reference Include="TUFramework.Utilities"><HintPath>..\Libraries\TUFramework.Utilities.dll</HintPath></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="TestViewModel.cs" />
+    <Compile Remove="TestWindow.xaml.cs" />
+    <Page Remove="TestWindow.xaml" />
+    <Compile Remove="Device\Controls\Enigma\DroneKompact\CumulativeDiagnosticsForCurrentMetrologicalDayReadUserControl.xaml.cs" />
+    <Page Remove="Device\Controls\Enigma\DroneKompact\CumulativeDiagnosticsForCurrentMetrologicalDayReadUserControl.xaml" />
+    <Page Remove="Device\Controls\Readings\DLMSJanzCommonEventsDownloadWriteUserControl.xaml" />
+  </ItemGroup>
+</Project>

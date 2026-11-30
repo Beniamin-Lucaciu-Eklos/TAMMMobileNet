@@ -1,0 +1,55 @@
+﻿<Controls:MetroWindow x:Class="RETIAMM.Test.TestTimePickerView"
+            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"         
+            xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"           
+            xmlns:Controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+            xmlns:mvvm="clr-namespace:RETIAMM.MVVM.Views;assembly=RETIAMM.MVVM"
+            xmlns:customBehaviors="clr-namespace:RETIAMM.MVVM.Behaviors;assembly=RETIAMM.MVVM"
+            xmlns:customUI="clr-namespace:RETIAMM.CustomUI;assembly=RETIAMM"
+            xmlns:local="clr-namespace:RETIAMM;assembly=RETIAMM"
+            mc:Ignorable="d" 
+            Height="258" Width="502" WindowStartupLocation="CenterScreen">
+
+
+    <StackPanel>
+        <Label Style="{StaticResource FieldTopLabelStyle}"                   
+                                           Content="{StaticResource AwakeningTime}" />
+
+
+        <customUI:TimePicker DataContext="{local:ValueInfoBinding Path=AwakeningTime}"
+                                                             SelectedTime="{Binding Path=Value,Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                                             ParentWindow="{Binding RelativeSource={RelativeSource Mode=FindAncestor,AncestorType={x:Type Window}}}"
+                                                             BorderBrush="Silver" BorderThickness="1" 
+                                                             Margin="{StaticResource ControlMargin}" 
+                                                             Style="{StaticResource TestTimePickerWithoutSeconds}"
+                                                             local:ValueInfoBindingExtension.ValidationTemplate="{StaticResource UIPropertyValidationTemplate}" />
+
+        <TextBlock Margin="50,0">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Awakening time picker :" VerticalAlignment="Center"/>
+                 <Label Style="{StaticResource FieldTopLabelStyle}"  Content="{Binding AwakeningTime.Value}" VerticalAlignment="Center"/>                
+            </StackPanel>
+        </TextBlock>
+        <Label Style="{StaticResource FieldTopLabelStyle}"                   
+                                           Content="Push Time" />
+
+
+        <customUI:TimePicker DataContext="{local:ValueInfoBinding Path=PushTime}"
+                                                             SelectedTime="{Binding Path=Value,Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                                             ParentWindow="{Binding RelativeSource={RelativeSource Mode=FindAncestor,AncestorType={x:Type Window}}}"
+                                                             BorderBrush="Silver" BorderThickness="1" 
+                                                             Margin="{StaticResource ControlMargin}" 
+                                                             Style="{StaticResource TestTimePickerMinutesSeconds}"
+                                                             local:ValueInfoBindingExtension.ValidationTemplate="{StaticResource UIPropertyValidationTemplate}" />
+
+
+        <TextBlock Margin="50,0">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Push time picker :" VerticalAlignment="Center"/>
+                 <Label Style="{StaticResource FieldTopLabelStyle}"  Content="{Binding PushTime.Value}" VerticalAlignment="Center"/>                
+            </StackPanel>
+        </TextBlock>   
+    </StackPanel>
+</Controls:MetroWindow>

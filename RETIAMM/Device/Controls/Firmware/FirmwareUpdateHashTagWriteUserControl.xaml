@@ -1,0 +1,25 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Firmware.FirmwareUpdateHashTagWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+    <StackPanel Visibility="{Binding Path=IsManagementSelectedModality.Value, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}">
+        <Label x:Name="lblHashTag"
+               Content="{StaticResource HashTagResourceKey}"
+               Style="{StaticResource DeviceFieldLabelStyle}"
+               TextOptions.TextFormattingMode="Ideal" />
+        <TextBox x:Name="txtHashTag"
+                 DataContext="{local:ValueInfoBinding Path=HashTag,
+                                                      UpdateSourceTrigger=PropertyChanged}"
+                 IsReadOnly="{Binding Path=Parent.IsKDLEnabled.Value,
+                                      UpdateSourceTrigger=PropertyChanged,
+                                      Converter={x:Static helpers:ResourcesHelper.ConverterBoolInverter}}"
+                 MaxLength="{Binding Path=MaxLength,
+                                     UpdateSourceTrigger=PropertyChanged}"
+                 Style="{StaticResource DeviceUIPropertyTextEditStyle}" />
+    </StackPanel>
+</UserControl>

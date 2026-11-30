@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<retiamm xmlns:xsi="http://retiamm.terranovasoftware.eu/configuration">
+  <version>1</version>
+  <!-- Identificativo del dispositivo nel sistema del distributore, campo DISCO dell'applicativo. 
+       Il valore deve essere a 5 cifre (lasciare vuoto se non utilizzato).  -->
+  <disco>12345</disco>
+  <time>
+    <!-- Campo Fuso orario dell'applicativo, valori possibili:
+	110 (equivale a selezionare UTC+1)
+	085 (equivale a selezionare UTC+0)
+	210 (equivale a selezionare UTC+8)
+	Per UTC+1 (ITA) mettere 110 (come nell'esempio sottostante)-->
+    <tzone>110</tzone>
+    <!-- Campo Ora legale automatica dell'applicativo, valori possibili:
+	1 (equivale ad abilitare l'ora legale automatica) 
+	0 (equivale a disabilitare l'ora legale automatica)
+	Per abilitare l'ora legale automatica mettere 1-->
+    <dst_auto>1</dst_auto>
+  </time>
+  <billing>
+    <!-- Campo Ora giorno gas dell'applicativo, il valore inserito deve essere nel formato hh:mm
+	Ad esempio, per impostare l'orario alle 6 di mattina mettere 06:00-->
+    <gas_hod>06:00</gas_hod>
+  </billing>
+  <sim>
+    <!-- Campo PIN della SIM dell'applicativo. Il valore inserito deve essere a 4 cifre (lasciare vuoto se non utilizzato). 
+	Nell'esempio sottostante il PIN è 1234.  -->
+    <pin></pin>
+  </sim>
+  <gprs>
+    <!-- Campo APN dell'applicativo(lasciare vuoto se non utilizzato). 
+	Nell'esempio sottostante è l'apn della TIM. -->
+    <apn>ibox.tim.it</apn>
+    <!-- UTENTE dell'APN(lasciare vuoto se non utilizzato). 
+	Nell'esempio sottostante è vuoto -->
+    <usn></usn>
+    <!-- PASSWORD dell'APN (lasciare vuoto se non utilizzato). 
+	Nell'esempio sottostante è vuoto -->
+    <pwd></pwd>
+  </gprs>
+  <sac>
+    <!-- Indirizzo IP del SAC. Nell'esempio sottostante è l'indirizzo del SAC Fiorentini -->
+    <ip>151.8.135.88</ip>
+    <!-- PORTA del SAC. Nell'esempio sottostante è la PORTA del SAC Fiorentini -->
+    <port>5004</port>
+  </sac>
+  <remote_clients>
+    <remote_client1>
+      <type></type>
+      <!-- Valori possibili: G=GSM,T=TCP -->
+      <ip>151.8.135.88</ip>
+      <port>5004</port>
+      <tel></tel>
+    </remote_client1>
+    <remote_client2>
+      <type></type>
+      <!-- Valori possibili: G=GSM,T=TCP -->
+      <ip>151.8.135.88</ip>
+      <port>5004</port>
+      <tel></tel>
+    </remote_client2>
+    <remote_client3>
+      <type></type>
+      <!-- Valori possibili: G=GSM,T=TCP -->
+      <ip>151.8.135.88</ip>
+      <port>5004</port>
+      <tel></tel>
+    </remote_client3>
+    <remote_client4>
+      <type></type>
+      <!-- Valori possibili: G=GSM,T=TCP -->
+      <ip>151.8.135.88</ip>
+      <port>5004</port>
+      <tel></tel>
+    </remote_client4>
+  </remote_clients>
+  <pm_rf>
+    <rf_ch_1a>2</rf_ch_1a>
+    <!-- utilizzo del canale 1a, valori possibili: 0=non utilizzato,2=4800bps -->
+    <rf_ch_1b>0</rf_ch_1b>
+    <!-- utilizzo del canale 1b, valori possibili: 0=non utilizzato,2=4800bps -->
+    <rf_ch_2a>0</rf_ch_2a>
+    <!-- utilizzo del canale 2a, valori possibili: 0=non utilizzato,1=2400bps,2=4800bps,3=2400 o 4800 bps -->
+    <rf_ch_2b>0</rf_ch_2b>
+    <!-- utilizzo del canale 2b, valori possibili: 0=non utilizzato,1=2400bps,2=4800bps,3=2400 o 4800 bps -->
+    <rf_ch_3a>0</rf_ch_3a>
+    <!-- utilizzo del canale 3a, valori possibili: 0=non utilizzato,2=4800bps -->
+    <rf_ch_3b>0</rf_ch_3b>
+    <!-- utilizzo del canale 3b, valori possibili: 0=non utilizzato,2=4800bps -->
+    <rf_status>1</rf_status>
+    <!-- abilitazione modulo radio (1/0) -->
+  </pm_rf>
+  <wakeup>
+    <!-- Campi Orario di risveglio dell'applicativo. E' possibile inserirre fino a 4 orari di risveglio nel formato hh:mm
+		Ad esempio, per impostare l'orario di risveglio alle 7 di mattina mettere 07:00. 
+		Lasciare vuoto per non utilizzare l'orario. -->
+    <auto_connect>1</auto_connect>
+    <!-- per dispositivi con profilo di comunicazione PP4, indica se abilitare il risveglio automatico, valori possibili: 0=disabilitato,1=abilitato -->
+    <wakeup_time>07:00</wakeup_time>
+    <!-- orario di risveglio formato hh:mm-->
+    <wakeup_time2></wakeup_time2>
+    <!-- orario di risveglio formato hh:mm-->
+    <wakeup_time3></wakeup_time3>
+    <!-- orario di risveglio formato hh:mm-->
+    <wakeup_time4></wakeup_time4>
+    <!-- orario di risveglio formato hh:mm-->
+    <wakeup_duration></wakeup_duration>
+    <!-- numero minuti di durata della chiamata al sac -->
+    <random_interval>00:01</random_interval>
+    <!-- randomisation start interval -->
+  </wakeup>
+  <supply>
+    <pgv>
+      <pgv0>1</pgv0>
+      <!-- abilitazione del flag0 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+      <pgv1>1</pgv1>
+      <!-- abilitazione del flag1 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+      <pgv2>1</pgv2>
+      <!-- abilitazione del flag2 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+      <pgv3>0</pgv3>
+      <!-- abilitazione del flag3 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+      <pgv4>0</pgv4>
+      <!-- abilitazione del flag4 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+      <pgv5>0</pgv5>
+      <!-- abilitazione del flag5 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+      <pgv6>1</pgv6>
+      <!-- abilitazione del flag6 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+      <pgv7>1</pgv7>
+      <!-- abilitazione del flag7 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+      <pgv8>1</pgv8>
+      <!-- abilitazione del flag8 della configurazione PGV DLMS UNITS, valori possibili: 0=disabilitato,1=abilitato -->
+    </pgv>
+    <nct>90</nct>
+    <!-- soglia per il numero di giorni senza comunicazione -->
+    <valve_password>3333</valve_password>
+    <!-- password abilitazione valvola -->
+  </supply>
+  <leakage_test>
+    <duration>1800</duration>
+    <!-- durata del test di tenuta in secondi-->
+    <flow>2</flow>
+    <!-- portata utilizzata per il test (l/h), inserire un intero-->
+  </leakage_test>
+  <firmware>
+    <filename>169_9452_0228_KernKsysPlug.fwr</filename>
+    <!-- nome del file (immagine). IMPORTANTE: il file deve essere posizionato nel percorso external_storage\RETIAMM\Firmware\ -->
+    <kdl>kdl</kdl>
+    <!-- chiave verifica autenticità firmware -->
+    <hash_tag>hash</hash_tag>
+    <!-- hash-tag immagine firmware -->
+  </firmware>
+  <keys>
+    <keyC>keyc</keyC>
+    <!-- Chiave management -->
+  </keys>
+</retiamm>

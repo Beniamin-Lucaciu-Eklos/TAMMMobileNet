@@ -1,0 +1,202 @@
+﻿using RETIAMM.Common;
+using RETIAMM.Contracts.Comm.Layers;
+using RETIAMM.Contracts.Devices;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using RETIAMM.Contracts.WorkOrder;
+using RETIAMM.Common.Devices;
+using RETIAMM.Contracts;
+
+namespace RETIAMM.BL.Devices.Models
+{
+    internal class LandisGyr169DeviceModel : DeviceModel
+    {
+        public LandisGyr169DeviceModel()
+            : base(Manufacturer.LANDISGYR, DeviceModelNames.LANDISGYR_169, PROTValues.DLMS, ProtocolVersions.DLMS_UNITS, ModelType.GdM, CommunicationProfile.PM1, new ModelParam[]
+                    {
+                        ModelParam.KEYS_FOR_AUTHENTICATION,
+                        ModelParam.LDN,
+                        ModelParam.IM_FRAME_COUNTER,
+                        ModelParam.MG_FRAME_COUNTER,
+                        ModelParam.PDR,
+                        ModelParam.DISCO,
+                        ModelParam.CLOCK,
+                        ModelParam.AUTO_DLS,
+                        ModelParam.TZONE,
+                        ModelParam.VB,
+                        ModelParam.VE,
+                        ModelParam.GAS_HOD,
+                        ModelParam.BATTERY_0,
+                        ModelParam.BATTERY_CHANGE,
+		                //ModelParam.BATTERY_CHANGE_RESET,
+		                ModelParam.VALVE_STATE,
+                        ModelParam.VALVE_REMOTE_CONTROL,
+                        ModelParam.VALVE_CLOSURE_CAUSE,
+                        ModelParam.VALVE_CONFIGURATION_PGV,
+                        ModelParam.VALVE_ENABLE_PASSWORD,
+                        ModelParam.VALVE_NUMBER_OF_DAYS_WITHOUT_COMMS_THRESHOLD,
+                        ModelParam.VALVE_TAMPERING_ATTEMPTS_THRESHOLD,
+                        ModelParam.VALVE_REMOTE_DISCONNECT,
+                        ModelParam.VALVE_REMOTE_RECONNECT,
+                        ModelParam.RADIO_MODULE,
+                        ModelParam.PM1_ORFANO,
+                        ModelParam.PM1_WAKE_UP1,
+                        ModelParam.PM1_WAKE_UP_RANDOMISATION_START_INTERVAL,
+                        ModelParam.PM1_AFFILIATION,
+                        ModelParam.PM1_PUSH,
+                        ModelParam.PM1_CHANNEL_PLAN,
+                        ModelParam.PM1_AFFILIATION_PARAMS,
+                        ModelParam.PM1_TX_ER_POWER,
+                        ModelParam.LEAKAGE_TEST_DURATION_RW_FLOW_RW,
+                        ModelParam.FW_M_LANDISGYR_169,
+                        ModelParam.FW_NM_LANDISGYR_169,
+                        ModelParam.UNITS_STATUS,
+                        ModelParam.CHANGE_UNITS_STATUS,
+                        ModelParam.UNITS_STATUS_NOT_CONFIGURED,
+                        ModelParam.UNITS_STATUS_MAINTENANCE,
+                        ModelParam.UNITS_STATUS_NORMAL,
+                        ModelParam.UNITS_STATUS_FROM_MAINTENANCE_TO_NORMAL,
+                        ModelParam.UNITS_STATUS_FROM_NORMAL_TO_MAINTENANCE,
+                        ModelParam.UNITS_STATUS_FROM_NORMAL_TO_NOT_CONFIGURED,
+                        ModelParam.UNITS_STATUS_FROM_MAINTENANCE_TO_NOT_CONFIGURED,
+                        ModelParam.CURRENT_DIAGNOSTIC,
+                        ModelParam.CURRENT_DIAGNOSTIC_RESET,
+                        ModelParam.METROLOGICAL_LOGBOOK,
+                        ModelParam.METROLOGICAL_LOGBOOK_ENTRIES_IN_USE,
+                        ModelParam.METROLOGICAL_LOGBOOK_RESET,
+                        ModelParam.EVENT_LOGBOOK,
+                        ModelParam.EVENT_LOGBOOK_ENTRIES,
+                        ModelParam.EVENT_LOGBOOK_RESET,
+                        ModelParam.PM1_LOGBOOK,
+                        ModelParam.PM1_LOGBOOK_ENTRIES,
+                        ModelParam.PM1_LOGBOOK_RESET,
+                        ModelParam.DAILY_LOAD_PROFILE,
+		                //ModelParam.DLMS_GLOBAL_SCRIPT,
+                        ModelParam.FW_UPDATE,
+		                //ModelParam.FW_UPDATE_UNITS_MG, //Solo per versione MG
+		                //ModelParam.FW_UPDATE_UNITS_IM, //Solo per versione IM		                
+                    },
+                    new UIModelParamInfo[]
+                    {
+                        new UIModelParamInfo(UIModelParam.SN),
+                        new UIModelParamInfo(UIModelParam.PDR),
+                        new UIModelParamInfo(UIModelParam.DISCO_DLMS),
+                        new UIModelParamInfo(UIModelParam.CLOCK),
+                        new UIModelParamInfo(UIModelParam.AUTO_DLS),
+                        new UIModelParamInfo(UIModelParam.TZONE),
+                        new UIModelParamInfo(UIModelParam.VB),
+                        new UIModelParamInfo(UIModelParam.VE),
+                        new UIModelParamInfo(UIModelParam.GAS_HOD),
+                        new UIModelParamInfo(UIModelParam.BATTERY_0),
+                        new UIModelParamInfo(UIModelParam.VALVE_STATE),
+                        new UIModelParamInfo(UIModelParam.VALVE_REMOTE_CONTROL),
+                        new UIModelParamInfo(UIModelParam.VALVE_CLOSURE_CAUSE),
+                        new UIModelParamInfo(UIModelParam.VALVE_CONFIGURATION_PGV),
+                        new UIModelParamInfo(UIModelParam.VALVE_ENABLE_PASSWORD),
+                        new UIModelParamInfo(UIModelParam.VALVE_NUMBER_OF_DAYS_WITHOUT_COMMS_THRESHOLD),
+                        new UIModelParamInfo(UIModelParam.VALVE_REMOTE_DISCONNECT),
+                        new UIModelParamInfo(UIModelParam.VALVE_REMOTE_RECONNECT),
+                        new UIModelParamInfo(UIModelParam.RADIO_MODULE),
+                        new UIModelParamInfo(UIModelParam.WAKE_UP1),
+                        new UIModelParamInfo(UIModelParam.WAKE_UP2),
+                        new UIModelParamInfo(UIModelParam.WAKE_UP3),
+                        new UIModelParamInfo(UIModelParam.WAKE_UP4),
+                        new UIModelParamInfo(UIModelParam.PM1_WAKE_UP_RANDOMISATION_START_INTERVAL),
+                        new UIModelParamInfo(UIModelParam.PM1_AFFILIATION),
+                        new UIModelParamInfo(UIModelParam.PM1_TX_POWER),
+                        new UIModelParamInfo(UIModelParam.LEAKAGE_TEST_DURATION),
+                        new UIModelParamInfo(UIModelParam.LEAKAGE_TEST_FLOW),
+                        new UIModelParamInfo(UIModelParam.FW_M),
+                        new UIModelParamInfo(UIModelParam.FW_NM),
+                        new UIModelParamInfo(UIModelParam.UNITS_STATUS),
+                        new UIModelParamInfo(UIModelParam.CURRENT_DIAGNOSTIC_UNITS_METER),
+                        new UIModelParamInfo(UIModelParam.CURRENT_DIAGNOSTIC_RESET),
+                        new UIModelParamInfo(UIModelParam.METROLOGICAL_LOGBOOK),
+                        new UIModelParamInfo(UIModelParam.METROLOGICAL_LOGBOOK_DLMS_UNITS),
+                        new UIModelParamInfo(UIModelParam.METROLOGICAL_LOGBOOK_ENTRIES_IN_USE),
+                        new UIModelParamInfo(UIModelParam.METROLOGICAL_LOGBOOK_RESET),
+                        new UIModelParamInfo(UIModelParam.EVENT_LOGBOOK),
+                        new UIModelParamInfo(UIModelParam.EVENT_LOGBOOK_DLMS_UNITS),
+                        new UIModelParamInfo(UIModelParam.EVENT_LOGBOOK_ENTRIES),
+                        new UIModelParamInfo(UIModelParam.EVENT_LOGBOOK_RESET),
+                        new UIModelParamInfo(UIModelParam.DAILY_LOAD_PROFILE),
+                        new UIModelParamInfo(UIModelParam.FW_UPDATE_UNITS_MG),
+                        new UIModelParamInfo(UIModelParam.FW_UPDATE_FILENAME),
+                        new UIModelParamInfo(UIModelParam.FW_UPDATE_VERSION_DESCRIPTION),
+                        new UIModelParamInfo(UIModelParam.PM1_INSTALLATION_MODE),
+                        new UIModelParamInfo(UIModelParam.FW_UPDATE_TRANSFER_MODE),
+                        new UIModelParamInfo(UIModelParam.FW_UPDATE_HASHTAG),
+                        new UIModelParamInfo(UIModelParam.FW_UPDATE_KDL),
+                        new UIModelParamInfo(UIModelParam.FW_UPDATE_UNITS_MG),
+                        new UIModelParamInfo(UIModelParam.FW_UPDATE_UNITS_IM),
+                        new UIModelParamInfo(UIModelParam.EVENT_LOGBOOK),
+                        new UIModelParamInfo(UIModelParam.PM1_CHANNEL_PLAN_DLMS_UNITS),
+                        new UIModelParamInfo(UIModelParam.PM1_ORFANO),
+                        new UIModelParamInfo(UIModelParam.PM1_PUSH),
+                        //new UIModelParamInfo(UIModelParam.IM_SETUP),
+                    },
+                    new SequenceModelParam[]
+                    {
+                        SequenceModelParam.SEQUENCE_IDENTIFICATION,
+                        SequenceModelParam.SEQUENCE_READ_DIAGNOSTICS_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_INSTALLATION_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_COMM_MANAGEMENT_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_DIAGNOSTICS_RESET_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_PUSH_DATA_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_VALVE_CONFIGURATION_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_VALVE_STATE_MANAGEMENT_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_AFFILIATION_LANDISGYR_169_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_UPDATE_FIRMWARE_LANDISGYR_169_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_HISTORICAL_DATA_DOWNLOAD_METER_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_DAILY_LOAD_PROFILE_DOWNLOAD_LANDISGYR_169_DLMS_UNITS,
+                        SequenceModelParam.SEQUENCE_ADVANCED_SETTINGS_DLMS_UNITS,
+                    },
+                    new DeviceActivityCauses[]
+                    {
+                        DeviceActivityCauses.ReadDiagnostics,
+                        DeviceActivityCauses.Installation,
+                        DeviceActivityCauses.CommunicationManagement,
+                        DeviceActivityCauses.PM1Affiliation,
+                        DeviceActivityCauses.PushData,
+                        DeviceActivityCauses.ResetCurrentDiagnostics,
+                        DeviceActivityCauses.ValveConfiguration,
+                        DeviceActivityCauses.ValveStateManagement,
+                        DeviceActivityCauses.FirmwareUpdate,
+                        DeviceActivityCauses.DataReadings,
+                        DeviceActivityCauses.AdvancedSettings,
+                    },
+                    new Calibro[]
+                    {
+                        Calibro.G1_6,
+                        Calibro.G2_5,
+                        Calibro.G4,
+                        Calibro.G6,
+                    },
+                    KnownDeviceModels.ManufacturerLandis)
+        {
+            AddDeviceModule(KnownSoftwareModules.DIM)
+           .UseType("03")
+           .UseVersion("00")
+           .UseMetrologicalLogBookProfileEntriesMaxCount(180)
+           .UseMetrologicalLogBookProfileMaxBufferLength(5)
+           .UseEventLogBookProfileEntriesMaxCount(180)
+           .UseEventLogBookProfileMaxBufferLength(5)
+           .UseDailyLoadProfileEntriesMaxCount(70)
+           .UseDailyLoadProfileMaxBufferLength(5)
+           .UsePM1LogBookProfileMaxBufferLength(180)
+           .UseWakeUpDurationMinutes(5);
+
+            if (RETIAMMDebug.DEBUG_ZVEI_ALIVE)
+            {
+                KeepZveiAlive = true;
+                ZveiAliveIntervalMsecs = RETIAMMDebug.DebugZveiAliveIntervalMsecs;
+            }
+
+            VolumeIntegerDigits = 5;
+            VolumeFractionDigits = 3;
+            KeyT = KnownDeviceModels.LandisGyrDefaultKeyT;
+        }
+    }
+}

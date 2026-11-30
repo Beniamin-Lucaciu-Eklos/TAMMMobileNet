@@ -1,0 +1,78 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.AddressesSettings.MiniDLAddressesSettingWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignWidth="600"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <behaviors:IntRangeValidator x:Key="intRangeValidator"
+                                           MaxValue="65535"
+                                           MinValue="1" />
+    </UserControl.Resources>
+
+    <Grid DockPanel.Dock="Top">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition MaxWidth="330" MinWidth="330" />
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" SharedSizeGroup="FirstRow" />
+        </Grid.RowDefinitions>
+        <Grid Grid.Column="0" Margin="{StaticResource UWPRightMarginWithValidation}">
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition />
+            </Grid.RowDefinitions>
+            <Label Content="{StaticResource Type}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox Grid.Row="1"
+                      DataContext="{local:ValueInfoBinding Path=SelectedAddressType}"
+                      DisplayMemberPath="Value"
+                      ItemsSource="{Binding Path=Parent.AddressTypes,
+                                            UpdateSourceTrigger=PropertyChanged}"
+                      SelectedItem="{Binding Path=Value,
+                                             UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+        </Grid>
+
+        <Grid Grid.Column="1" Visibility="{Binding IsAddressVisible, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}" Margin="{StaticResource UWPRightMarginWithValidation}">
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition />
+            </Grid.RowDefinitions>
+            <Label Content="{Binding AddressDescription.Value, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <TextBox Grid.Row="1"
+                     Width="100"
+                     HorizontalAlignment="Left"
+                     DataContext="{local:ValueInfoBinding Path=Address}"
+                     MaxLength="{Binding Path=MaxLength}"
+                     Style="{StaticResource DeviceUIPropertyTextEditStyle}" />
+        </Grid>
+
+        <Grid Grid.Column="2" Visibility="{Binding IsPortVisible, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}" >
+
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition />
+            </Grid.RowDefinitions>
+            <Label Content="{StaticResource Port}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <TextBox Grid.Row="1"
+                     Width="60"
+                     HorizontalAlignment="Left"
+                     DataContext="{local:ValueInfoBinding Path=Port,
+                                                          ValidatesOnDataErrors=False}"
+                     MaxLength="{Binding Path=MaxLength,
+                                         UpdateSourceTrigger=PropertyChanged}"
+                     Style="{StaticResource DeviceUIPropertyTextEditStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:NumericTextBoxBehavior Validator="{StaticResource intRangeValidator}" />
+                </i:Interaction.Behaviors>
+            </TextBox>
+        </Grid>
+    </Grid>
+</UserControl>

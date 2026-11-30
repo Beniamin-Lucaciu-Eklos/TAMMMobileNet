@@ -1,0 +1,24 @@
+﻿<Application x:Class="RETIAMM.Tools.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM.Tools"
+             StartupUri="AMMServiceTestView.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Converters/Converters.xaml" />
+
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/Margins.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/Accents/Blue.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/Accents/BaseLight.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/Themes/Generic.xaml" />
+
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/UWPColors.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/UWPDimensions.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/Controls.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/UWPStyles.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/RETIAMM.Resources;component/Client/StringDictionary.en-US.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

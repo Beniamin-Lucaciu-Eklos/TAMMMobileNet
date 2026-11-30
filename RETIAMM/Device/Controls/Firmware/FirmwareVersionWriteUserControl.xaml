@@ -1,0 +1,16 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Firmware.FirmwareVersionWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="80"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+    <StackPanel>
+        <Label Content="{StaticResource FirmwareVersion}" Style="{StaticResource DeviceFieldLabelStyle}" />
+        <TextBox DataContext="{local:ValueInfoBinding Path=FirmwareVersion,
+                                                      UpdateSourceTrigger=PropertyChanged}"
+                 Style="{StaticResource DeviceUIPropertyTextEditStyle}" />
+    </StackPanel>
+</UserControl>

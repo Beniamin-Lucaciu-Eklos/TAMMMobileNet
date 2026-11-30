@@ -1,0 +1,54 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using RETIAMM.Common.Extensions;
+using TSM;
+using RETIAMM.Contracts.Devices;
+using RETIAMM.Comm.Dlms.Types.General;
+using RETIAMM.Contracts;
+using RETIAMM.Comm.Dlms.Attributes.DlmsBase.General;
+using RETIAMM.Comm.Dlms.Attributes.UniTS.General;
+
+namespace RETIAMM.Comm.Dlms.Attributes.UniTSSamgas.Communication
+{
+    public class PM1PushScheduler2ForDLMSUniTSSamgasWithFiorentiniFwAttribute : PushScheduler2ForUniTSAttribute
+    {
+        protected static readonly new MicroOperationParam SupportedMicroOpeParam = MicroOperationParam.PM1_WAKE_UP2;
+        protected static readonly new ModelParam[] SupportedModelParams = new ModelParam[] { ModelParam.PM1_WAKE_UP2_SAMGAS_WITH_FIORENTINI_FW };
+        
+
+        public PM1PushScheduler2ForDLMSUniTSSamgasWithFiorentiniFwAttribute(IDevice device)
+            : base(device, SupportedMicroOpeParam, SupportedModelParams)
+        {
+        }
+
+        public static new DeviceFieldInfo CreateInfo()
+        {
+            return new DeviceFieldInfo(typeof(PM1PushScheduler2ForDLMSUniTSSamgasWithFiorentiniFwAttribute), SupportedMicroOpeParam, SupportedModelParams);
+        }
+
+        public override void SetValue(IDeviceValues valuesForReading, IDeviceValues valuesForWriting)
+        {
+            List<DLMSPM1ExecutionTime> elements = ToSamgasWithFiorentiniPM1ExecutionTimes(valuesForWriting);
+            base.SetValue(elements);
+        }
+
+
+        public static List<DLMSPM1ExecutionTime> ToSamgasWithFiorentiniPM1ExecutionTimes(IDeviceValues values)
+        {
+            List<DLMSPM1ExecutionTime> elements = ToPM1ExecutionTimes(values);
+
+            if (elements == null)
+                elements = new List<DLMSPM1ExecutionTime>();
+
+            for (int i = elements.Count; i < MaxAllowedElementsCount; i++)
+            {
+                elements.Add(DLMSPM1ExecutionTime.CreateForDisabledUniTS());
+            }
+
+            return elements;
+        }
+
+    }
+}

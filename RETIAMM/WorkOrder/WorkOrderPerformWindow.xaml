@@ -1,0 +1,193 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.WorkOrder.WorkOrderPerformWindow"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+                      xmlns:security="clr-namespace:RETIAMM.Security"
+                      xmlns:device="clr-namespace:RETIAMM.Device"
+                      xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+                      WindowState="Maximized"
+                      WindowStartupLocation="CenterScreen">
+
+    <controls:MetroWindow.Resources>
+        <Style x:Key="LeftNavigationExpander"
+               BasedOn="{StaticResource ExpanderWithRightToggleButton}"
+               TargetType="{x:Type Expander}">
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Background" Value="{StaticResource AlmostBlack}" />
+            <Setter Property="IsExpanded" Value="True" />
+            <Setter Property="Margin" Value="0,15" />
+        </Style>
+
+        <Style x:Key="TitleBorderStyle" TargetType="{x:Type Border}">
+            <Setter Property="Width" Value="300" />
+            <Setter Property="Margin" Value="{StaticResource RemoveLeftTitleMargin}" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Background" Value="{StaticResource LeftMenuBrush}" />
+        </Style>
+
+        <Style x:Key="TitleTextBlockStyle" TargetType="{x:Type TextBlock}">
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Margin" Value="{StaticResource LeftTitleMargin}" />
+        </Style>
+
+        <Canvas x:Key="VectorLoader2"
+                Width="68"
+                Height="68">
+            <Canvas>
+                <Canvas.RenderTransform>
+                    <TranslateTransform X="-753.72863" Y="-787.80685" />
+                </Canvas.RenderTransform>
+                <Canvas Name="g3958">
+                    <Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                          Fill="#FF000000"
+                          StrokeThickness="1">
+                        <Path.Data>
+                            <PathGeometry Figures="M 36.5 2.25 C 35.873372 2.25 35.242719 2.3081957 34.625 2.34375 C 51.0508 3.7226136 63.96875 17.467769 63.96875 34.25 C 63.96875 51.032231 51.0508 64.777386 34.625 66.15625 C 35.242719 66.191804 35.873372 66.21875 36.5 66.21875 C 54.162463 66.21875 68.46875 51.912463 68.46875 34.25 C 68.46875 16.587537 54.162463 2.25 36.5 2.25 z " FillRule="nonzero" />
+                        </Path.Data>
+                        <Path.RenderTransform>
+                            <TranslateTransform X="753.72863" Y="787.80685" />
+                        </Path.RenderTransform>
+                    </Path>
+                    <Rectangle xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                               Name="rect3956"
+                               Canvas.Left="0"
+                               Canvas.Top="0"
+                               Width="68"
+                               Height="68"
+                               StrokeThickness="1">
+                        <Rectangle.RenderTransform>
+                            <TranslateTransform X="753.72863" Y="787.80685" />
+                        </Rectangle.RenderTransform>
+                    </Rectangle>
+                </Canvas>
+            </Canvas>
+        </Canvas>
+
+        <Style x:Key="LogoFooterImageStyle" TargetType="Image">
+            <Setter Property="Source" Value="{x:Static helpers:ResourcesHelper.ImageFooterLogoComplete}" />
+            <Setter Property="MaxWidth" Value="250" />
+            <Setter Property="Margin" Value="20,30,20,20" />
+        </Style>
+    </controls:MetroWindow.Resources>
+
+    <controls:MetroWindow.TitleTemplate>
+        <DataTemplate>
+            <Border Style="{StaticResource TitleBorderStyle}">
+                <TextBlock Style="{StaticResource TitleTextBlockStyle}" Text="{x:Static helpers:ResourcesHelper.AppTitle}" />
+            </Border>
+        </DataTemplate>
+    </controls:MetroWindow.TitleTemplate>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <DockPanel Grid.Column="1" LastChildFill="True">
+            <Border x:Name="TitleBar"
+                    DockPanel.Dock="Top"
+                    Style="{StaticResource UWPHeaderStyle}">
+                <DockPanel LastChildFill="True">
+                    <security:LoginStatusUserControl DockPanel.Dock="Right" />
+                    <TextBlock Style="{StaticResource UWPHeaderTitleTextBlockStyle}" Text="{Binding SelectedNavigationMenuItem.MenuTitle, UpdateSourceTrigger=PropertyChanged, FallbackValue={StaticResource DeviceManagement}}" />
+                </DockPanel>
+            </Border>
+
+            <Grid Background="{StaticResource WhiteBrush}" DockPanel.Dock="Bottom">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition />
+                </Grid.RowDefinitions>
+
+                <ContentControl x:Name="LoadingIndicator"
+                                Margin="0,0,0,80"
+                                Content="{StaticResource VectorLoader2}"
+                                RenderTransformOrigin="0.5, 0.5"
+                                Visibility="Collapsed">
+                    <ContentControl.RenderTransform>
+                        <RotateTransform />
+                    </ContentControl.RenderTransform>
+                    <ContentControl.Triggers>
+                        <EventTrigger RoutedEvent="FrameworkElement.Loaded">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Duration="0:0:1"
+                                                     RepeatBehavior="Forever"
+                                                     Storyboard.TargetProperty="(UIElement.RenderTransform).(RotateTransform.Angle)"
+                                                     To="360" />
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </ContentControl.Triggers>
+                </ContentControl>
+
+                <customUI:PendingActivityInProgressInfoUserControl Grid.Row="0" />
+                <customUI:ActivityWarningReadUserControl Grid.Row="1"/>
+
+                <ContentControl x:Name="CurrentContentElement"
+                                Grid.Row="2"
+                                Content="{Binding CurrentContent,
+                                                  UpdateSourceTrigger=PropertyChanged}" />
+            </Grid>
+        </DockPanel>
+
+        <Grid Grid.Row="0"
+              Grid.Column="0"
+              Background="{DynamicResource LeftMenuBrush}">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto"/>
+                <RowDefinition />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Border Style="{StaticResource UWPLeftMenuHeaderStyle}">
+                <DockPanel LastChildFill="True" Style="{StaticResource TitleHeaderBarLayout}">
+                    <TextBlock DockPanel.Dock="Bottom"
+                               Style="{StaticResource UWPAppVersionStyle}"
+                               Text="{x:Static helpers:ResourcesHelper.AppVersionDescription}" />
+
+                    <Image DockPanel.Dock="Top"
+                           Source="{x:Static helpers:ResourcesHelper.ImageWindowTitle}"
+                           Style="{StaticResource UWPLogoRetiAMMStyle}" />
+                </DockPanel>
+            </Border>
+
+            <device:DeviceConnectorView DataContext="{Binding DeviceConnector}" Grid.Row="1"/>
+
+            <ScrollViewer x:Name="menuScrollViewer" Grid.Row="2"
+                          HorizontalScrollBarVisibility="Disabled"
+                          VerticalScrollBarVisibility="Auto">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition />
+                    </Grid.RowDefinitions>
+
+
+                    <StackPanel Grid.Row="1" Visibility="{Binding IsDeviceMenuVisible, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}">
+
+                        <ListBox x:Name="lstMenuSection"
+                                 Background="Transparent"
+                                 ItemContainerStyle="{StaticResource UWPNavigationMenuListItemContainerStyle}"
+                                 ItemsSource="{Binding ChildNavigationMenuItems}"
+                                 SelectedItem="{Binding SelectedNavigationMenuItem}">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="SelectionChanged">
+                                    <i:InvokeCommandAction Command="{Binding SelectedNavigationMenuItem.Command}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </ListBox>
+                    </StackPanel>
+                </Grid>
+            </ScrollViewer>
+
+            <Image Grid.Row="3" Style="{StaticResource LogoFooterImageStyle}" />
+        </Grid>
+    </Grid>
+</controls:MetroWindow>

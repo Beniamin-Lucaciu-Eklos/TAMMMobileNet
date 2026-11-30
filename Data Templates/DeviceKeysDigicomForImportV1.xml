@@ -1,0 +1,8 @@
+﻿<retiamm xmlns:xsi="http://retiamm.terranovasoftware.eu/deviceKeys">
+  <version>1</version>
+  <keyT>008E08C8B3D109C6B0FBA71E04504036</keyT><!-- Chiave I/M formato esadecimale-->
+  <usn0></usn0> <!-- Username profilo Amministratore -->
+  <pwd0></pwd0> <!-- Password profilo Amministratore -->
+  <usn1></usn1> <!-- Username profilo Manutentore -->
+  <pwd1></pwd1> <!-- Password profilo Amministratore -->
+</retiamm>

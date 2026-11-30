@@ -1,0 +1,265 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.CustomUI.OpenFileDialog.OpenDialogView"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:openFileDialog="clr-namespace:RETIAMM.CustomUI.OpenFileDialog"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:controlsHelpers="clr-namespace:RETIAMM.MVVM.ModernUI.Controls.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                      xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+                      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                      Title="{Binding HeaderTitle, UpdateSourceTrigger=PropertyChanged}"  
+                      openFileDialog:OpenDialogViewHelper.ShowOnlyDirectories="{Binding ShowOnlyDirectories, UpdateSourceTrigger=PropertyChanged}"
+                      Width="800"
+                      Height="640"
+                      d:DesignHeight="500"
+                      d:DesignWidth="700"
+                      ShowMinButton="False"
+                      WindowStartupLocation="CenterOwner"
+                      mc:Ignorable="d">
+
+    <Window.Resources>
+        <HierarchicalDataTemplate x:Key="DirectoryTemplate" ItemsSource="{Binding Subdirectories}">
+            <StackPanel x:Name="panelParent" Orientation="Horizontal">
+                <Image Width="16"
+                       Height="16"
+                       Source="{Binding FolderImage}" />
+                <Grid Margin="5,0">
+                    <TextBlock x:Name="tbFolderName" Text="{Binding Name}" />
+                </Grid>
+            </StackPanel>
+            <HierarchicalDataTemplate.Triggers>
+                <DataTrigger Binding="{Binding IsSelected}" Value="True">
+                    <Setter TargetName="tbFolderName" Property="FontWeight" Value="Bold" />
+                </DataTrigger>
+            </HierarchicalDataTemplate.Triggers>
+        </HierarchicalDataTemplate>
+
+        <Thickness x:Key="LeftMarginForTreeView" Left="10" />
+        <Thickness x:Key="CurrentDirectoryNameMargin"
+                   Bottom="0"
+                   Left="18"
+                   Right="5"
+                   Top="0" />
+
+        <Style x:Key="LeftFilterLabel"
+               BasedOn="{StaticResource {x:Type Label}}"
+               TargetType="{x:Type Label}">
+            <Setter Property="Margin" Value="0,5" />
+            <Setter Property="Padding" Value="0,0,30,0" />
+        </Style>
+
+        <Style x:Key="FolderExplorerTreeViewItemContainerStyle" TargetType="TreeViewItem">
+            <!--<Setter Property="controlsHelpers:TreeViewItemHelper.BringIsSelectedToView" Value="True" />-->
+            <Setter Property="IsSelected" Value="{Binding IsSelected, Mode=TwoWay}" />
+            <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay}" />
+        </Style>
+
+        <Style x:Key="FolderExplorerTreeViewStyle" TargetType="TreeView">
+            <Setter Property="BorderBrush" Value="{StaticResource AccentColorBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="ItemContainerStyle" Value="{StaticResource FolderExplorerTreeViewItemContainerStyle}" />
+        </Style>
+
+        <Style x:Key="SeparatorGridSplitterStyle" TargetType="GridSplitter">
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="VerticalAlignment" Value="Stretch" />
+            <Setter Property="Background" Value="DarkGray" />
+            <Setter Property="ResizeBehavior" Value="PreviousAndNext" />
+            <Setter Property="ShowsPreview" Value="True" />
+        </Style>
+
+        <Style x:Key="FolderViewDataGridStyle" TargetType="DataGrid">
+            <Setter Property="AutoGenerateColumns" Value="False" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CanUserAddRows" Value="False" />
+            <Setter Property="CanUserDeleteRows" Value="False" />
+            <Setter Property="CanUserResizeRows" Value="False" />
+            <Setter Property="ColumnWidth" Value="Auto" />
+            <Setter Property="GridLinesVisibility" Value="None" />
+            <Setter Property="IsReadOnly" Value="True" />
+            <Setter Property="IsSynchronizedWithCurrentItem" Value="True" />
+            <Setter Property="SelectionMode" Value="Single" />
+            <Setter Property="SelectionUnit" Value="FullRow" />
+        </Style>
+
+        <Style x:Key="FloatRightButtonStyle"
+               BasedOn="{StaticResource {x:Type Button}}"
+               TargetType="Button">
+            <Setter Property="MinWidth" Value="100" />
+            <Setter Property="Margin" Value="10" />
+        </Style>
+    </Window.Resources>
+
+    <Window.InputBindings>
+        <KeyBinding Key="X"
+                    Command="{Binding OpenSaveCommand}"
+                    Modifiers="ALT" />
+    </Window.InputBindings>
+
+    <DockPanel>
+        <!--<Border x:Name="TitleBar" Style="{StaticResource UWPHeaderStyle}" DockPanel.Dock="Top">
+            <TextBlock Style="{StaticResource UWPHeaderTitleTextBlockStyle}" />
+        </Border>-->
+
+        <Border Style="{StaticResource TopBottomBorderStyle}">
+            <DockPanel LastChildFill="True">
+                <StatusBar DockPanel.Dock="Bottom">
+                    <TextBlock Margin="{StaticResource CurrentDirectoryNameMargin}" Text="{Binding CurrentDirectory.Name}" />
+                    <Separator />
+                    <TextBlock>
+                        <TextBlock.Text>
+                            <MultiBinding StringFormat="{}{0} {1}, {2} {3}">
+                                <Binding Source="{StaticResource TotalFiles}" />
+                                <Binding Path="CurrentDirectory.TotalFiles" />
+                                <Binding Source="{StaticResource TotalFileSize}" />
+                                <Binding Path="CurrentDirectory.TotalFileSize" />
+                            </MultiBinding>
+                        </TextBlock.Text>
+                    </TextBlock>
+                </StatusBar>
+                <Grid Margin="{StaticResource ContentMargin}">
+                    <DockPanel Margin="{StaticResource GroupBoxDefaultMargin}" LastChildFill="True">
+                        <TextBox Margin="{StaticResource ControlMargin}"
+                                 DockPanel.Dock="Top"
+                                 Text="{Binding AddressBarPath.Value,
+                                                UpdateSourceTrigger=PropertyChanged}">
+                            <TextBox.InputBindings>
+                                <KeyBinding Key="Enter" Command="{Binding Path=SetCurrentDirectoryCommand}" />
+                            </TextBox.InputBindings>
+                        </TextBox>
+
+                        <Grid Margin="{StaticResource ControlMargin}" DockPanel.Dock="Top">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width=".5*" x:Name="columnRootDirectory"/>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition x:Name="columnFilesDataGrid"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+
+                            <TreeView Grid.Column="0"
+                                      ItemTemplate="{StaticResource DirectoryTemplate}"
+                                      ItemsSource="{Binding RootDirectory}"
+                                      Style="{StaticResource FolderExplorerTreeViewStyle}" />
+
+                            <GridSplitter Grid.Column="1"
+                                          Width="3"
+                                          Style="{StaticResource SeparatorGridSplitterStyle}"
+                                          x:Name="gridSeparator"/>
+
+                            <DataGrid Grid.Column="2"
+                                      ItemsSource="{Binding CurrentDirectory.FilesCollectionView}"
+                                      Style="{StaticResource FolderViewDataGridStyle}"
+                                      x:Name="filesDataGrid">
+                                <DataGrid.Columns>
+                                    <DataGridTemplateColumn Header="{StaticResource FileName}" IsReadOnly="True">
+                                        <DataGridTemplateColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <StackPanel Orientation="Horizontal">
+                                                    <Image Width="16"
+                                                           Height="16"
+                                                           Source="{Binding FileImage}" />
+                                                    <TextBlock Margin="5,0" Text="{Binding Name}" />
+                                                </StackPanel>
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellTemplate>
+                                    </DataGridTemplateColumn>
+                                    <DataGridTemplateColumn Header="{StaticResource Size}" IsReadOnly="True">
+                                        <DataGridTemplateColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <TextBlock Text="{Binding Size}" />
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellTemplate>
+                                    </DataGridTemplateColumn>
+
+                                    <DataGridTemplateColumn Header="{StaticResource FileExtension}" IsReadOnly="True">
+                                        <DataGridTemplateColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <TextBlock Text="{Binding Extension}" />
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellTemplate>
+                                    </DataGridTemplateColumn>
+                                </DataGrid.Columns>
+
+                                <i:Interaction.Triggers>
+                                    <i:EventTrigger EventName="MouseDoubleClick">
+                                        <i:InvokeCommandAction Command="{Binding Path=OpenSaveCommand}" />
+                                    </i:EventTrigger>
+                                </i:Interaction.Triggers>
+                            </DataGrid>
+
+                            <Grid Grid.Row="1"
+                                  Grid.ColumnSpan="3"
+                                  Grid.IsSharedSizeScope="True"
+                                  x:Name="gridExtraInfo">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" SharedSizeGroup="A" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition />
+                                    <RowDefinition />
+                                </Grid.RowDefinitions>
+                                <Label x:Name="FileNameLabel"
+                                       Grid.Row="0"
+                                       Grid.Column="0"
+                                       Content="{StaticResource FileName}"
+                                       Style="{StaticResource LeftFilterLabel}" />
+                                <TextBox x:Name="FileName"
+                                         Grid.Row="0"
+                                         Grid.Column="1"
+                                         Margin="0,5"
+                                         Text="{Binding SelectedFilePath}" />
+
+                                <Label x:Name="FileFilterLabel"
+                                       Grid.Row="1"
+                                       Grid.Column="0"
+                                       Content="{StaticResource FileFilterExtension}"
+                                       Style="{StaticResource LeftFilterLabel}" />
+                                <ComboBox x:Name="FileFilter"
+                                          Grid.Row="1"
+                                          Grid.Column="1"
+                                          Margin="0,5"
+                                          ItemTemplate="{StaticResource KVStringPairDataTemplate}"
+                                          ItemsSource="{Binding FileFilterExtensions}"
+                                          SelectedItem="{Binding SelectedFileFilterExtension}" />
+                            </Grid>
+
+                            <Grid Grid.Row="2" Grid.ColumnSpan="3">
+                                <UniformGrid MinHeight="45"
+                                             HorizontalAlignment="Right"
+                                             Rows="1">
+                                    <Button x:Name="Save"
+                                            Command="{Binding OpenSaveCommand}"
+                                            Content="{StaticResource Save}"
+                                            Style="{StaticResource FloatRightButtonStyle}"
+                                            Visibility="{Binding SaveVisibility,
+                                                                 Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}" />
+                                    <Button x:Name="Open"
+                                            Command="{Binding OpenSaveCommand}"
+                                            Content="{StaticResource Select}"
+                                            Style="{StaticResource FloatRightButtonStyle}"
+                                            Visibility="{Binding OpenVisibility,
+                                                                 Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}" />
+
+                                    <Button x:Name="Cancel"
+                                            Margin="10,10,0,10"
+                                            Command="{Binding CancelCommand}"
+                                            Content="{StaticResource Cancel}"
+                                            Style="{StaticResource FloatRightButtonStyle}" />
+                                </UniformGrid>
+                            </Grid>
+                        </Grid>
+
+                    </DockPanel>
+                </Grid>
+            </DockPanel>
+        </Border>
+    </DockPanel>
+
+</controls:MetroWindow>

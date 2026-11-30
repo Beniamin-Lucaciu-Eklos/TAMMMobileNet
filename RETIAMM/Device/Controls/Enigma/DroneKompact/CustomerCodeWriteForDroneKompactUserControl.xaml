@@ -1,0 +1,24 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Enigma.DroneKompact.CustomerCodeWriteForDroneKompactUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:local="clr-namespace:RETIAMM"
+             mc:Ignorable="d" 
+             d:DesignHeight="80" d:DesignWidth="300">
+    <StackPanel Width="250" HorizontalAlignment="Left">
+        <Label Content="{StaticResource CustomerCode}" Style="{StaticResource DeviceFieldLabelStyle}" />
+
+        <ComboBox DataContext="{local:ValueInfoBindingExtension Path=CustomerCode}"
+                  ItemsSource="{Binding Path=Parent.CustomerCodes, UpdateSourceTrigger=PropertyChanged}"
+                  SelectedItem="{Binding Path=Value, UpdateSourceTrigger=PropertyChanged}"
+                  DisplayMemberPath="Value"
+                  Style="{StaticResource DeviceUIPropertyEditComboStyle}">
+            <i:Interaction.Behaviors>
+                <behaviors:ComboBoxEditableBehavior />
+            </i:Interaction.Behaviors>
+        </ComboBox>
+    </StackPanel>
+</UserControl>

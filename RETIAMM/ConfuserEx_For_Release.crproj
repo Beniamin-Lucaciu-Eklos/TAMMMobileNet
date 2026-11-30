@@ -1,0 +1,23 @@
+<project outputDir="..\Output\Confused" baseDir="..\Output" xmlns="http://confuser.codeplex.com">
+  <rule pattern="true" preset="aggressive" inherit="false">
+    <protection id="anti ildasm" />
+    <protection id="constants" />
+    <protection id="ctrl flow" />
+    <protection id="anti debug" />
+    <protection id="invalid metadata" />
+    <protection id="resources" />
+    <protection id="rename" />
+  </rule>
+  <module path="TUFramework.Utilities.dll" />
+  <module path="TUFramework.DataAccessLayer.dll" />
+  <module path="TUFramework.Logging.dll" />
+  <module path="SimpleOrm.dll" />
+  <module path="RETIAMM.Contracts.dll" />
+  <module path="RETIAMM.Common.dll" />
+  <module path="RETIAMM.Comm.Dlms.dll" />
+  <module path="RETIAMM.Comm.Ctr.dll" />
+  <module path="RETIAMM.Comm.Modbus.dll" />
+  <module path="RETIAMM.Comm.IEC21.dll" />
+  <module path="RETIAMM.Comm.dll" />
+  <module path="RETIAMM.BL.dll" />
+</project>

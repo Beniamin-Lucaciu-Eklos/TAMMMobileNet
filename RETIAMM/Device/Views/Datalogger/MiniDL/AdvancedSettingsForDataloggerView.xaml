@@ -1,0 +1,61 @@
+﻿<device:DeviceBaseUserControl
+    x:Class="RETIAMM.Device.Views.Datalogger.AdvancedSettingsForDataloggerView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:device="clr-namespace:RETIAMM.Device"
+    xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    d:DesignHeight="2702"
+    d:DesignWidth="870"
+    mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <Style x:Key="AdvancedSettingsTabItemStyle" TargetType="controls:UWPTabItem" BasedOn="{StaticResource UWPPrimaryTabItemControlStyle}">
+            <Setter Property="Header" Value="{Binding SectionHeader}" />
+            <Setter Property="IsSelected" Value="{Binding IsActive.Value, UpdateSourceTrigger=PropertyChanged}" />
+        </Style>
+    </UserControl.Resources>
+    <DockPanel LastChildFill="True">
+        <Border Style="{StaticResource UWPFormContentWithScrollBarStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <controls:UWPTabControl x:Name="tabAdvancedSettings" 
+                                        Style="{StaticResource UWPPrimaryTabControlStyle}"
+                                        Margin="{StaticResource UWPFormContentPadding}">
+                    <i:Interaction.Triggers>
+                        <i:EventTrigger EventName="SelectionChanged">
+                            <i:InvokeCommandAction Command="{Binding ActiveSectionChangedCommand}" 
+                                                   CommandParameter="{Binding ElementName=tabAdvancedSettings, Path=SelectedItem.DataContext}"/>
+                        </i:EventTrigger>
+                    </i:Interaction.Triggers>
+                    <controls:UWPTabItem x:Name="tabGeneralSettings" DataContext="{Binding GeneralSection}" Style="{StaticResource AdvancedSettingsTabItemStyle}">
+                        <device:DeviceActivityUserControl x:Name="generalDeviceActivity" WithVerticalScrollbar="False"/>
+                    </controls:UWPTabItem>
+                    <controls:UWPTabItem x:Name="tabDigitalIO" DataContext="{Binding DigitalIOSection}" Style="{StaticResource AdvancedSettingsTabItemStyle}">
+                        <device:DeviceActivityUserControl x:Name="digitalIODeviceActivity" WithVerticalScrollbar="False" />
+                    </controls:UWPTabItem>
+                    <controls:UWPTabItem x:Name="tabAnalysisData" DataContext="{Binding AnalysisDataSection}" Style="{StaticResource AdvancedSettingsTabItemStyle}">
+                        <device:DeviceActivityUserControl x:Name="analysisDataDeviceActivity" WithVerticalScrollbar="False"/>
+                    </controls:UWPTabItem>
+                    <controls:UWPTabItem x:Name="tabCalibration" DataContext="{Binding CalibrationSection}" Style="{StaticResource AdvancedSettingsTabItemStyle}">
+                        <device:DeviceActivityUserControl x:Name="calibrationDeviceActivity" WithVerticalScrollbar="False"/>
+                    </controls:UWPTabItem>
+                </controls:UWPTabControl>
+
+                <Border Style="{StaticResource UWPCommandBarStyle}" Grid.Row="1">
+                    <DockPanel>
+                        <controls:UWPCommandBarButton Style="{StaticResource UWPCommandBarButtonRefreshStyle}" />
+                        <DockPanel x:Name="dpCommands"/>
+                        <controls:UWPCommandBarButton Style="{StaticResource UWPCommandBarButtonProceedStyle}" />
+                    </DockPanel>
+                </Border>
+            </Grid>
+        </Border>
+    </DockPanel>
+</device:DeviceBaseUserControl>

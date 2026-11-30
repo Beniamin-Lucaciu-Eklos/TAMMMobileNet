@@ -1,0 +1,18 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.DialogInfoReadUserControl"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                Height="{StaticResource InfoControlHeight}"
+                Margin="{StaticResource UWPOnlyLeftMargin}"
+                VerticalAlignment="Center"
+                mc:Ignorable="d">
+    
+    <controls:UWPCircleUserControl x:Name="customInfoClick"
+                                   BackgroundColor="#1565C0"
+                                   ForegroundColor="White"
+                                   Symbol="i"
+                                   Cursor="Hand"
+                                   SymbolFontSize="{StaticResource InfoControlFontSize}" />
+</UserControl>

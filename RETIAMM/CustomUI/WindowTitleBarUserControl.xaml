@@ -1,0 +1,25 @@
+﻿<UserControl x:Class="RETIAMM.CustomUI.WindowTitleBarUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="80"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <Style x:Key="HeaderTitleStyle" TargetType="TextBlock">
+                <Setter Property="FontSize" Value="32" />
+                <Setter Property="Foreground" Value="{StaticResource BrandColor}" />
+                <Setter Property="TextOptions.TextFormattingMode" Value="Ideal" />
+                <Setter Property="VerticalAlignment" Value="Center" />
+            </Style>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+
+    <Grid Margin="{StaticResource GroupBoxDefaultMargin}">
+        <TextBlock Style="{StaticResource HeaderTitleStyle}" Text="{Binding Path=HeaderTitle, UpdateSourceTrigger=PropertyChanged}" />
+    </Grid>
+
+</UserControl>

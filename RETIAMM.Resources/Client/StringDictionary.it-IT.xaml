@@ -1,0 +1,1330 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+    <system:String x:Key="AppTitle">TAMM Mobile</system:String>
+    <system:String x:Key="GeneralSettings">Impostazioni generali</system:String>
+    <system:String x:Key="PDR">PDR</system:String>
+    <system:String x:Key="DateAndTime">Data e ora</system:String>
+    <system:String x:Key="TimeZone">Fuso orario</system:String>
+    <system:String x:Key="Hour">Ora</system:String>
+    <system:String x:Key="DaylightSavingsEnabled">Abilita ora legale automatica</system:String>
+    <system:String x:Key="DaylightSavings">Ora legale automatica</system:String>
+    <system:String x:Key="MessageEnabled">Abilitata</system:String>
+    <system:String x:Key="MessageDisabled">Disabilitata</system:String>
+    <system:String x:Key="SIMSettings">Impostazioni SIM</system:String>
+    <system:String x:Key="PhoneNumber">Numero telefono</system:String>
+    <system:String x:Key="PIN">PIN</system:String>
+    <system:String x:Key="APN">APN</system:String>
+    <system:String x:Key="Username">Utente</system:String>
+    <system:String x:Key="Password">Password</system:String>
+    <system:String x:Key="SACSettings">Impostazioni SAC</system:String>
+    <system:String x:Key="IPAddress">Indirizzo IP</system:String>
+    <system:String x:Key="InternalIPAddress">Indirizzo IP (interno)</system:String>
+    <system:String x:Key="Port">Porta</system:String>
+    <system:String x:Key="InternalPort">Porta (interna)</system:String>
+    <system:String x:Key="FinishOperation">Concludi intervento</system:String>
+    <system:String x:Key="Proceed">Procedi</system:String>
+    <system:String x:Key="PLMN">PLMN</system:String>
+    <system:String x:Key="Quit">Esci</system:String>
+    <system:String x:Key="IdentificatoreOperator">Identificativo Operatore</system:String>
+    <system:String x:Key="BarcodeScanner">Scanner Barcode</system:String>
+    <system:String x:Key="Azienda">Azienda</system:String>
+    <system:String x:Key="Login">Login</system:String>
+    <system:String x:Key="NewWorkOrder">Nuovo intervento</system:String>
+    <system:String x:Key="ConfigureWorkOrder">Configurazione intervento</system:String>
+    <system:String x:Key="IDRemoteReading">ID telelettura</system:String>
+    <system:String x:Key="ActivityCause">Causale</system:String>
+    <system:String x:Key="Date">Data</system:String>
+    <system:String x:Key="BrandModelAndProtocol">Marca, modello e protocollo</system:String>
+    <system:String x:Key="Profile">Profilo</system:String>
+    <system:String x:Key="Key">Chiave</system:String>
+    <system:String x:Key="AcquireKeyFromServer">Acquisisci chiave da server</system:String>
+    <system:String x:Key="Save">Salva</system:String>
+    <system:String x:Key="WorkOrderDetails">Dettaglio intervento</system:String>
+    <system:String x:Key="RetiAppName">RETIAMM Mobile</system:String>
+    <system:String x:Key="DeviceManagement">Gestione dispositivo</system:String>
+    <system:String x:Key="HomeIntervention">Home Intervento</system:String>
+    <system:String x:Key="Manage">Gestisci</system:String>
+    <system:String x:Key="SendSecuredMessages">Invia messaggi pre-protetti</system:String>
+    <system:String x:Key="Maintenance">Manutenzione</system:String>
+    <system:String x:Key="MainMenu">Menu principale</system:String>
+    <system:String x:Key="StartCommunicationTest">Avvia Test di Comunicazione</system:String>
+    <system:String x:Key="CommunicationTest">Test di Comunicazione</system:String>
+    <system:String x:Key="PM1PushData">Invio Dati</system:String>
+    <system:String x:Key="RemoveChangeSIM">Rimozione/Cambio SIM</system:String>
+    <system:String x:Key="ReplaceBattery">Sostituzione batteria</system:String>
+    <system:String x:Key="FirmwareUpdate">Aggiornamento firmware</system:String>
+    <system:String x:Key="SACSwitch">Switch del SAC</system:String>
+    <system:String x:Key="MenuItemCommunicationManagement">Gestione Comunicazione</system:String>
+    <system:String x:Key="ConfigureValve">Gestione valvola</system:String>
+    <system:String x:Key="Typology">Tipologia</system:String>
+    <system:String x:Key="From">Dal</system:String>
+    <system:String x:Key="To">Al</system:String>
+    <system:String x:Key="Snapshot">Istantanea</system:String>
+    <system:String x:Key="Size">Grandezza</system:String>
+    <system:String x:Key="Capture">Acquisisci</system:String>
+    <system:String x:Key="LastReadDetails">Dettagli ultima lettura</system:String>
+    <system:String x:Key="Period">Periodo</system:String>
+    <system:String x:Key="Filter">Filtro</system:String>
+    <system:String x:Key="TotalDate">Totale date</system:String>
+    <system:String x:Key="MenuItemReadings">Lettura Dati</system:String>
+    <system:String x:Key="DataReadHistory">Storico dati letti</system:String>
+    <system:String x:Key="HistoryData">Storico dati</system:String>
+    <system:String x:Key="DataSearch">Ricerca dati</system:String>
+    <system:String x:Key="Search">Ricerca</system:String>
+    <system:String x:Key="DataList">Elenco dati</system:String>
+    <system:String x:Key="Address">Indirizzo</system:String>
+    <system:String x:Key="State">Stato</system:String>
+    <system:String x:Key="FirmwareVersion">Versione firmware</system:String>
+    <system:String x:Key="BatteryState">Batterie</system:String>
+    <system:String x:Key="Modem">Modem</system:String>
+    <system:String x:Key="DataLogger">Data logger</system:String>
+    <system:String x:Key="DeviceState">Stato del dispositivo</system:String>
+    <system:String x:Key="Settings">Impostazioni</system:String>
+    <system:String x:Key="ApplicationConfiguration">Configurazione Applicazione</system:String>
+    <system:String x:Key="DeviceDetails">Dispositivo di lettura</system:String>
+    <system:String x:Key="ShowIOPortDiscoverView">Ricerca dispositivo di lettura</system:String>
+    <system:String x:Key="RETIAMMWebServiceURL">URL Servizio web RETIAMM</system:String>
+    <system:String x:Key="SynchronizeWithServer">Sincronizza</system:String>
+    <system:String x:Key="ImportWorkOrders">Importa intervento</system:String>
+    <system:String x:Key="UIMessage_ThisFiedIsRequired">Campo obbligatorio</system:String>
+    <system:String x:Key="DiscoEnigmaInvalidValue">Valori ammessi: 0-255</system:String>
+    <system:String x:Key="UIMessage_ParametersAreNotValid">Parametri non validi</system:String>
+    <system:String x:Key="Disco">Disco</system:String>
+    <system:String x:Key="DeviceOperationsOvercome">Risultato operazioni su dispositivo</system:String>
+    <system:String x:Key="OperationResult">Risultato operazione</system:String>
+    <system:String x:Key="TotalOperations">Totale:</system:String>
+    <system:String x:Key="CompleteOperations">Completate:</system:String>
+    <system:String x:Key="FailureOperations">Fallite:</system:String>
+    <system:String x:Key="Outcome">Esito:</system:String>
+    <system:String x:Key="DeviceStatus_Normal">Normale</system:String>
+    <system:String x:Key="DeviceStatus_Maintenance">Manutenzione</system:String>
+    <system:String x:Key="DeviceStatus_NotConfigured">NON CONFIGURATO</system:String>
+    <system:String x:Key="WebServiceStatus_Online">Online</system:String>
+    <system:String x:Key="WebServiceStatus_Offline">Offline</system:String>
+    <system:String x:Key="OperatorID">ID Op.</system:String>
+    <system:String x:Key="StartOfConventionalGasDay">Ora giorno gas</system:String>
+    <system:String x:Key="ValveOutputState">Stato della valvola</system:String>
+    <system:String x:Key="ValveControlState">Stato controllo della valvola</system:String>
+    <system:String x:Key="ValveOutputStateOpened">Valvola APERTA</system:String>
+    <system:String x:Key="TotalVolume">Totalizzatori corrente volumi</system:String>
+    <system:String x:Key="DeviceInformation">Informazioni dispositivo</system:String>
+    <system:String x:Key="Matricola">Matricola</system:String>
+    <system:String x:Key="MatricolaContatoreAssociato">Matricola contatore associato</system:String>
+    <system:String x:Key="WorkOrderState">Stato Intervento</system:String>
+    <system:String x:Key="NewInstallation">Nuova Installazione</system:String>
+    <system:String x:Key="Aggiornamento">Aggiornamento</system:String>
+    <system:String x:Key="Cancel">Annulla</system:String>
+    <system:String x:Key="StatusAndCurrentDiagnostics">Stato e Diagnostica Dispositivo</system:String>
+    <system:String x:Key="CurrentDiagnostics">Diagnostica Dispositivo</system:String>
+    <system:String x:Key="CurrentDiagnosticNoIssuesDetected">Nessuna anomalia rilevata</system:String>
+    <system:String x:Key="ClockSynchronizationFailed">Sincronizzazione orologio fallita</system:String>
+    <system:String x:Key="MetrologicalEventLogComplete">Registro eventi metrologici completo</system:String>
+    <system:String x:Key="MetrologicalEventLogEqualOrMoreThan90Percent">Registro eventi metrologici &gt;= 90%</system:String>
+    <system:String x:Key="MeasurementAlgorithmInError">Algoritmo di misura in errore</system:String>
+    <system:String x:Key="GenericFailureOrSevereSoftwareError">Errore generico dispositivo/software</system:String>
+    <system:String x:Key="OverOrReverseFlow">Errore portata</system:String>
+    <system:String x:Key="MemoryError">Errore di memoria</system:String>
+    <system:String x:Key="CopyOfLeastSignificantBitOfTheRegisterUNIOrTSDeviceStatus">Copia del bit meno significativo del registro stato UNI/TS</system:String>
+    <system:String x:Key="BatteryLevelLessThan10Percent">Livello batteria minore del 10%</system:String>
+    <system:String x:Key="BatteryLevelCritical">Livello batteria critico</system:String>
+    <system:String x:Key="TamperingDetected">Rilevata manomissione</system:String>
+    <system:String x:Key="DaylightSavingsActive">Ora legale attiva</system:String>
+    <system:String x:Key="ValveError">Anomalia azionamento valvola</system:String>
+    <system:String x:Key="SyncInProgress">Processo di sincronizzazione in corso</system:String>
+    <system:String x:Key="ValveCloseWithLeak">Valvola chiusa, ma sono presenti perdite</system:String>
+    <system:String x:Key="UnableToRevokeTSMLicence">La dismissione non è consentita.</system:String>
+    <system:String x:Key="MessageSaveChanges">Salvare le modifiche?</system:String>
+    <system:String x:Key="DeletionOfOrganizerRows">Eliminazione intervento</system:String>
+    <system:String x:Key="Model">Modello</system:String>
+    <system:String x:Key="GSMSignal">Segnale GSM (dBm)</system:String>
+    <system:String x:Key="InstantGSMSignalDB">Segnale GSM istantaneo (dB)</system:String>
+    <system:String x:Key="RFChannel">Canale RF</system:String>
+    <system:String x:Key="RFMode">Modulo RF</system:String>
+    <system:String x:Key="WakeUpSettings">Impostazioni di risveglio</system:String>
+    <system:String x:Key="AwakeningTime">Orario di risveglio</system:String>
+    <system:String x:Key="WakeUpDurationMinutes">Durata della chiamata</system:String>
+    <system:String x:Key="GPRSSettings">Impostazioni di rete</system:String>
+    <system:String x:Key="Close">Chiudi</system:String>
+    <system:String x:Key="WARNINGTheValueEnteredIsDifferentFromThatSeenInTheDevice">ATTENZIONE: il valore inserito risulta diverso da quello rilevato nel dispositivo</system:String>
+    <system:String x:Key="WARNINGUnsynchronizedClock">ATTENZIONE: l'orologio del dispositivo non è sincronizzato</system:String>
+    <system:String x:Key="Detect">Rileva</system:String>
+    <system:String x:Key="ProtocolSelector">Selezione protocollo</system:String>
+    <system:String x:Key="Protocol">Protocollo</system:String>
+    <system:String x:Key="Select">Seleziona</system:String>
+    <system:String x:Key="FileSelection">Selezione file</system:String>
+    <system:String x:Key="ErrorPresent">Presenza di anomalie</system:String>
+    <system:String x:Key="MessageComplete">Completa</system:String>
+    <system:String x:Key="FirmwareVersionMetrologico">Versione firmware metrologico</system:String>
+    <system:String x:Key="FirmwareVersionH">Versione Firmware H</system:String>
+    <system:String x:Key="FirmwareVersionL">Versione Firmware L</system:String>
+    <system:String x:Key="VersioneFirmwareNonMetrologico">Versione firmware non metrologico</system:String>
+    <system:String x:Key="Importa">Importa</system:String>
+    <system:String x:Key="Completed">Completato</system:String>
+    <system:String x:Key="OK">OK</system:String>
+    <system:String x:Key="Version">Versione</system:String>
+    <system:String x:Key="Title">Titolo</system:String>
+    <system:String x:Key="Logo">Logo</system:String>
+    <system:String x:Key="About">Informazioni</system:String>
+    <system:String x:Key="SelectCompany">Selezionare l'azienda</system:String>
+    <system:String x:Key="MenuDeleteIntervento">Elimina Intervento</system:String>
+    <system:String x:Key="Exit">Uscita</system:String>
+    <system:String x:Key="Logout">Logout</system:String>
+    <system:String x:Key="LoginOutcomesExtended_Success">Autenticato</system:String>
+    <system:String x:Key="LoginOutcomesExtended_SuccessAndMustChangePassword">Cambio password necessario</system:String>
+    <system:String x:Key="LoginOutcomesExtended_WrongCredentials">Credenziali errate</system:String>
+    <system:String x:Key="LoginOutcomesExtended_WrongLoginInfo">Informazioni di login non corrette</system:String>
+    <system:String x:Key="LoginOutcomesExtended_AccessDenied">Accesso negato</system:String>
+    <system:String x:Key="LoginOutcomesExtended_PasswordExpired">Password scaduta</system:String>
+    <system:String x:Key="LoginOutcomesExtended_OtherErrors">Impossibile effettuare l'accesso</system:String>
+    <system:String x:Key="LoginOutcomesExtended_TryAndBuyExpired">La licenza dell'applicativo risulta scaduta!</system:String>
+    <system:String x:Key="Yes">Sì</system:String>
+    <system:String x:Key="No">No</system:String>
+    <system:String x:Key="MessageSelectionMandatory">Nessuna selezione</system:String>
+    <system:String x:Key="IpAddressMandatory">L'indirizzo IP non è valido</system:String>
+    <system:String x:Key="FunzCorretto">Funz. corretto</system:String>
+    <system:String x:Key="FunzND">Funz. n.d.</system:String>
+    <system:String x:Key="TotalVolumeUnitMeasure">SMc</system:String>
+    <system:String x:Key="signalQualityDBM">dBm</system:String>
+    <system:String x:Key="Batteria0Remaining">Batteria principale (Autonomia residua)</system:String>
+    <system:String x:Key="Batteria1Remaining">Batteria secondaria (Autonomia residua)</system:String>
+    <system:String x:Key="BatteriaConsumeRemaining">Consumo Batteria (restante)</system:String>
+    <system:String x:Key="BatteriaResiduaRemaining">Batteria Residua (restante)</system:String>
+    <system:String x:Key="PortError">La porta non è valida</system:String>
+    <system:String x:Key="Aggiorna">Aggiorna</system:String>
+    <system:String x:Key="ImportConfiguration">Importa configurazione</system:String>
+    <system:String x:Key="LoadConfigurationFromFile">Carica Configurazione</system:String>
+    <system:String x:Key="BrowseForConfigurationPredefinedFile">Sfoglia</system:String>
+    <system:String x:Key="ConfigurationReset">Reset configurazione</system:String>
+    <system:String x:Key="ResetCurrentDiagnostics">Reset Diagnostica</system:String>
+    <system:String x:Key="ApplicationError">Errore applicazione</system:String>
+    <system:String x:Key="NoWorkOrdersToImport">Nessun intervento da importare</system:String>
+    <system:String x:Key="DetectingDevice">Rilevazione dispositivo...</system:String>
+    <system:String x:Key="ClosingBackgroundTasks">Attesa completamento operazioni in corso...</system:String>
+    <system:String x:Key="ReadingDevice">Lettura dispositivo...</system:String>
+    <system:String x:Key="WritingDevice">Scrittura dispositivo...</system:String>
+    <system:String x:Key="WriteDataToAttribute">Scrittura di</system:String>
+    <system:String x:Key="CannotReadFromDevice">Impossibile leggere dal dispositivo</system:String>
+    <system:String x:Key="RequiredSynchronization">E' necessaria una sincronizzazione con i dati del server</system:String>
+    <system:String x:Key="StartCommunication">Inizio comunicazione...</system:String>
+    <system:String x:Key="ExecutionOf">Execuzione di</system:String>
+    <system:String x:Key="SetupDeviceStatus">Impostazione stato dispositivo</system:String>
+    <system:String x:Key="Synchronization">Sincronizzazione</system:String>
+    <system:String x:Key="ActivationTSMLibrary">Attivazione licenza TSML...</system:String>
+    <system:String x:Key="UnableToActivateTSMLibrary">Impossibile attivare la licenza TSML</system:String>
+    <system:String x:Key="SynchronizationComplete">Sincronizzazione completata</system:String>
+    <system:String x:Key="Error">ERRORE</system:String>
+    <system:String x:Key="WorkOrderPerformedSuccessfully">Intervento eseguito con successo</system:String>
+    <system:String x:Key="UnablePerfomEntireWorkOrder">Impossibile eseguire l'intero intervento</system:String>
+    <system:String x:Key="UnablePerfomPartOfWorkOrder">Impossibile eseguire parte dell'intervento</system:String>
+    <system:String x:Key="DeviceID">ID Dispositivo</system:String>
+    <system:String x:Key="Mode">Modo</system:String>
+    <system:String x:Key="ActivationKey">Chiave Attivazione</system:String>
+    <system:String x:Key="ActivationStatus">Licenza TSML</system:String>
+    <system:String x:Key="ButtonActivationLibrary">Inserisci Codice attivazione</system:String>
+    <system:String x:Key="BatteryRemaining">Autonomia residua</system:String>
+    <system:String x:Key="MessageAskingDeleteSelectedIntervento">Eliminare l'intervento selezionato?</system:String>
+    <system:String x:Key="TitleActivationTSMLibrary">Attivazione licenza TSML</system:String>
+    <system:String x:Key="MessageInsertActivationCodeTSMLibraryAndProceed">Inserire il codice di attivazione e premere a &quot;Procedi&quot;</system:String>
+    <system:String x:Key="TsmMode_BigMarketServer">Server Big-market</system:String>
+    <system:String x:Key="TsmMode_MassMarketServer">Server Mass-market</system:String>
+    <system:String x:Key="TsmMode_DataConcentratorClient">Client concentratore dati</system:String>
+    <system:String x:Key="TsmMode_TC">Terminale Client handheld</system:String>
+    <system:String x:Key="TsmMode_Gateway">Gateway</system:String>
+    <system:String x:Key="MessageActivationFailed">Non attivato</system:String>
+    <system:String x:Key="MessageActivationSucces">Attivazione salvata</system:String>
+    <system:String x:Key="MessageErrorPinLength">Valore PIN non valido (inserire 4 cifre)</system:String>
+    <system:String x:Key="ImportFromFile">Importa da file</system:String>
+    <system:String x:Key="VerifyFirmwareVersionDisponibile">Verifica versioni firmware disponibili</system:String>
+    <system:String x:Key="FirmwareVersionAvailable">Versioni firmware disponibili</system:String>
+    <system:String x:Key="ImagineToTransfer">Immagine da trasferire</system:String>
+    <system:String x:Key="SecuredMessages">Messaggi pre-protetti</system:String>
+    <system:String x:Key="InstallationSettings">Impostazioni installazione</system:String>
+    <system:String x:Key="FirmwareImage">Immagine Firmware</system:String>
+    <system:String x:Key="Modality">Modalità</system:String>
+    <system:String x:Key="AcquirePreProtected">Acquisisci pre-protetti</system:String>
+    <system:String x:Key="ImportaProtetti">Importa pre-protetti</system:String>
+    <system:String x:Key="AcquireImmagine">Acquisisci immagine</system:String>
+    <system:String x:Key="ImportaImmagine">Importa immagine</system:String>
+    <system:String x:Key="VBWithUnitMeasureMask">Totalizzatore corrente volumi Vb ({0})</system:String>
+    <system:String x:Key="VEWithUnitMeasureMask">Totalizzatore corrente volumi Ve ({0})</system:String>
+    <system:String x:Key="VMEWithUnitMeasureMask">Totalizzatore corrente volumi Vme ({0})</system:String>
+    <system:String x:Key="ActiveEnergyImportWithUnitMeasureMask">Totalizzatore energia attiva imp. ({0})</system:String>
+    <system:String x:Key="ActiveEnergyExportWithUnitMeasureMask">Totalizzatore energia attiva esp. ({0})</system:String>
+    <system:String x:Key="ReactiveEnergyQIWithUnitMeasureMask">Totalizzatore energia reattiva QI ({0})</system:String>
+    <system:String x:Key="ReactiveEnergyQIIWithUnitMeasureMask">Totalizzatore energia reattiva QII ({0})</system:String>
+    <system:String x:Key="ReactiveEnergyQIIIWithUnitMeasureMask">Totalizzatore energia reattiva QIII ({0})</system:String>
+    <system:String x:Key="ReactiveEnergyQIVWithUnitMeasureMask">Totalizzatore energia reattiva QIV ({0})</system:String>
+    <system:String x:Key="MaxDemandActivePowerImportWithUnitMeasureMask">Picco di potenza attiva importata ({0})</system:String>
+    <system:String x:Key="MaxDemandActivePowerExportWithUnitMeasureMask">Picco di potenza attiva esportata ({0})</system:String>
+    <system:String x:Key="InstantaneousActivePowerImportWithUnitMeasureMask">Potenza attiva importata istantanea ({0})</system:String>
+    <system:String x:Key="InstantaneousActivePowerExportWithUnitMeasureMask">Potenza attiva esportata istantanea ({0})</system:String>
+    <system:String x:Key="MessageAskForSavingPartialWorkOrder">I dati dell'intervento risultano parzialmente completati. Per avviare l'intervento sarà necessario completare i dati mancanti. Proseguire comunque?</system:String>
+    <system:String x:Key="MessageSavingSuccess">Salvataggio effettuato</system:String>
+    <system:String x:Key="CompleteWorkOrder">Completamento intervento</system:String>
+    <system:String x:Key="MessageStopDeviceModel">E' stato rilevato un dispositivo diverso da quello selezionato!
+        Selezionare un nuovo dispositivo oppure utilizzare quello selezionato.</system:String>
+    <system:String x:Key="MessageErrorUnknowDetectedDeviceModel">Il dispositivo rilevato con numero di serie {0} non è gestito da questa versione dell'applicativo. Contattare l'amministratore di sistema per aggiornare la licenza software.</system:String>
+    <system:String x:Key="MessageAskValueDetectedByDevice">Per lo svolgimento dell'intervento è necessario compilare il campo LDN.  Inserire il valore rilevato dal dispositivo connesso?</system:String>
+    <system:String x:Key="MessageErrorMismatchedDetectedDeviceModelMask">Il modello del dispositivo rilevato ({0}) è diverso da quello atteso ({1}).</system:String>
+    <system:String x:Key="MessageWarningMismatchedDetectedDeviceModelContinueMask" xml:space="preserve" >Il modello del dispositivo rilevato {0} non è quello atteso ({1}).&#13;&#10;Continuare?</system:String>
+    <system:String x:Key="MessageWarningDetectedMismatchedDeviceSerialNumberMask" xml:space="preserve">ATTENZIONE: 
+Il dispositivo rilevato con numero di serie {0} 
+non è quello atteso ({1}).
+
+Continuare?</system:String>
+    <system:String x:Key="MessageErrorUnsupportedActivitiesByDetectedDeviceMask">Il dispositivo rilevato ({0}) non supporta una o più attività fra quelle da svolgere.</system:String>
+    <system:String x:Key="InfoMessageSelectIntervention">Selezionare un intervento</system:String>
+    <system:String x:Key="SeeMoreInformation">Più informazioni</system:String>
+    <system:String x:Key="StartResetDiagnostics">Avvia reset diagnostica</system:String>
+    <system:String x:Key="TSMActivationMissing">Non Presente</system:String>
+    <system:String x:Key="TSMActivationPresent">Presente</system:String>
+    <system:String x:Key="IValueConverterMessageSource">Per utilizzare l'IValueConverter generico bisogna usare il tipo corretto. Il passing type era {0} ma quello previsto è di  {1} Presente</system:String>
+    <system:String x:Key="IValueConverterMessageParameter">Per utilizzare l'IValueConverter generico bisogna usare il tipo corretto come ConvertParameter. Il passing type era {0} ma quello previsto è {1}</system:String>
+    <system:String x:Key="Icon">Icona</system:String>
+    <system:String x:Key="Button">Tasto</system:String>
+    <system:String x:Key="RFModeNotActive">Modalità RF non attivo</system:String>
+    <system:String x:Key="OrphanModeNotActive">Modalità Orfano non attiva</system:String>
+    <system:String x:Key="StartAffiliationProcedure">Avvio procedura di affiliazione...</system:String>
+    <system:String x:Key="WaitingForAffiliationOutcome">Attesa esito affiliazione...</system:String>
+    <system:String x:Key="VerifyAffiliationOutcome">Verifica presenza esito affiliazione...</system:String>
+    <system:String x:Key="AffiliationOutcomeSuccessful">Affiliazione eseguita con successo</system:String>
+    <system:String x:Key="TestCommSuccessful">Chiamata conclusa con esito positivo</system:String>
+    <system:String x:Key="TestCommUnsuccessful">Chiamata conclusa con esito negativo</system:String>
+    <system:String x:Key="TestCommSuccessfulItronGallusCellWithoutMDMCheck">La chiamata è stata avviata con successo, ma il risultato non è verificabile. Accertarsi di eseguire l'operazione con collegamento internet oppure aggiornare la diagnostica del modem.</system:String>
+    <system:String x:Key="TestCommUnsuccessfulItronGallusCell">Chiamata conclusa con esito negativo. Verificare la diagnostica del modem.</system:String>
+    <system:String x:Key="TestCommWithOnlyMDMCheckOutcomeSuccessful">Chiamata conclusa con esito positivo il {0}</system:String>
+    <system:String x:Key="TestCommWithOnlyMDMCheckOutcomeUnverifiable">La chiamata è stata avviata con successo, ma il risultato non è verificabile. Accertarsi di eseguire l'operazione con collegamento internet.</system:String>
+    <system:String x:Key="OperationTimeoutMask">Timeout operazione (attesi {0} minuti)</system:String>
+    <system:String x:Key="SwitchPM1ToActive">Commutazione da PM1-NON-ATTIVA a PM1-ATTIVA...</system:String>
+    <system:String x:Key="SwitchPM1ToOrphan">Commutazione in modo Orfano...</system:String>
+    <system:String x:Key="CheckingRFMode">Verifica RF Mode...</system:String>
+    <system:String x:Key="ReadingAffiliationParameters">Lettura parametri affiliazione...</system:String>
+    <system:String x:Key="ReadingLogBook">Lettura LogBook</system:String>
+    <system:String x:Key="PM1LogBookResultMask">Gateway={0}, RSSI meter={1} dBm, ERPower={2} dBm</system:String>
+    <system:String x:Key="CommunicationTestInProgress">Test di comunicazione in corso...</system:String>
+    <system:String x:Key="PushDataInProgress">Invio dati in corso...</system:String>
+    <system:String x:Key="CheckingDeviceConnectionsOnSacBeforeTest">Verifica iniziale delle connessioni sul SAC</system:String>
+    <system:String x:Key="CheckingDeviceConnectionsOnSacAfterTest">Verifica nuove connessioni sul SAC</system:String>
+    <system:String x:Key="OperationTimeout">Timeout operazione</system:String>
+    <system:String x:Key="OperationCanceled">Operazione annullata</system:String>
+    <system:String x:Key="StartComunicationTest">Avvio test di comunicazione</system:String>
+    <system:String x:Key="StartPushData">Operazione di Invio Dati</system:String>
+    <system:String x:Key="OperationGetSuccessfulDetailInfoMask">Valore rilevato: {0}</system:String>
+    <system:String x:Key="OperationGetFailedDetailInfoMask">Errore: {0}</system:String>
+    <system:String x:Key="OperationSetStartTimeEndTime">Ora di inizio: {0}; Ora di fine: {1}</system:String>
+    <system:String x:Key="OperationSetSuccessfulDetailInfoMask">Valore impostato: {0}; Valore precedente: {1}</system:String>
+    <system:String x:Key="OperationSetFailedDetailInfoMask">Valore da impostare: {0}; Valore precedente: {1}; Errore: {2}</system:String>
+    <system:String x:Key="OperationActionSuccessfulDetailInfo">Operazione eseguita con successo</system:String>
+    <system:String x:Key="OperationActionFailedDetailInfoMask">Errore: {0}</system:String>
+    <system:String x:Key="GsmStatusInfoMask">Stato: {0}</system:String>
+    <system:String x:Key="GsmSignalInfoMask">Qualità Segnale GSM: {0}</system:String>
+    <system:String x:Key="VerifyInProgress">Verifica in corso...</system:String>
+    <system:String x:Key="Parameter">Parametro</system:String>
+    <system:String x:Key="ProtocolNotImplemented">Il protocollo del dispositivo rilevato non è gestito</system:String>
+    <system:String x:Key="CannotCompleteWorkOrder" xml:space="preserve">Impossibile completare l'intervento.&#13;&#10;Assicurarsi di avere svolto tutte le attività previste.</system:String>
+    <system:String x:Key="CannotEditWorkOrderBecauseCompleted">L'intervento è stato completato e non può essere modificato</system:String>
+    <system:String x:Key="FirmwareUpdateWindow">Aggiornamento Firmware</system:String>
+    <system:String x:Key="UIMessage_ThisFiedIsRequiredForCompletion">Campo obbligatorio per il completamento</system:String>
+    <system:String x:Key="AutoOpenWorkOrder">Apri intervento dopo la creazione</system:String>
+    <system:String x:Key="PerformWorkOrderQuestion">Aprire l'intervento</system:String>
+    <system:String x:Key="UIMessage_ThisFieldHasLengthConstraint">Sono richiesti {0} caratteri</system:String>
+    <system:String x:Key="MessageAskToContinue">Continuare?</system:String>
+    <system:String x:Key="MessageAskToCancelCalibration">Annullare la calibrazione?</system:String>
+    <system:String x:Key="MustRefreshContent">Dati da aggiornare</system:String>
+    <system:String x:Key="ProcessMaximumDuration">Durata massima del processo (min)</system:String>
+    <system:String x:Key="BreakInterPacket">Pausa inter-packet</system:String>
+    <system:String x:Key="EnableAutoConnect">Comunicazione spontanea</system:String>
+    <system:String x:Key="AutoConnectEnabled">Abilitata</system:String>
+    <system:String x:Key="AutoConnectDisabled">Disabilitata</system:String>
+    <system:String x:Key="EnableSACCommunication">Comunicazione col SAC</system:String>
+    <system:String x:Key="EnableRadioModule">Abilita Modulo RF</system:String>
+    <system:String x:Key="SACCommunicationEnabled">Abilitata</system:String>
+    <system:String x:Key="SACCommunicationDisabled">Disabilitata</system:String>
+    <system:String x:Key="ValveMandatoryOpeningLoss">Obbligatorio test di perdita in apertura</system:String>
+    <system:String x:Key="CloseValveAfter">Chiudi valvola dopo</system:String>
+    <system:String x:Key="CloseValveAfterCommunicationDays">Chiudi valvola dopo giorni in assenza di comunicazione</system:String>
+    <system:String x:Key="StealAttempts">tentativi di effrazione</system:String>
+    <system:String x:Key="RequiredPasswordForReopen">Password (PIN) necessaria per la procedura di riapertura:</system:String>
+    <system:String x:Key="CloseValveWhenBatteryDrops">Chiudi valvola quando la batteria scende al di sotto del valore critico</system:String>
+    <system:String x:Key="CloseValveWhenBatteryChangeUnAuthorized">Chiudi valvola quando il cambio batteria non è autorizzato</system:String>
+    <system:String x:Key="CloseValveWhenBatteryChangingTimeTooLong">Chiudi valvola quando il cambio batteria dura troppo tempo</system:String>
+    <system:String x:Key="ValveCannotBeClosedOnSpecialDays">The valve cannot be closed on special days</system:String>
+    <system:String x:Key="CloseValveWhenMeasuringSystemFault">Chiudi valvola in caso di guasto al sistema di misura del GDM</system:String>
+    <system:String x:Key="CannotCloseValveOnSpecialDays">La valvola viene espressamente abilitata ad interrompere la fornitura nei giorni diversi da quelli utili</system:String>
+    <system:String x:Key="CloseValveWhenTamperingEvent">Chiudi valvola all'evento di manomissione</system:String>
+    <system:String x:Key="CloseValveWhenOverflowEvent">Chiudi valvola all'evento di overflow</system:String>
+    <system:String x:Key="CloseValveWhenBackflowEvent">Chiudi valvola all'evento di backflow</system:String>
+    <system:String x:Key="CloseValveWhenBatteryLowEvent">Chiudi valvola all'evento di batteria in esaurimento</system:String>
+    <system:String x:Key="ValveConfiguration">Gestione valvola</system:String>
+    <system:String x:Key="UIMessage_WarningSACCommunicationDisabled">ATTENZIONE: nonostante i parametri immessi il dispositivo non comunicherà con il SAC</system:String>
+    <system:String x:Key="LeakageTest">Parametri Test di Tenuta</system:String>
+    <system:String x:Key="LeakageTestDuration">Durata del test di tenuta (min)</system:String>
+    <system:String x:Key="LeakageGasFlow">Perdita massima ammissibile nel test (l/h)</system:String>
+    <system:String x:Key="ICCID">ICCID</system:String>
+    <system:String x:Key="ValveClosedDueToCommunicationAbsenceForFewDays">La valvola è chiusa per mancata comunicazione dopo alcuni giorni</system:String>
+    <system:String x:Key="ValveClosedDueToFewTamperingAttempts">La valvola è chiusa dopo alcuni tentativi di effrazione</system:String>
+    <system:String x:Key="ValveClosedDueToBatteryLevelBelowDefinedValue">La valvola è chiusa per carica della batteria al di sotto di un valore definito</system:String>
+    <system:String x:Key="ValveClosedDueToUnauthorizedBatteryChange">La valvola è chiusa perché la batteria è stata rimossa senza autorizzazione</system:String>
+    <system:String x:Key="ValveClosedDueToBatteryChangeTimeExceededMaximumLimit">
+        La valvola è chiusa perché il tempo per la sostituzione della batteria ha ecceduto la
+        soglia massima definita
+    </system:String>
+    <system:String x:Key="ValveClosedDueToMeasuringSystemFault">La valvola è chiusa per guasto al sistema di misura</system:String>
+    <system:String x:Key="ValveClosedDueToRemoteOrLocalCommand">La valvola è chiusa a causa di un comando remoto o locale</system:String>
+    <system:String x:Key="AnotherApplicationInstanceIsRunningInAnotherSession">Una istanza di questa applicazione è già in esecuzione su un'altra sessione di questo computer. Utilizzare l'istanza già in esecuzione, oppure chiuderla prima di avviarne una nuova.</system:String>
+    <system:String x:Key="Disabled">Disabilitato</system:String>
+    <system:String x:Key="Enabled">Abilitato</system:String>
+    <system:String x:Key="NoValueAcquired">Nessuno</system:String>
+    <system:String x:Key="LitersPerHour">l/h</system:String>
+    <system:String x:Key="Minutes">min</system:String>
+    <system:String x:Key="NotInRangeMask">Intervallo {0}-{1}</system:String>
+    <system:String x:Key="StartOfConventionalGasDayDifferentFromDefault">Il parametro Ora Giorno Gas è diverso da quello di default! Proseguire comunque?</system:String>
+    <system:String x:Key="StartOfConventionalGasDayForItalyMask">Italia ({0})</system:String>
+    <system:String x:Key="StartOfConventionalGasDayForUkraineMask">{0}</system:String>
+    <system:String x:Key="StartOfConventionalGasDayForStandardMask">Standard ({0})</system:String>
+    <system:String x:Key="StartOfConventionalGasDayForCustomMask">Personalizzato ({0})</system:String>
+    <system:String x:Key="RandomAwakeningWindow">Finestra di risveglio random</system:String>
+    <system:String x:Key="WARNINGTheValueEnteredIsNotRead">Valore non letto</system:String>
+    <system:String x:Key="Device">Dispositivo</system:String>
+    <system:String x:Key="WorkOrder">Pratica</system:String>
+    <system:String x:Key="Connect">Connetti</system:String>
+    <system:String x:Key="FromServer">Da server</system:String>
+    <system:String x:Key="FromFile">Da file</system:String>
+    <system:String x:Key="ParameterRelatedToBillings">Parametri relativi alle fatturazioni</system:String>
+    <system:String x:Key="Valve">Valvola</system:String>
+    <system:String x:Key="RadioModules">Moduli radio</system:String>
+    <system:String x:Key="NetworkStatus">Stato della rete</system:String>
+    <system:String x:Key="PhysicalChannelInformationPlan">Piano di utilizzo dei canali</system:String>
+    <system:String x:Key="PhysicalChannelInformationPlan2">Piano di utilizzo dei canali - Radio 2</system:String>
+    <system:String x:Key="PhysicalChannelInformationPlan3">Piano di utilizzo dei canali - Radio 3</system:String>
+    <system:String x:Key="PhysicalChannelInformationPlan4">Piano di utilizzo dei canali - Radio 4</system:String>
+    <system:String x:Key="PhysicalChannelInformationPlan5">Piano di utilizzo dei canali - Radio 5</system:String>
+    <system:String x:Key="PhysicalChannelInformationPlan6">Piano di utilizzo dei canali - Radio 6</system:String>
+    <system:String x:Key="Open">Apri</system:String>
+    <system:String x:Key="FileName">Nome File</system:String>
+    <system:String x:Key="FileExtension">Estensione</system:String>
+    <system:String x:Key="FileFilterExtension">Filtro</system:String>
+    <system:String x:Key="Name">Nome</system:String>
+    <system:String x:Key="Type">Tipo</system:String>
+    <system:String x:Key="SizeKB">Dimensioni (KB)</system:String>
+    <system:String x:Key="CurrentPressure">Pressione Corrente</system:String>
+    <system:String x:Key="PlantCode">Codice Apparato</system:String>
+    <system:String x:Key="SerialNumber">Numero di serie</system:String>
+    <system:String x:Key="Sensor1">Sensore 1</system:String>
+    <system:String x:Key="Sensor2">Sensore 2</system:String>
+    <system:String x:Key="AlarmSensor1">Allarme Sensore 1</system:String>
+    <system:String x:Key="AlarmSensor2">Allarme Sensore 2</system:String>
+    <system:String x:Key="RTCError">Errore RTC</system:String>
+    <system:String x:Key="AlarmLogged">Presenza allarmi</system:String>
+    <system:String x:Key="CommunicationError">Errore di Comunicazione</system:String>
+    <system:String x:Key="ConversionError">Errore di Conversione</system:String>
+    <system:String x:Key="Firmware">Firmware</system:String>
+    <system:String x:Key="BatteryStatus">Stato Batteria</system:String>
+    <system:String x:Key="NotificationDestination">Destinazione</system:String>
+    <system:String x:Key="SendNotificationEnabled">Abilita invio notifiche</system:String>
+    <system:String x:Key="NotificationSettings">Impostazioni notifiche</system:String>
+    <system:String x:Key="ApplicationCloseQuestion">Uscire dall'applicazione?</system:String>
+    <system:String x:Key="Keys">Chiavi</system:String>
+    <system:String x:Key="DigitalInput1Status">Stato Ingresso Digitale 1</system:String>
+    <system:String x:Key="DigitalInput2Status">Stato Ingresso Digitale 2</system:String>
+    <system:String x:Key="GeneralAlarm">Allarme Generale</system:String>
+    <system:String x:Key="BatteryModemRemainUseTime">Batteria Modem Residua</system:String>
+    <system:String x:Key="BatteryEVCDRemainUseTime">Batteria EVCD Residua</system:String>
+    <system:String x:Key="LogStatus">Log Status</system:String>
+    <system:String x:Key="LoggingPaused">OFF</system:String>
+    <system:String x:Key="LoggingInProgress">LOGGING</system:String>
+    <system:String x:Key="SensorOff">OFF</system:String>
+    <system:String x:Key="Diagnostics">Diagnostica generale</system:String>
+    <system:String x:Key="Operation">Operazione</system:String>
+    <system:String x:Key="Operations">Operazioni</system:String>
+    <system:String x:Key="Activities">Attività</system:String>
+    <system:String x:Key="AddressesSetting">Impostazione Destinatari</system:String>
+    <system:String x:Key="RetriesStrategy">Strategia Tentativo</system:String>
+    <system:String x:Key="AlarmSensorConfiguration">Impostazione Soglie Allarme</system:String>
+    <system:String x:Key="FaultThresholdHigh">Soglia Guasto Alta</system:String>
+    <system:String x:Key="FaultThresholdLow">Soglia Guasto Bassa</system:String>
+    <system:String x:Key="AlarmThresholdHighHigh">Soglia Allarme Alta Alta</system:String>
+    <system:String x:Key="AlarmThresholdHigh">Soglia Allarme Alta</system:String>
+    <system:String x:Key="AlarmThresholdLow">Soglia Allarme Bassa</system:String>
+    <system:String x:Key="AlarmThresholdLowLow">Soglia Allarme Bassa Bassa</system:String>
+    <system:String x:Key="Sensor1AlarmThresholds">Soglia allarme Sensore 1</system:String>
+    <system:String x:Key="Sensor2AlarmThresholds">Soglia allarme Sensore 2</system:String>
+    <system:String x:Key="SensorThresholds">Impostazione Soglie sensori</system:String>
+    <system:String x:Key="Sensor1UpperThresholds">Soglia alta Sensore 1</system:String>
+    <system:String x:Key="Sensor2UpperThresholds">Soglia Alta Sensore 2</system:String>
+    <system:String x:Key="Sensor1LowerThresholds">Soglia Bassa Sensore 1</system:String>
+    <system:String x:Key="Sensor2LowerThresholds">Soglia Bassa Sensore 2</system:String>
+    <system:String x:Key="Channel_1a">Canale 1a</system:String>
+    <system:String x:Key="Channel_1b">Canale 1b</system:String>
+    <system:String x:Key="Channel_2a">Canale 2a</system:String>
+    <system:String x:Key="Channel_2b">Canale 2b</system:String>
+    <system:String x:Key="Channel_3a">Canale 3a</system:String>
+    <system:String x:Key="Channel_3b">Canale 3b</system:String>
+    <system:String x:Key="SimICCID">ICCID</system:String>
+    <system:String x:Key="SmsNumber">Numero</system:String>
+    <system:String x:Key="TotalFiles">file totali:</system:String>
+    <system:String x:Key="TotalFileSize">byte totali:</system:String>
+    <system:String x:Key="CommunicationWithGateway">Comunicazione con Concentratore</system:String>
+    <system:String x:Key="StartAffiliation">Avvio affiliazione</system:String>
+    <system:String x:Key="UIMessage_WarningGatewayCommunicationDisabled">ATTENZIONE: nonostante i parametri immessi il dispositivo non comunicherà con il concentratore</system:String>
+    <system:String x:Key="IsDiagnosticsToBeReset">Reset Diagnostica</system:String>
+    <system:String x:Key="IsMetrologicalLogToBeReset">Reset Log Metrologico</system:String>
+    <system:String x:Key="IsEventLogToBeReset">Reset Eventi</system:String>
+    <system:String x:Key="NotEnrolledDetectedListReset">Reset Lista Rilevati Non Arruolati</system:String>
+    <system:String x:Key="EnrolledDetectedListReset">Reset Lista Rilevati Arruolati</system:String>
+    <system:String x:Key="IsWhiteListToBeReset">Reset White List</system:String>
+    <system:String x:Key="UpdateFirmwareInformations">Informazioni aggiornamento firmware</system:String>
+    <system:String x:Key="CloneDevice">Clona Dispositivo</system:String>
+    <system:String x:Key="RevokeTSMActivation">Dismetti licenza</system:String>
+    <system:String x:Key="MessageAskContinueWithRevokingTSMActivation">La licenza TSML sarà dismessa. Continuare?</system:String>
+    <system:String x:Key="MessageAskContinueWithClosingValve">E' stato scelto di chiudere la valvola. Proseguire?</system:String>
+    <system:String x:Key="MessageAskContinueWithClosingSupply">E' stato scelto di chiudere la fornitura. Proseguire?</system:String>
+    <system:String x:Key="DeviceKeysNone">Nessuna chiave</system:String>
+    <system:String x:Key="DeviceKeysImported">Chiavi importate</system:String>
+    <system:String x:Key="DeviceKeysDownloaded">Chiavi dal server</system:String>
+    <system:String x:Key="DeviceKeysDefault">Chiavi di default</system:String>
+    <system:String x:Key="ImportSecurityKeyFromFile">Importa chiavi da file</system:String>
+    <system:String x:Key="NoDeviceKeyReceived">Nessuna chiave ricevuta</system:String>
+    <system:String x:Key="DeviceKeysAcquired">Chiavi acquisite</system:String>
+    <system:String x:Key="DeviceFirmwareNotReceived">Firmware non acquisito</system:String>
+    <system:String x:Key="DevicePreProtectedNotReceived">Pre-protetti non acquisiti</system:String>
+    <system:String x:Key="OneDeviceKeyDownloaded">N. 1 chiavi ricevute</system:String>
+    <system:String x:Key="KDLResourceKey">KDL</system:String>
+    <system:String x:Key="HashTagResourceKey">HashTag</system:String>
+    <system:String x:Key="FirmwareOriginChooser">Scelta Firmware</system:String>
+    <system:String x:Key="FileSystemOrigin">File System</system:String>
+    <system:String x:Key="ArchiveOrigin">Archivio</system:String>
+    <system:String x:Key="FirmwareArchive">Archivio firmware</system:String>
+    <system:String x:Key="UINumberOfElementsFoundFormat">elementi rilevati</system:String>
+    <system:String x:Key="UIAvailable">Disponibile</system:String>
+    <system:String x:Key="UIDownloadFromServer">Scarica da server</system:String>
+    <system:String x:Key="KeyC">KeyC</system:String>
+    <system:String x:Key="DownloadKeyC">Download KeyC</system:String>
+    <system:String x:Key="EnablingImageTransfer">Abilitazione trasferimento...</system:String>
+    <system:String x:Key="InitiatingImageTransfer">Inizializzazione trasferimento...</system:String>
+    <system:String x:Key="TrasferringImageBlockMask">Trasferimento blocco {0}/{1}...</system:String>
+    <system:String x:Key="TrasferringImageHBlockMask">Trasferimento blocco {0}/{1} del firmware H in corso...</system:String>
+    <system:String x:Key="TrasferringImageLBlockMask">Trasferimento blocco {0}/{1} del firmware L in corso...</system:String>
+    <system:String x:Key="CheckingImageTransferResult">Valutazione dei risultati...</system:String>
+    <system:String x:Key="VerifyingImageTransfer">Verifica immagine...</system:String>
+    <system:String x:Key="WaitForImageVerification">IMPORTANTE: è in corso la procedura di verifica del firmware trasferito. Attendere il completamento dell’operazione senza eseguire alcuna attività sul dispositivo</system:String>
+    <system:String x:Key="ActivatingImageTransfer">Attivazione immagine...</system:String>
+    <system:String x:Key="DownloadPreProtected">Download Pre-protetti</system:String>
+    <system:String x:Key="AcquireMessagesMask">Acquisiti {0} messaggi</system:String>
+    <system:String x:Key="ImageTransferResultVerificationFailed">Verifica immagine fallita</system:String>
+    <system:String x:Key="ImageTransferResultActivationFailed">Attivazione immagine fallita</system:String>
+    <system:String x:Key="UnknownVersion">Versione sconosciuta</system:String>
+    <system:String x:Key="Results">Risultati</system:String>
+    <system:String x:Key="MetrologicalEventLogToBeRead">Eventi Metrologici</system:String>
+    <system:String x:Key="EventLogToBeRead">Eventi</system:String>
+    <system:String x:Key="DailyLoadProfileToBeRead">Consumi giornalieri</system:String>
+    <system:String x:Key="UpTo">al</system:String>
+    <system:String x:Key="SelectItemsToBeRead">Selezionare le voci da leggere</system:String>
+    <system:String x:Key="EventiMetrologici">Eventi Metrologici</system:String>
+    <system:String x:Key="Eventi">Eventi</system:String>
+    <system:String x:Key="ConsumiGiornalieri">Consumi giornalieri</system:String>
+    <system:String x:Key="MetrologicalEventLogBookEntriesInUse">Eventi Metrologici</system:String>
+    <system:String x:Key="EventLogBookEntriesInUse">Eventi</system:String>
+    <system:String x:Key="NotEnrolledDetectedList">Lista Rilevati Non Arruolati</system:String>
+    <system:String x:Key="EnrolledDetectedList">Lista Rilevati Arruolati</system:String>
+    <system:String x:Key="WhiteList">White List</system:String>
+    <system:String x:Key="ElementiLetti">Elementi letti</system:String>
+    <system:String x:Key="VolumeUnitMeasureCustomFormat">Vb {0} (SMc)</system:String>
+    <system:String x:Key="TotalVolumeUnderAlarmUnitMeasureCustomFormat">Ve {0} (SMc)</system:String>
+    <system:String x:Key="DownloadingReadingsMask">Download {0}/{1}...</system:String>
+    <system:String x:Key="DownloadingSlaveReadingsMask">Download {0}/{1} (Log {2})...</system:String>
+    <system:String x:Key="DownloadingAlarmReadingsMask">Download {0}/{1} Allarmi...</system:String>
+    <system:String x:Key="DownloadingEventReadingsMask">Download {0}/{1} Eventi...</system:String>
+    <system:String x:Key="DownloadingMetrologicalEventReadingsMask">Download {0}/{1} Eventi metrologici...</system:String>
+    <system:String x:Key="DownloadingDailyLoadProfileReadingsMask">Download {0}/{1} Consumi giornalieri...</system:String>
+    <system:String x:Key="DownloadingWhiteListReadingsMask">Download {0}/{1} White List...</system:String>
+    <system:String x:Key="DownloadingBlackListReadingsMask">Download {0}/{1} Black List...</system:String>
+    <system:String x:Key="DownloadingEnrolledDetectedListReadingsMask">Download {0}/{1} Dispositivi Rilevati Arruolati...</system:String>
+    <system:String x:Key="DownloadingNotEnrolledDetectedListReadingsMask">Download {0}/{1} Dispositivi Rilevati Non Arruolati...</system:String>
+    <system:String x:Key="NoResultsFound">Nessun dato disponibile</system:String>
+    <system:String x:Key="Unknown">Sconosciuto</system:String>
+    <system:String x:Key="UnknownMask">Sconosciuto ({0})</system:String>
+    <system:String x:Key="MessageFirmwareActivateConfirm">Procedura di verifica completata.
+        Abilitare la porta ottica e premere il tasto &quot;Procedi&quot; per continuare con l&apos;aggiornamento firmware.</system:String>
+    <system:String x:Key="MessageEnigmaRestartAfterFirmwareActivationConfirm" xml:space="preserve">ATTENZIONE: prima del completamento ogni altra operazione sul dispositivo potrebbe causare errori.
+    E’ necessario quindi seguire la procedura, di seguito indicata:
+
+     - Attendere il completamento dell’aggiornamento indicato dallo spegnimento del led del dispositivo
+     - Attendere ulteriori 10 secondi senza eseguire operazioni sul dispositivo
+     - Riattivare la connessione Bluetooth sul dispositivo
+     - Verificare l’esito dell’attività premendo il tasto “Procedi”</system:String>
+    <system:String x:Key="TitleFirmwareActivateConfirm">Attivazione Firmware</system:String>
+    <system:String x:Key="CurrentStatus">Status attuale</system:String>
+    <system:String x:Key="NewStatus">Nuovo Status</system:String>
+    <system:String x:Key="AdvancedConfiguration">Configurazione avanzata</system:String>
+    <system:String x:Key="StatusNormal">Normale</system:String>
+    <system:String x:Key="StatusMaintenance">Manutenzione</system:String>
+    <system:String x:Key="StatusNotConfigured">Non configurato</system:String>
+    <system:String x:Key="OnLabel">IT:On</system:String>
+    <system:String x:Key="OffLabel">IT:Off</system:String>
+    <system:String x:Key="ResetOptions">Opzioni di reset</system:String>
+    <system:String x:Key="DigitalInput1">Valore ingresso digitale 1</system:String>
+    <system:String x:Key="DigitalInput2">Valore ingresso digitale 2</system:String>
+    <system:String x:Key="DigitalInputON">1</system:String>
+    <system:String x:Key="DigitalInputOFF">0</system:String>
+    <system:String x:Key="LogSlave3ToBeRead">Log 1</system:String>
+    <system:String x:Key="LogSlave3">Log 1</system:String>
+    <system:String x:Key="LogSlave4ToBeRead">Log 2</system:String>
+    <system:String x:Key="LogSlave4">Log 2</system:String>
+    <system:String x:Key="LogSlave5ToBeRead">Log 3</system:String>
+    <system:String x:Key="LogSlave5">Log 3</system:String>
+    <system:String x:Key="Log">Log</system:String>
+    <system:String x:Key="TotalVolumeVm">Totalizzatore corrente volumi Vm (Mc)</system:String>
+    <system:String x:Key="PressioneMediaBar">Pressione media (Bar)</system:String>
+    <system:String x:Key="Pressione">Pressione</system:String>
+    <system:String x:Key="StatoOrfano">Stato Orfano</system:String>
+    <system:String x:Key="PortataMediaConvertitaMC">Portata media convertita (Mc)</system:String>
+    <system:String x:Key="QBWithUnitMeasureMask">Portata convertita ({0})</system:String>
+    <system:String x:Key="PortataMediaMisurataMC">Portata media misurata (Mc)</system:String>
+    <system:String x:Key="QMWithUnitMeasureMask">Portata misurata ({0})</system:String>
+    <system:String x:Key="TemperaturaMedia">Temperatura media (°K)</system:String>
+    <system:String x:Key="Temperatura">Temperatura (°K)</system:String>
+    <system:String x:Key="TemperaturaCelsius">Temperatura (°C)</system:String>
+    <system:String x:Key="TracePressioneOraria">Trace pressione oraria</system:String>
+    <system:String x:Key="TraceQBOraria">Trace Qb oraria</system:String>
+    <system:String x:Key="TraceQMOraria">Trace Qm oraria</system:String>
+    <system:String x:Key="TraceTemperaturaOraria">Trace temperatura oraria</system:String>
+    <system:String x:Key="TraceVb">Trace Vb</system:String>
+    <system:String x:Key="TraceVm">Trace Vm</system:String>
+    <system:String x:Key="TraceVme">Trace Vme</system:String>
+    <system:String x:Key="BatteryModuloMisura">Batteria modulo misura (Autonomia residua)</system:String>
+    <system:String x:Key="BatteryModuloConversione">Batteria modulo conversione (Autonomia residua)</system:String>
+    <system:String x:Key="BatteryModuloRegistrazione">Batteria modulo registrazione dei dati (Autonomia residua)</system:String>
+    <system:String x:Key="BatteryModuloComunicazione">Batteria modulo comunicazione (Autonomia residua)</system:String>
+    <system:String x:Key="VersioneFWSelezionata">Versione FW selezionata</system:String>
+    <system:String x:Key="CurrentDiagnostic">Diagnostica corrente</system:String>
+    <system:String x:Key="MainPowerOutage">Mancanza alimentazione rete</system:String>
+    <system:String x:Key="GenericAlarm">Allarme Generico</system:String>
+    <system:String x:Key="NoConnectionConverter">Interruzione della connessione con emettitore o convertitore</system:String>
+    <system:String x:Key="FullMeteorologicalEventLog">Registro eventi metrologici pieno</system:String>
+    <system:String x:Key="MisalignedClock">Disallineamento clock</system:String>
+    <system:String x:Key="ConverterAlarm">Allarme Convertitore</system:String>
+    <system:String x:Key="TempOutOfRange">Temperatura fuori range</system:String>
+    <system:String x:Key="PressureOutOfRange">Pressione fuori range</system:String>
+    <system:String x:Key="FlowOutOfRange">Portata contatore fuori limite</system:String>
+    <system:String x:Key="ErrorValveClosing">Errore valvola in chiusura</system:String>
+    <system:String x:Key="ValveErrorOpening">Errore valvola in apertura</system:String>
+    <system:String x:Key="SetupIM">Setup Installatore/Manutentore</system:String>
+    <system:String x:Key="ChangingParametersOfAnyObject">Modifiche di parametri su qualsiasi oggetto</system:String>
+    <system:String x:Key="ResetWeatherEventsLog">Reset del registro degli eventi metrologici</system:String>
+    <system:String x:Key="ModifyParametersRelevantMetrologicamente">Modifica a parametri metrologicamente rilevanti</system:String>
+    <system:String x:Key="ValveManagement">Gestione della valvola</system:String>
+    <system:String x:Key="ChangingBattery">Cambio della Batteria</system:String>
+    <system:String x:Key="ClockSynchronization">Sincronizzazione orologio</system:String>
+    <system:String x:Key="DatabaseReset">Database reset</system:String>
+    <system:String x:Key="ChangingParametersAnyObjectPM1">Modifiche di parametri su qualsiasi oggetto del PM1</system:String>
+    <system:String x:Key="CommunicationType">Tipo comunicazione</system:String>
+    <system:String x:Key="RifTelefonico">Rif. telefonico</system:String>
+    <system:String x:Key="Statistics">Statistiche</system:String>
+    <system:String x:Key="ServerAddress">Indirizzo Server</system:String>
+    <system:String x:Key="Server">Server</system:String>
+    <system:String x:Key="RX">RX</system:String>
+    <system:String x:Key="TX">TX</system:String>
+    <system:String x:Key="DeviceStatus">Stato dispositivo</system:String>
+    <system:String x:Key="CrossCallDestination">Server da contattare</system:String>
+    <system:String x:Key="GsmSignalLastCom">Segnale radio ultima comunicazione (dBm)</system:String>
+    <system:String x:Key="PressureBar">Pressione (Bar)</system:String>
+    <system:String x:Key="SectionBatteryChangeDetails">Dettagli operazione</system:String>
+    <system:String x:Key="ExplorerPlusCambioBatteriaStephw1">E&apos; necessario sostituire la batteria quando compare l&apos;icona di batteria scarica sul display. L&apos;apparato dispone di due connettori (J5 e J6) per sostituire la batteria senza causare l&apos;entrata in stand-by.</system:String>
+    <system:String x:Key="ExplorerPlusCambioBatteriaStephw2">Aprire lo sportello, inserire la nuova batteria nel secondo connettore e rimuovere quella scarica. Quindi fissare la nuova batteria nell&apos;alloggiamento previsto e richiudere l&apos;apparato. A sostituzione avvenuta è necessario inizializzare nuovamente i dati di consumo per consentire il corretto calcolo dell&apos;autonomia rimanente.</system:String>
+    <system:String x:Key="ExplorerPlusCambioBatteriaStep1">Accendere il display premendo il tasto ENTER.</system:String>
+    <system:String x:Key="ExplorerPlusCambioBatteriaStep2">Premere nuovamente ENTER nella pagina principale dell&apos;interfaccia utente (la prima visualizzata).</system:String>
+    <system:String x:Key="ExplorerPlusCambioBatteriaStep3" xml:space="preserve">Inserire la password utente (di default 00 000001) quindi premere ENTER.&#x0a;NOTA: utilizzare il tasto ENTER per il posizionamento, i tasti freccia per la selezione del valore. </system:String>
+    <system:String x:Key="ExplorerPlusCambioBatteriaStep4">Premere nuovamente il tasto ENTER, quindi utilizzare i tasti freccia per posizionarsi sulla voce Menu &quot;Info Sistema&quot;. Premere il tasto ENTER per accedere.</system:String>
+    <system:String x:Key="ExplorerPlusCambioBatteriaStep5">Utilizzare i tasti freccia per posizionarsi sulla voce &quot;Utilizzo batt.&quot; quindi premere il tasto ENTER.</system:String>
+    <system:String x:Key="ExplorerPlusCambioBatteriaStep6">Premere nuovamente il tasto ENTER per confermare l&apos;azzeramento dell&apos;utilizzo della batteria: a questo punto l&apos;operazione di cambio batteria è conclusa.</system:String>
+    <system:String x:Key="TotalVolumeVme">Totalizzatore corrente volumi Vme (Mc)</system:String>
+    <system:String x:Key="VMWithUnitMeasureMask">Totalizzatore corrente volumi Vm ({0})</system:String>
+    <system:String x:Key="SelectBattery">Selezione batteria</system:String>
+    <system:String x:Key="SelectBatteries">Selezione batterie</system:String>
+    <system:String x:Key="BatteryM1CTR">Batteria modulo misura</system:String>
+    <system:String x:Key="BatteryM2CTR">Batteria modulo conversione</system:String>
+    <system:String x:Key="BatteryM3CTR">Batteria modulo registrazione</system:String>
+    <system:String x:Key="BatteryM4CTR">Batteria modulo comunicazione</system:String>
+    <system:String x:Key="Batteria0">Batteria principale</system:String>
+    <system:String x:Key="Batteria1">Batteria aggiuntiva</system:String>
+    <system:String x:Key="BatteryCapacity">Capacità batteria (mAh)</system:String>
+    <system:String x:Key="Capacity0">Capacità batteria principale</system:String>
+    <system:String x:Key="Capacity1">Capacità batteria aggiuntiva</system:String>
+    <system:String x:Key="BatteryChangeMaxDuration">Massima durata operazione (min)</system:String>
+    <system:String x:Key="PendingActivityinProgressBatteryChange">Cambio batteria in corso...</system:String>
+    <system:String x:Key="PendingActivityInProgressRemainingTime">Tempo residuo</system:String>
+    <system:String x:Key="PendingActivityInProgressRemainingTimeMask">{0}h {1}m {2}s</system:String>
+    <system:String x:Key="PendingActivityInProgressEndNow">TERMINA ADESSO</system:String>
+    <system:String x:Key="FirmwareTransferMode">Tipo di trasferimento</system:String>
+    <system:String x:Key="FirmwareUnitsActivationMode">Modalità</system:String>
+    <system:String x:Key="ResetCurrentDiagnosticWrite">Reset diagnostico corrente</system:String>
+    <system:String x:Key="BlackList">Black list</system:String>
+    <system:String x:Key="PM1Network">Affiliazione</system:String>
+    <system:String x:Key="AlarmsDatabaseDownload">Allarmi</system:String>
+    <system:String x:Key="AlarmsDatabase">Allarmi</system:String>
+    <system:String x:Key="EventsDatabaseDownload">Eventi</system:String>
+    <system:String x:Key="EventsDatabase">Eventi</system:String>
+    <system:String x:Key="txtEcoroperazioneConSigilloFisicoAperto" xml:space="preserve">
+Per eseguire questa operazione è necessario che il sigillo fisico sia aperto con sessione di configurazione aperta (icona chiave classica sul display).
+Per abilitare l'operazione:  
+
+Accendere il display quindi premere OK
+
+Posizionarsi sulla voce &quot;Configurazione&quot; quindi premere OK
+
+Inserire la password 0 0 000001 quindi premere OK
+
+Premere il pulsante/switch posto nella scheda processore e protetto da un carter
+        
+Terminata la procedura nel display verrà visualizzata una icona chiave classica. A questo punto è possibile eseguire l'operazione.</system:String>
+    <system:String x:Key="ExplorerMiniResetEventiPremessa">Per abilitare questa operazione è necessario agire sul Dip-Switch SW2 posto sotto protezione metrica.</system:String>
+    <system:String x:Key="ExplorerMiniResetEventiDescrizione" xml:space="preserve">
+Per accedervi è necessario:
+
+Rimuovere il vano batterie.
+
+Rimuovere il sigillo metrico adesivo posto a protezione dell'asola di accesso.
+
+Per abilitare l'operazione posizionare lo Switch 2.1 su OFF.
+
+Attenzione: l'apparato controlla gli switch solo con l'interfaccia utente attiva quindi premere il tasto operatore dopo aver modificato la configurazione.
+
+A questo punto è possibile eseguire l'operazione.</system:String>
+    <system:String x:Key="ExplorerPlusResetEventiPremessa">Per abilitare questa operazione è necessario agire sul Dip-Switch 1 posto sotto protezione metrica.</system:String>
+    <system:String x:Key="ExplorerPlusResetEventiDescrizione" xml:space="preserve">
+Per accedervi è necessario:
+
+Rimuovere il sigillo dello sportello.
+
+Rimuovere il sigillo adesivo, svitare la vite che blocca lo sportellino e rimuovere quest'ultimo.
+
+Per abilitare l'operazione posizionare lo Switch 1.1 su OFF.
+
+Attenzione: l'apparato controlla gli switch solo con l'interfaccia utente attiva quindi premere il tasto ENTER dopo aver modificato la configurazione.
+
+A questo punto è possibile eseguire l'operazione.</system:String>
+
+    <system:String x:Key="ItronCorusSwitchEventiPremessa">Per abilitare questa operazione è necessario agire sullo Switch di programmazione posto all'interno dell'unità Corus.</system:String>
+    <system:String x:Key="ItronCorusSwitchProgrammazioneAttivazione" xml:space="preserve">
+        Per accedervi è necessario:
+        
+        Aprire l'unità CORUS.
+        
+        Rimuovere il sigillo del coperchio metrologico bianco, situato sulla parte sinistra della scheda di I\O.
+        
+        Posizionare l'interruttore di programmazione su ON (in alto)
+        
+        A questo punto è possibile eseguire l'operazione da applicativo sw.
+        
+        NOTA: al termine dell'operazione mettere l'interruttore in OFF, riposizionare il coperchio metrologico, rimettere il sigillo e chiudere l'unità CORUS.</system:String>
+    <system:String x:Key="Log1TabHeader">Log 1</system:String>
+    <system:String x:Key="Log2TabHeader">Log 2</system:String>
+    <system:String x:Key="Log3TabHeader">Log 3</system:String>
+    <system:String x:Key="LoggerSettingDatabase">Impostazione Logger Database</system:String>
+    <system:String x:Key="LogRate">Frequenza (sec)</system:String>
+    <system:String x:Key="Strategy">Strategia</system:String>
+    <system:String x:Key="LoggerParameter1">Parametro 1</system:String>
+    <system:String x:Key="LoggerParameter2">Parametro 2</system:String>
+    <system:String x:Key="LoggerParameter3">Parametro 3</system:String>
+    <system:String x:Key="LoggerParameter4">Parametro 4</system:String>
+    <system:String x:Key="LoggerParameter5">Parametro 5</system:String>
+    <system:String x:Key="LoggerParameter6">Parametro 6</system:String>
+    <system:String x:Key="LoggerParameter7">Parametro 7</system:String>
+    <system:String x:Key="LoggerParameter8">Parametro 8</system:String>
+    <system:String x:Key="LoggerParameter9">Parametro 9</system:String>
+    <system:String x:Key="LoggerParameter10">Parametro 10</system:String>
+    <system:String x:Key="ValveClosingWarning">ATTENZIONE: con questa impostazione la valvola verrà chiusa!</system:String>
+    <system:String x:Key="AdvancedSettings">Impostazioni Avanzate</system:String>
+    <system:String x:Key="ExplorerMiniCambioBatteriaStephw1">Sostituire le batterie quando l'icona di batteria scarica appare sul display o è intercettato l'evento relativo. L'icona e l'evento relativo sono in comune tra le due batteria, per stabilire quale batteria è da sostituire controllare il tempo di utilizzo, in genere sarà necessario sostituire la batteria della sezione Modem più frequentemente di quella EVCD.</system:String>
+    <system:String x:Key="ExplorerMiniCambioBatteriaStephw2">Estrarre la batteria da sostituire premendo la clip sul lato sinistro del connettore. Non tentare la rimozione tirando il cavo.</system:String>
+    <system:String x:Key="ExplorerMiniCambioBatteriaStephw3">Le nuove batterie del modulo EVCD e del modulo modem devono essere collocate nell'apposito vano nella posizione descritta nell'immagine seguente:</system:String>
+    <system:String x:Key="ExplorerMiniCambioBatteriaStephw4">Nel caso in cui il pacco batterie della sezione modem sia doppio inserire la seconda batteria nel vano vuoto indicato nella figura precedente.</system:String>
+    <system:String x:Key="ExplorerMiniCambioBatteriaStephw5">Collegare il connettore della nuova batteria nel rispettivo alloggiamento previsto sull'apparato principale. I due connettori sono distinti per forma e polarizzati.</system:String>
+    <system:String x:Key="ExplorerMiniCambioBatteriaStephw6">ATTENZIONE: assicurarsi di indicare da terminale che le batterie sono state sostituite pena errore nel calcolo dell'autonomia residua. Selezionare pertanto le batterie sostituite, premere il tasto &quot;Procedi&quot; ed attendere il termine dell'attività: a questo punto l'operazione di cambio batteria è conclusa.</system:String>
+    <system:String x:Key="BatteryModem">Batteria Modem</system:String>
+    <system:String x:Key="BatteryEVCD">Batteria EVCD</system:String>
+    <system:String x:Key="ItronCorusCambioBatteriaStephw1" xml:space="preserve">
+        Quando la batteria giunge al termine della propria vita utile, deve essere sostituita in base alla procedura seguente che garantisce un funzionamento ininterrotto del prodotto:
+        
+        Non provocare cortocircuiti sulla nuova batteria: verrebbe danneggiata definitivamente.
+        
+        Controllare la tensione della nuova batteria: deve essere superiore a 3,6V.
+        
+        Aprire il coperchio della scatola.</system:String>
+    <system:String x:Key="ItronCorusCambioBatteriaStephw2" xml:space="preserve">
+        Connettere la nuova batteria al connettore libero (J7 o J8).
+        
+        Scollegare la vecchia batteria e toglierla dal supporto per la batteria.
+        
+        Collocare la nuova batteria nell'apposito supporto.
+        
+        Riprogrammare la durata della batteria al suo valore nominale:
+        
+        Premere OK per accendere il display.
+        
+        Posizionarsi sulla voce di menu &quot;CONFIG&quot; utilizzando le frecce destra/sinistra.
+    </system:String>
+    <system:String x:Key="ItronCorusCambioBatteriaStephw3">Posizionarsi sulla voce &quot;Alimentazione&quot; utilizzando le frecce su/giù quindi premere OK.</system:String>
+    <system:String x:Key="ItronCorusCambioBatteriaStephw4">Posizionarsi sulla voce &quot;Batteria&quot; utilizzando le frecce su/giù quindi premere OK.</system:String>
+    <system:String x:Key="ItronCorusCambioBatteriaStephw5">Inserire il valore nominale (1825 giorni): utilizzare i tasti sinistra/destra per la selezione della cifra ed i tasti su/giù per la selezione del valore. Premere OK per convalidare il valore inserito.</system:String>
+    <system:String x:Key="ItronCorusCambioBatteriaStephw6">Chiudere l'alloggiamento e controllare l'unità Corus: a questo punto l'operazione di cambio batteria è conclusa.</system:String>
+    <system:String x:Key="FiorentiniHMPrimaryBatteryChangeStep1Text1">Il dispositivo è dotato di due batterie: batteria principale HM-M e batteria del modulo di comunicazione HMCom.</system:String>
+    <system:String x:Key="FiorentiniHMPrimaryBatteryChangeStep1Text2">La batteria di HM-M è proporzionata per garantire un'autonomia superiore a 15 anni nelle normali condizioni ambientali ed operative e quindi non è necessario sostituirla. Se l'apparato è utilizzato in condizioni operative e/o ambientali molto differenti da quelle normali, potrebbe accadere che la batteria si esaurisca prima dei 15 anni previsti. Sostituire le batterie solo quando l'icona di batteria scarica appare sul display o è intercettato l'evento relativo.</system:String>
+    <system:String x:Key="FiorentiniHMPrimaryBatteryChangeStep1Text3">Premere il pulsante sottostante per avviare la procedura di sostituzione della batteria HM-M. Tale operazione è essenziale per porre il dispositivo nello stato &quot;Manutenzione&quot; quindi &quot;Sostituzione&quot;.</system:String>
+    <system:String x:Key="FiorentiniHMPrimaryBatteryChangeStep2Text1">Sostituire la batteria HM-M.</system:String>
+    <system:String x:Key="FiorentiniHMPrimaryBatteryChangeStep2Text2">Al reinserimento della batteria e conseguente power-up, la sostituzione della batteria deve essere confermata premendo sul pulsante sottostante. Tale operazione permetterà la reinizializzazione dei dati di consumo della batteria e la registrazione dell'evento di sostituzione della batteria.</system:String>
+    <system:String x:Key="FiorentiniHMBatteriaStephw5">Collegare il connettore della nuova batteria nel rispettivo alloggiamento previsto sull'apparato principale. I due connettori sono distinti per forma e polarizzati.</system:String>
+    <system:String x:Key="FiorentiniHMCommModuleBatteryChangeStep1Text1">Premere il pulsante sottostante per avviare la procedura di sostituzione della batteria HMComm. Tale operazione è necessaria per porre il dispositivo nello stato di &apos;Manutenzione&apos;.</system:String>
+    <system:String x:Key="FiorentiniHMCommModuleBatteryChangeStep2Text1">Sostituire la batteria HMComm.</system:String>
+    <system:String x:Key="FiorentiniHMCommModuleBatteryChangeStep2Text2">La sostituzione della batteria deve essere confermata premendo sul pulsante sottostante. Tale operazione permetterà la reinizializzazione dei dati di consumo della batteria e ripristinerà lo stato &apos;Normale&apos; nel dispositivo.</system:String>
+    <system:String x:Key="StartOperation">Inizia Operazione</system:String>
+    <system:String x:Key="InitializeChangedBattery">Inizializza batteria</system:String>
+    <system:String x:Key="CloneSettings">Impostazioni</system:String>
+    <system:String x:Key="CloneConfigurationParams">Parametri da clonare</system:String>
+    <system:String x:Key="ImportFile">File da importare</system:String>
+    <system:String x:Key="ExportFile">File da importare</system:String>
+    <system:String x:Key="MessageSelectParamatersToBeClone">Selezionare i parametri da clonare</system:String>
+    <system:String x:Key="RemoteClientReferences">Riferimenti client remoto</system:String>
+    <system:String x:Key="EnablingAutoconnect">Abilitazione connessione automatica</system:String>
+    <system:String x:Key="ValveConfigField">Impostazioni valvola</system:String>
+    <system:String x:Key="ValveStateField">Status valvola</system:String>
+    <system:String x:Key="BatteryChangeResetDlmsUnitsTimerFormat">{0}h {1}m {2}s</system:String>
+    <system:String x:Key="PM1TransmittingERPower">Potenza di trasmissione (dbm)</system:String>
+    <system:String x:Key="PM1TransmittingERPower2">Potenza di trasmissione - Radio 2 (dbm)</system:String>
+    <system:String x:Key="PM1TransmittingERPower3">Potenza di trasmissione - Radio 3 (dbm)</system:String>
+    <system:String x:Key="PM1TransmittingERPower4">Potenza di trasmissione - Radio 4 (dbm)</system:String>
+    <system:String x:Key="PM1TransmittingERPower5">Potenza di trasmissione - Radio 5 (dbm)</system:String>
+    <system:String x:Key="PM1TransmittingERPower6">Potenza di trasmissione - Radio 6 (dbm)</system:String>
+    <system:String x:Key="CommunicationSettings">Impostazioni comunicazione</system:String>
+    <system:String x:Key="Client1References">Riferimenti Client 1</system:String>
+    <system:String x:Key="Client2References">Riferimenti Client 2</system:String>
+    <system:String x:Key="FirmwareImageL">Firmware L</system:String>
+    <system:String x:Key="FirmwareImageH">Firmware H</system:String>
+    <system:String x:Key="InvalidFirmwareImageFileForFirmwareL">Il file selezionato non è un'immagine valida per il firmware L</system:String>
+    <system:String x:Key="InvalidFirmwareImageFileForFirmwareH">Il file selezionato non è un'immagine valida per il firmware H</system:String>
+    <system:String x:Key="ValidatingFirmware">Validazione firmware in corso...</system:String>
+    <system:String x:Key="ResettingDevice">Reset del dispositivo in corso...</system:String>
+    <system:String x:Key="VolumeSettings">Impostazione volumi</system:String>
+    <system:String x:Key="VolumesAlignmentExplorerPlus">Dettagli dell'operazione</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStepHw1" xml:space="preserve">La modifica dei parametri di &quot;Impostazioni contatori&quot;, oltre ai diritti di utente, è soggetta alla protezione di sigillo metrico.</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStepHw2" xml:space="preserve">
+Per accedervi è necessario:
+        
+Rimuovere il sigillo dello sportello.
+        
+Rimuovere il sigillo adesivo, svitare la vite che blocca lo sportellino e rimuovere quest'ultimo.
+
+Per abilitare l'operazione sarà necessario, in un secondo momento, premere il tasto Program (SW2).</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep1" xml:space="preserve">Accendere il display premendo il tasto ENTER.</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep2" xml:space="preserve">Premere nuovamente ENTER nella pagina principale dell'interfaccia utente (la prima visualizzata).</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep3" xml:space="preserve">
+Inserire la password utente (di default 00 000001) quindi premere ENTER.
+NOTA: utilizzare il tasto ENTER per il posizionamento, i tasti freccia per la selezione del valore.
+    </system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep4" xml:space="preserve">Premere nuovamente il tasto ENTER, quindi utilizzare i tasti freccia per posizionarsi sulla voce Menu &quot;Impostazioni&quot;. Premere il tasto ENTER per accedere.</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep5" xml:space="preserve">Utilizzare i tasti freccia per posizionarsi sulla voce &quot;Impost. Contator.&quot; quindi premere il tasto ENTER.</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep6" xml:space="preserve">Rimuovere il sigillo premendo il tasto Program (SW2) quindi premere ENTER per iniziare la procedura di impostazione.</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep7" xml:space="preserve">Impostare il Vm desiderato: utilizzare il tasto ENTER per il posizionamento, i tasti freccia per la selezione del valore.</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep8" xml:space="preserve">Premere 2 volte il tasto ENTER per concludere l'operazione di impostazione del Vm quindi premere ESC.</system:String>
+    <system:String x:Key="ExplorerPlusAllineamentoVmStep9">Premere il tasto ENTER per confermare il valore inserito: a questo punto l'operazione è conclusa.</system:String>
+    <system:String x:Key="ExplorerMiniTastoProgramPremessa">Per abilitare questa operazione è necessario agire sul tasto di programmazione SW1 posto sotto protezione metrica.</system:String>
+    <system:String x:Key="ExplorerMiniTastoProgramDescrizione" xml:space="preserve">
+Per accedervi è necessario:
+        
+Rimuovere il vano batterie.
+        
+Rimuovere il sigillo metrico adesivo posto a protezione dell'asola di accesso.
+
+Per abilitare l'operazione premere il tasto SW1 quindi verificare che sul display sia visualizzata la scritta CFG.
+        
+Attenzione: l'apparato controlla gli switch solo con l'interfaccia utente attiva quindi premere il tasto operatore dopo aver modificato la configurazione.
+        
+A questo punto è possibile eseguire l'operazione.</system:String>
+    <system:String x:Key="ExplorerPlusTastoProgramPremessa">Per abilitare questa operazione è necessario agire sul tasto di programmazione SW2 posto sotto protezione metrica.</system:String>
+    <system:String x:Key="ExplorerPlusTastoProgramDescrizione" xml:space="preserve">
+Per accedervi è necessario:
+        
+Rimuovere il sigillo dello sportello.
+        
+Rimuovere il sigillo adesivo, svitare la vite che blocca lo sportellino e rimuovere quest'ultimo.
+
+Per abilitare l'operazione premere il tasto SW2.
+        
+A questo punto è possibile eseguire l'operazione.</system:String>
+    <system:String x:Key="TecnosystemPitagoraTastoProgramPremessa">Per abilitare questa operazione è necessario agire sul tasto di programmazione posto sotto protezione metrica.</system:String>
+    <system:String x:Key="TecnosystemPitagoraTastoProgramDescrizione" xml:space="preserve">
+Per accedervi è necessario:
+        
+Rimuovere i sigilli metrici adesivi dello sportello.
+        
+Svitare le viti che bloccano lo sportello e rimuovere quest'ultimo.
+        
+Rimuovere il sigillo metrico adesivo applicato sul coperchio del tasto di programmazione, svitare la vite che blocca il coperchio e rimuovere quest'ultimo.
+
+Per abilitare l'operazione premere il tasto di programmazione per un paio di secondi.
+        
+A questo punto è possibile eseguire l'operazione.
+        
+NOTA: Una volta premuto il tasto di programmazione è possibile effettuare programmazioni per un tempo di 5 minuti, terminati i 5 minuti sarà necessario premere nuovamente il tasto per poter effettuare ulteriori modifiche ai parametri.
+    </system:String>
+    <system:String x:Key="AnalysisDataSetting">Impostazioni dati di analisi</system:String>
+    <system:String x:Key="N2">N2</system:String>
+    <system:String x:Key="CO2">CO2</system:String>
+    <system:String x:Key="H2">H2</system:String>
+    <system:String x:Key="CO">CO</system:String>
+    <system:String x:Key="RHOS">RHOS</system:String>
+    <system:String x:Key="GRGR">GRGR</system:String>
+    <system:String x:Key="HV">HV</system:String>
+    <system:String x:Key="TD">TD</system:String>
+    <system:String x:Key="PD">PD</system:String>
+    <system:String x:Key="TH">TH</system:String>
+    <system:String x:Key="ZFormula">Z Formula</system:String>
+    <system:String x:Key="ZSP">ZSP</system:String>
+    <system:String x:Key="BatteryType">Tipologia batteria</system:String>
+    <system:String x:Key="Next">Avanti</system:String>
+    <system:String x:Key="Back">Indietro</system:String>
+    <system:String x:Key="Finish">Termina</system:String>
+    <system:String x:Key="BatteryChangeDisplayName">Sostituzione Batteria</system:String>
+    <system:String x:Key="BatteryChangePrimaryModuleDisplayName">Cambio Batteria Primaria</system:String>
+    <system:String x:Key="BatteryChangePrimaryModuleStep1DisplayName">Step 1</system:String>
+    <system:String x:Key="BatteryChangePrimaryModuleStep2DisplayName">Step 2</system:String>
+    <system:String x:Key="BatteryChangeCommunicationModuleDisplayName">Cambio Batteria Modulo Comunicazione</system:String>
+    <system:String x:Key="BatteryChangeCommunicationModuleStep1DisplayName">Step 1</system:String>
+    <system:String x:Key="BatteryChangeCommunicationModuleStep2DisplayName">Step 2</system:String>
+    <system:String x:Key="Information">Informazione</system:String>
+    <system:String x:Key="LogRateMultipleOfValueSecondsMask">Il valore deve essere un multiplo di {0} secondi</system:String>
+    <system:String x:Key="CannotDefineLogParameterAfterUndefinedParameterErrorMessage">Non è possibile definire un parametro dopo uno non definito</system:String>
+    <system:String x:Key="CannotDefineTheSameLogParameterMoreThanOneTimeErrorMessage">Non è possibile definire un parametro più di una volta</system:String>
+    <system:String x:Key="MessageLogIsActive">Attivo</system:String>
+    <system:String x:Key="MeanValue">Valore medio</system:String>
+    <system:String x:Key="MaximumValue">Valore massimo</system:String>
+    <system:String x:Key="MinimumValue">Valore minimo</system:String>
+    <system:String x:Key="StandardDeviation">Deviazione standard</system:String>
+    <system:String x:Key="MessageUsingServerKeys">Utilizzo chiavi del server</system:String>
+    <system:String x:Key="HardwareConfiguration">Configurazione Hardware</system:String>
+    <system:String x:Key="SoftwareConfiguration">Configurazione Software</system:String>
+    <system:String x:Key="License">Licenza</system:String>
+    <system:String x:Key="NoDeviceConnected">Nessun dispositivo connesso!</system:String>
+    <system:String x:Key="MessageInfoNoDeviceConnected">
+        Per visualizzare i dati della vista è necessario connettere un dispositivo ed
+        avviare la procedura di rilevamento
+    </system:String>
+    <system:String x:Key="CloseValveAbbreviation">Chiudi valv.</system:String>
+    <system:String x:Key="OpenValveAbbreviation">Apri valv.</system:String>
+    <system:String x:Key="StartAffiliationAbbreviation">Affiliazione</system:String>
+    <system:String x:Key="CommunicationTestAbbreviation">Test com.</system:String>
+    <system:String x:Key="CtrFirmwareUpgradeFailed">Impossibile aggiornare il firmware, verificare i parametri inseriti</system:String>
+    <system:String x:Key="Sensor1AlarmStatus">Stato allarme Sensore 1</system:String>
+    <system:String x:Key="Sensor2AlarmStatus">Stato allarme Sensore 2</system:String>
+    <system:String x:Key="SensorAlarmStatusNormal">Normale</system:String>
+    <system:String x:Key="SensorAlarmStatusError">Errore</system:String>
+    <system:String x:Key="CalibrationValue">Pressione</system:String>
+    <system:String x:Key="Calibration">Calibrazione</system:String>
+    <system:String x:Key="DigitalInputsAlarmsAndEventsSettings">Impostazioni allarmi ingressi digitali</system:String>
+    <system:String x:Key="DigitalInputsAlarmDuration">Intervallo di tempo per il rientro dell'allarme (secondi)</system:String>
+    <system:String x:Key="DigitalOutputsSettings">Impostazioni Uscite Digitali</system:String>
+    <system:String x:Key="DigitalOutput1">Uscita digitale 1</system:String>
+    <system:String x:Key="DigitalOutput2">Uscita digitale 2</system:String>
+    <system:String x:Key="DigitalOutputMode">Modalità</system:String>
+    <system:String x:Key="DigitalOutputPrescaler">Prescaler</system:String>
+    <system:String x:Key="DigitalOutputVolumeIdentifier">Identificatore Volume</system:String>
+    <system:String x:Key="DigitalOutputCommandState">Stato Comando</system:String>
+    <system:String x:Key="DigitalOutputCommandLength">Lunghezza Comando (minuti)</system:String>
+    <system:String x:Key="DigitalOutputCommandPeriod">Periodo Comando (minuti)</system:String>
+    <system:String x:Key="DigitalOutputDiagMask">Diagnostica in output</system:String>
+    <system:String x:Key="VolumesAlignment">Allineamento Volumi</system:String>
+    <system:String x:Key="ImmediateClockAlignment">Allineamento Orologio Immediato</system:String>
+    <system:String x:Key="SimTelephoneNumber">Numero di telefono</system:String>
+    <system:String x:Key="PeriodicStrategyDelayBetweenCallsMinutes">Intervallo fra chiamate (minuti)</system:String>
+    <system:String x:Key="PeriodicStrategyDelayBetweenCallRetriesSeconds">Intervallo fra tentativi di chiamata (secondi)</system:String>
+    <system:String x:Key="PeriodicStrategyNumberOfCallRetries">Numero di tentativi</system:String>
+    <system:String x:Key="ClearVB">Azzera VB</system:String>
+    <system:String x:Key="ClearVERRVBE">Azzera VERR e VBE</system:String>
+    <system:String x:Key="Sensor">Sensore</system:String>
+    <system:String x:Key="StandardTemperature">Temperatura standard</system:String>
+    <system:String x:Key="StandardPressure">Pressione standard</system:String>
+    <system:String x:Key="ReferenceTemperature">Temperatura di riferimento</system:String>
+    <system:String x:Key="ReferenceTemperatureForDensity">Temperatura di riferimento per la densità</system:String>
+    <system:String x:Key="ReferencePressureForDensity">Pressione di riferimento per la densità</system:String>
+    <system:String x:Key="MaxNumberOfLogRecords">Numero massimo di record</system:String>
+    <system:String x:Key="LabelOperazioneConSigilloTastoProgFiorentini">Attenzione: prima di procedere con l'operazione è necessario agire sul pulsante di programmazione.</system:String>
+    <system:String x:Key="CalibrationStart">Avvia Calibrazione</system:String>
+    <system:String x:Key="MiniDLCalibrationStep1Text1">Per avviare la calibrazione premere il pulsante sottostante.</system:String>
+    <system:String x:Key="CalibrationInsertPoint">Inserisci</system:String>
+    <system:String x:Key="CompleteCalibration">Salva</system:String>
+    <system:String x:Key="MiniDLCalibrationStep4Text1">Per completare la calibrazione premere il pulsante sottostante.</system:String>
+    <system:String x:Key="MiniDLCalibrationModuleStep1DisplayName">Avvio</system:String>
+    <system:String x:Key="MiniDLCalibrationModuleStep2DisplayName">Primo Punto</system:String>
+    <system:String x:Key="MiniDLCalibrationModuleStep3DisplayName">Secondo Punto</system:String>
+    <system:String x:Key="MiniDLCalibrationModuleStep4DisplayName">Salvataggio</system:String>
+    <system:String x:Key="UnitMeasuresSettings">Impostazioni unità di misura</system:String>
+    <system:String x:Key="PressureUnitMeasures">Unità di misura Pressione</system:String>
+    <system:String x:Key="General">Generale</system:String>
+    <system:String x:Key="DigitalIO">I/O Digitali</system:String>
+    <system:String x:Key="AnalysisData">Dati analisi</system:String>
+    <system:String x:Key="ModemDiagnostics">Diagnostica Modem</system:String>
+    <system:String x:Key="SocketOpeningError">Errore apertura socket</system:String>
+    <system:String x:Key="SIMCardLock">Blocco SIM card</system:String>
+    <system:String x:Key="IncorrectPIN">PIN non corretto</system:String>
+    <system:String x:Key="NetworkNotFound">Rete non trovata</system:String>
+    <system:String x:Key="ModemClockSynchronizationFailed">Sincronizzazione orologio fallita</system:String>
+    <system:String x:Key="EventLogComplete">Log eventi pieno</system:String>
+    <system:String x:Key="EventLogEqualOrMoreThan90Percent">Log eventi &gt;= 90%</system:String>
+    <system:String x:Key="FCFWCRCError">Errore CRC firmware</system:String>
+    <system:String x:Key="FCParametersCRCError">Errore CRC parametri</system:String>
+    <system:String x:Key="ParamLogFull">Log parametri pieno</system:String>
+    <system:String x:Key="ParamLog90Percent">Log parametri pieno al 90%</system:String>
+    <system:String x:Key="DatabaseCorrupt">Database corrotto</system:String>
+    <system:String x:Key="IncorrectRemoteIP">IP remoto non corretto</system:String>
+    <system:String x:Key="GSMGPRSRegistrationFailure">Registrazione GSM/GPRS fallita</system:String>
+    <system:String x:Key="IncorrectRemotePort">Porta remota non corretta</system:String>
+    <system:String x:Key="NoRegistration">Nessuna registrazione</system:String>
+    <system:String x:Key="OtherSIMCardError">Errore SIM card</system:String>
+    <system:String x:Key="IncorrectPassword">Password non corretta</system:String>
+    <system:String x:Key="CCMBTimeSyncError">Errore sincronizzazione Ora CC/MB</system:String>
+    <system:String x:Key="OtherNetworkFailures">Errore di rete</system:String>
+    <system:String x:Key="NetworkNoConnection">Nessuna connessione di rete</system:String>
+    <system:String x:Key="BlinkaAuthenticationFailure">Blinka authentication failure</system:String>
+    <system:String x:Key="BlinkaError">Blinka errore</system:String>
+    <system:String x:Key="ExternalMemoryError">Errore memoria esterna</system:String>
+    <system:String x:Key="SelfCheckWDT">Self check (WDT)</system:String>
+    <system:String x:Key="StackError">Errore nello stack</system:String>
+    <system:String x:Key="ItronGallusCellChangeBatteryStep1Text1">Selezionare la batteria da sostituire e inserire la durata massima ammessa per l'operazione di sostituzione.</system:String>
+    <system:String x:Key="ItronGallusCellChangeBatteryStep2Text1" xml:space="preserve">- Rimuovere il sigillo dell'alloggiamento della batteria
+
+- Aprire l'alloggiamento della batteria
+
+- Sostituire la batteria
+
+- Chiudere l'alloggiamento della batteria
+
+- Apporre il sigillo
+
+- Premere il pulsante sottostante per inizializzare la batteria
+    </system:String>
+    <system:String x:Key="BatteryChangeItronGallusCellStep1DisplayName">Autorizzazione</system:String>
+    <system:String x:Key="BatteryChangeItronGallusCellStep2DisplayName">Inizializzazione</system:String>
+    <system:String x:Key="BatteryChangeDLMSUniTSStep1Text1">Selezionare la batteria da sostituire e inserire capacità iniziale e durata massima ammessa per l'operazione di sostituzione.</system:String>
+    <system:String x:Key="BatteryChangeDLMSUniTSStep2Text1" xml:space="preserve">- Rimuovere eventuale sigillo dell'alloggiamento della batteria
+
+- Aprire l'alloggiamento della batteria
+
+- Sostituire la batteria
+
+- Chiudere l'alloggiamento della batteria
+
+- Apporre eventuale sigillo
+
+- Premere il pulsante sottostante per terminare la procedura di sostituzione batteria o attendere il tempo previsto per l'attività come impostato precedentemente
+    </system:String>
+    <system:String x:Key="BatteryChangeDLMSUniTSStep1DisplayName">Autorizzazione</system:String>
+    <system:String x:Key="BatteryChangeDLMSUniTSStep2DisplayName">Sostituzione</system:String>
+    <system:String x:Key="BatteryChangeSamgasDLMSUniTSText1">Selezionare la batteria da sostituire, inserire la capacità della nuova batteria, la durata massima ammessa per l'operazione di sostituzione ed avviare l'operazione.
+        NOTA: al termine della durata massima prevista per l'operazione la batteria residua verrà automaticamente inizializzata dal dispositivo.
+    </system:String>
+    <system:String x:Key="Initialize">Inizializza</system:String>
+    <system:String x:Key="BatteryChangeItronRF1sVGDescriptiveText">Selezionare la batteria da cambiare e premere il pulsante sottostante</system:String>
+    <system:String x:Key="PercentualFormat">{0} %</system:String>
+    <system:String x:Key="NetworkCommunicationProtocol">Protocollo di rete</system:String>
+    <system:String x:Key="Measures">Misure</system:String>
+    <system:String x:Key="PrimaryDataClientNumber">Numero client DATI primario</system:String>
+    <system:String x:Key="SMSMainClientNumber">Numero client SMS principale</system:String>
+    <system:String x:Key="SMSAlarmsClientNumber">Numero client SMS allarmi</system:String>
+    <system:String x:Key="SMSPostcardsClientNumber">Numero client SMS cartoline</system:String>
+    <system:String x:Key="NetworkCouplingStrategy">Strategia di aggancio alla rete GSM</system:String>
+    <system:String x:Key="TelephoneOperatorRoamingCode">Codici roaming degli operatori telefonici</system:String>
+    <system:String x:Key="LastReadingOnChannel1">Ultima lettura canale di misura 1</system:String>
+    <system:String x:Key="LastReadingOnChannel2">Ultima lettura canale di misura 2</system:String>
+    <system:String x:Key="LastReadingOnChannel3">Ultima lettura canale di misura 3</system:String>
+    <system:String x:Key="LastReadingOnChannel4">Ultima lettura canale di misura 4</system:String>
+    <system:String x:Key="LastReadingOnChannel5">Ultima lettura canale di misura 5</system:String>
+    <system:String x:Key="LastReadingOnChannel6">Ultima lettura canale di misura 6</system:String>
+    <system:String x:Key="LastReadingOnChannel7">Ultima lettura canale di misura 7</system:String>
+    <system:String x:Key="LastReadingOnChannel8">Ultima lettura canale di misura 8</system:String>
+    <system:String x:Key="LastReadingOnChannel9">Ultima lettura canale di misura 9</system:String>
+    <system:String x:Key="LastReadingOnChannel10">Ultima lettura canale di misura 10</system:String>
+    <system:String x:Key="LastReadingOnChannel11">Ultima lettura canale di misura 11</system:String>
+    <system:String x:Key="LastReadingOnChannel12">Ultima lettura canale di misura 12</system:String>
+    <system:String x:Key="RefreshInterval">Intervallo di aggiornamento</system:String>
+    <system:String x:Key="DeviceWorkingModeValue">Modalità di lavoro</system:String>
+    <system:String x:Key="PowerSupplyModeValue">Tipo di alimentazione</system:String>
+    <system:String x:Key="RealTime">Real time</system:String>
+    <system:String x:Key="ChannelsConfiguration">Impostazioni canale</system:String>
+    <system:String x:Key="ChannelConfigurationDisabledFormat">{0} (il canale è disabilitato)</system:String>
+    <system:String x:Key="Channel1Configuration">Canale 1</system:String>
+    <system:String x:Key="Channel2Configuration">Canale 2</system:String>
+    <system:String x:Key="Channel3Configuration">Canale 3</system:String>
+    <system:String x:Key="Channel4Configuration">Canale 4</system:String>
+    <system:String x:Key="Channel5Configuration">Canale 5</system:String>
+    <system:String x:Key="Channel6Configuration">Canale 6</system:String>
+    <system:String x:Key="Channel7Configuration">Canale 7</system:String>
+    <system:String x:Key="Channel8Configuration">Canale 8</system:String>
+    <system:String x:Key="Channel9Configuration">Canale 9</system:String>
+    <system:String x:Key="Channel10Configuration">Canale 10</system:String>
+    <system:String x:Key="Channel11Configuration">Canale 11</system:String>
+    <system:String x:Key="Channel12Configuration">Canale 12</system:String>
+    <system:String x:Key="Postcard">Cartolina</system:String>
+    <system:String x:Key="PostCardReason">Causale cartolina</system:String>
+    <system:String x:Key="BatteryPercent">Percentuale Batteria Residua</system:String>
+    <system:String x:Key="MissingBatteries">Batteria non presente</system:String>
+    <system:String x:Key="PostcardSMS">SMS Cartolina</system:String>
+    <system:String x:Key="DeviceChannelConfigurationMask">Stato: {0} - Intervallo: {1} sec - Soglia minima attivazione allarme: {2}</system:String>
+    <system:String x:Key="DeviceWithoutSoftwareLicenseMask" xml:space="preserve">Il dispositivo con matricola {0} non ha superato il test della licenza software. Contattare
+        l'amministratore di sistema per aggiornare la licenza software.</system:String>
+    <system:String x:Key="SimOnChip">Sim on chip</system:String>
+    <system:String x:Key="ChannelInactiveOrAbsent">Disattivato/Non presente</system:String>
+    <system:String x:Key="LastDeviceConnectionWithSAC">Ultima connessione al SAC</system:String>
+    <system:String x:Key="ConnectionsToSAC">Connessioni al SAC</system:String>
+    <system:String x:Key="LastDeviceConnectionToSACToday">Ultima connessione odierna</system:String>
+    <system:String x:Key="NoDeviceConnectionToSACReceived">Nessuna connessione ricevuta</system:String>
+    <system:String x:Key="UnableToConnectToWebService">Impossibile collegarsi al web service</system:String>
+    <system:String x:Key="Idn">Idn</system:String>
+    <system:String x:Key="EnumeratingCommPorts">Rilevamento porte COM...</system:String>
+    <system:String x:Key="ExportToCsv">Esporta su CSV</system:String>
+    <system:String x:Key="OpenFolder">Apri cartella</system:String>
+    <system:String x:Key="OperationCompleted">Operazione completata</system:String>
+    <system:String x:Key="CsvExportCompletedWithPath" xml:space="preserve">Operazione di esportazione completata con successo!
+    Percorso di salvataggio {0}</system:String>
+    <system:String x:Key="SamplingInterval">Intervallo campionamento (sec)</system:String>
+    <system:String x:Key="ACFrequencyAlgorithmInterval">Intervallo algoritmo frequenza AC (sec)</system:String>
+    <system:String x:Key="MinimumThresholdAlarmActivation">Soglia minima attivazione allarme (V)</system:String>
+    <system:String x:Key="Channel1ConfigurationHeader">Ch. 1</system:String>
+    <system:String x:Key="Channel2ConfigurationHeader">Ch. 2</system:String>
+    <system:String x:Key="Channel3ConfigurationHeader">Ch. 3</system:String>
+    <system:String x:Key="Channel4ConfigurationHeader">Ch. 4</system:String>
+    <system:String x:Key="Channel5ConfigurationHeader">Ch. 5</system:String>
+    <system:String x:Key="Channel6ConfigurationHeader">Ch. 6</system:String>
+    <system:String x:Key="Channel7ConfigurationHeader">Ch. 7</system:String>
+    <system:String x:Key="Channel8ConfigurationHeader">Ch. 8</system:String>
+    <system:String x:Key="Channel9ConfigurationHeader">Ch. 9</system:String>
+    <system:String x:Key="Channel10ConfigurationHeader">Ch. 10</system:String>
+    <system:String x:Key="Channel11ConfigurationHeader">Ch. 11</system:String>
+    <system:String x:Key="Channel12ConfigurationHeader">Ch. 12</system:String>
+    <system:String x:Key="GeoPosition">Posizione GPS (latitudine, longitudine)</system:String>
+    <system:String x:Key="ModemDiagnosticsRealTime">Diag. modem</system:String>
+    <system:String x:Key="RestorepreviousFirmwareVersion">FW Precedente</system:String>
+    <system:String x:Key="AuthorityCode">Codice autorità</system:String>
+    <system:String x:Key="EnigmaDiscoDescriptionMask">Attributo: {0}, Shunt Interno: {1}, Shunt Esterno: {2}</system:String>
+    <system:String x:Key="CustomerCode">Codice cliente</system:String>
+    <system:String x:Key="ModemStatus">Stato Modem</system:String>
+    <system:String x:Key="ModemConfigurationStatus">Stato di configurazione del modem</system:String>
+    <system:String x:Key="AlarmCH1DC">Allarme CH1 DC</system:String>
+    <system:String x:Key="AlarmCH2DC">Allarme CH2 DC</system:String>
+    <system:String x:Key="AlarmCH3DC">Allarme CH3 DC</system:String>
+    <system:String x:Key="AlarmCH4DC">Allarme CH4 DC</system:String>
+    <system:String x:Key="AlarmCH1AC">Allarme CH1 AC</system:String>
+    <system:String x:Key="AlarmCH2AC">Allarme CH2 AC</system:String>
+    <system:String x:Key="AlarmCH3AC">Allarme CH3 AC</system:String>
+    <system:String x:Key="AlarmCH4AC">Allarme CH4 AC</system:String>
+    <system:String x:Key="AlarmCHOff">Allarme CH Off</system:String>
+    <system:String x:Key="AlarmCHFreq">Allarme CH Freq</system:String>
+    <system:String x:Key="AlarmDiagnostics">Allarme Diagnostica</system:String>
+    <system:String x:Key="AlarmBattery">Allarme Batteria</system:String>
+    <system:String x:Key="AlarmEXTPowerline">Allarme EXT Power Line</system:String>
+    <system:String x:Key="AlarmPermanentData">Allarme Permanent Data</system:String>
+    <system:String x:Key="HardwareFailure">Anomalia Hardware</system:String>
+    <system:String x:Key="Alarm16">Allarme 16</system:String>
+    <system:String x:Key="EnigmaReadChannel1Description">Canale 1 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel2Description">Canale 2 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel3Description">Canale 3 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel4Description">Canale 4 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel5Description">Canale 5 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel6Description">Canale 6 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel7Description">Canale 7 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel8Description">Canale 8 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel9Description">Canale 9 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel10Description">Canale 10 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel11Description">Canale 11 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="EnigmaReadChannel12Description">Canale 12 (intervallo, soglia minima attivazione, soglia massima attivazione allarme)</system:String>
+    <system:String x:Key="ChannelConfigurationStatusEnabled">ON</system:String>
+    <system:String x:Key="ChannelConfigurationStatusDisabled">OFF</system:String>
+    <system:String x:Key="SamplingIntervalMask">{0} sec</system:String>
+    <system:String x:Key="EndOfMetrologicalDay">Fine della giornata metrologica</system:String>
+    <system:String x:Key="ActivityWarningOnDeviceStatusNOMN" xml:space="preserve" >ATTENZIONE:
+Per poter programmare con successo i parametri di questa scheda è necessario che il dispositivo sia in stato "Manutenzione" o "Normale".
+Eseguire l'attività "Nuova installazione" oppure impostare lo stato dalla scheda "Impostazioni avanzate"</system:String>
+    <system:String x:Key="ActivityWarningOnDeviceStatusNCMN" xml:space="preserve">ATTENZIONE:
+Per poter programmare con successo i parametri di questa scheda è necessario che il dispositivo sia in stato "Manutenzione" o "Non configurato".
+Impostare lo stato dalla schermata "Impostazioni avanzate"</system:String>
+    <system:String x:Key="ActivityWarningMustRefreshDevice" xml:space="preserve" >ATTENZIONE:
+Per poter programmare con successo i parametri di questa scheda è necessario effettuare una lettura del dispositivo attraverso il pulsante "Aggiorna"</system:String>
+    <system:String x:Key="LastUploadFirmwareStatus">Stato ultimo caricamento firmware</system:String>
+    <system:String x:Key="MessageAskRestorePreviousFirmwareVersion">Ripristinare la versione precedente del firmware?</system:String>
+    <system:String x:Key="MessageEnigmaFirmwareUpgradeReconnectAndCheck">Connettersi al dispositivo e verificare la versione firmware</system:String>
+    <system:String x:Key="MessageConnectionAttemptMask">Tentativo di connessione {0}</system:String>
+    <system:String x:Key="MessageEnableBluetoothOnTheDevice">Abilitare il Bluetooth sul dispositivo</system:String>
+    <system:String x:Key="MessageEnigmaFirmwareVersionInvalidFormat" xml:space="preserve">Il formato della versione firmware non è valido.
+ Utilizzare il seguente: X.Y.Z (esempio: 0.1.19)
+- X deve essere &lt;= 255
+- Y deve essere &lt;= 255
+- Z deve essere &lt;= 4294967295</system:String>
+    <system:String x:Key="MaximumThresholdAlarmActivation">Soglia massima attivazione allarme</system:String>
+    <system:String x:Key="LastGSMSignaldBm">Ultimo segnale GSM (dBm)</system:String>
+    <system:String x:Key="MeterItaliaCambioBatteriaStep1" xml:space="preserve">Prima di procedere al cambio batteria accertarsi che il dispositivo sia spento e la porta ottica scollegata .
+Aprire quindi il dispositivo e procedere al cambio batteria. NOTA: Il pacco batteria alimenta sia il convertirore che il modem.</system:String>
+    <system:String x:Key="MeterItaliaCambioBatteriaStep2" xml:space="preserve">ATTEZIONE: assicurarsi di indicare da terminale che le batterie sono state sostituite pena errori nel calcolo dell'autonomia residua. 
+Per procedere con quest'ultima operazione è necessario che il sigillo fisico sia aperto con sessione di configurazione aperta (icona chiave classica sul display):        
+- Accendere il display quindi premere OK      
+- Posizionarsi sulla voce Configurazione quindi premere OK      
+- Inserire la password 0 0 000001 quindi premere OK        
+- Premere il pulsante /switch posto nella scheda processore e protetto da un carter</system:String>
+    <system:String x:Key="MeterItaliaCambioBatteriaStep3" xml:space="preserve">Terminata la procedura nel display verrà visualizzata una icona chiave classica. A questo punto è possibile indicare da terminale la sostituzione delle batterie premendo 
+il bottone "Procedi". 
+Al termine dell'attività l'operazione di cambio batteria è conclusa.</system:String>
+    <system:String x:Key="VolumetricCorrection">Impostazioni correttore di volume</system:String>
+    <system:String x:Key="PulseWeightVM">Peso impulsi volumi misurati (mc/imp)</system:String>
+    <system:String x:Key="AssociatedMeterSize">Calibro (portata massima)</system:String>
+    <system:String x:Key="GasAnalysisData">Impostazioni dati analisi gas</system:String>
+    <system:String x:Key="CO2CTR">Concentrazione CO2 (%)</system:String>
+    <system:String x:Key="H2CTR">Concentrazione H2 (%)</system:String>
+    <system:String x:Key="PCSCTR">Potere calorico superiore (MJ/mc)</system:String>
+    <system:String x:Key="DGasCTR">Densità relativa all’aria</system:String>
+    <system:String x:Key="Attribute">Attributo</system:String>
+    <system:String x:Key="InternalShunt">Shunt Interno</system:String>
+    <system:String x:Key="ExternalShunt">Shunt Esterno</system:String>
+    <system:String x:Key="ContinuousLogEnabled">Abilita log continuo con frequenza pari al campo "Intervallo di campionamento" configurato</system:String>
+    <system:String x:Key="LogSettings">Impostazioni Log</system:String>
+    <system:String x:Key="MessagePressButtonOnDeviceForActivityWarning"  xml:space="preserve">ATTENZIONE:
+Dopo aver eseguito la configurazione, per chiamare il centro, premere il pulsante del dispositivo</system:String>
+    <system:String x:Key="SupplyOutputState">Stato della fornitura</system:String>
+    <system:String x:Key="SupplyControlState">Stato controllo della fornitura</system:String>
+    <system:String x:Key="Supply">Fornitura</system:String>
+    <system:String x:Key="ConfigureSupply">Gestione fornitura</system:String>
+    <system:String x:Key="CloseSupplyAbbreviation">Chiudi forn.</system:String>
+    <system:String x:Key="OpenSupplyAbbreviation">Apri forn.</system:String>
+    <system:String x:Key="POD">ID utenza</system:String>
+    <system:String x:Key="MeteringPointID">ID utenza</system:String>
+    <system:String x:Key="StandardEvents">Eventi Standard</system:String>
+    <system:String x:Key="PowerContractEvents">Eventi di modifica contrattuale della potenza</system:String>
+    <system:String x:Key="FirmwareEvents">Eventi firmware</system:String>
+    <system:String x:Key="SynchronizationEvents">Eventi di sincronizzazione</system:String>
+    <system:String x:Key="ConfigurationEvents">Eventi di configurazione</system:String>
+    <system:String x:Key="DisconnectControlEvents">Eventi dello stato della fornitura</system:String>
+    <system:String x:Key="PowerFailuresEvents">Eventi di variazione di tensione (inizio)</system:String>
+    <system:String x:Key="QualityOfServiceEvents">Eventi variazione di tensione (fine)</system:String>
+    <system:String x:Key="FraudEvents">Eventi di rilevamento frode</system:String>
+    <system:String x:Key="DemandManagementEvents">Eventi di gestione della richiesta</system:String>
+    <system:String x:Key="CommonEvents">Eventi di comunicazione</system:String>
+    <system:String x:Key="DownloadingStandardEvents">Download eventi standard...</system:String>
+    <system:String x:Key="DownloadingPowerContractEvents">Download eventi di modifica contrattuale della potenza...</system:String>
+    <system:String x:Key="DownloadingFirmwareEvents">Download eventi firmware...</system:String>
+    <system:String x:Key="DownloadingSynchronizationEvents">Download eventi di sincronizzazione...</system:String>
+    <system:String x:Key="DownloadingConfigurationEvents">Download eventi di configurazione...</system:String>
+    <system:String x:Key="DownloadingDisconnectControlEvents">Download eventi dello stato della fornitura...</system:String>
+    <system:String x:Key="DownloadingPowerQualityEvents">Download eventi variazione di tensione (inizio)...</system:String>
+    <system:String x:Key="DownloadingFinishedPowerQualityEvents">Download eventi variazione di tensione (fine)...</system:String>
+    <system:String x:Key="DownloadingFraudDetectionEvents">Download eventi di rilevamento frode...</system:String>
+    <system:String x:Key="DownloadingDemandManagementEvents">Download eventi di gestione della richiesta...</system:String>
+    <system:String x:Key="DownloadingCommonEvents">Download eventi di comunicazione...</system:String>
+    <system:String x:Key="PushFrequency1hhmmss">Frequenza di Push (hh:mm:ss)</system:String>
+    <system:String x:Key="PushFrequency2hhmmss">Frequenza di Push 2 (hh:mm:ss)</system:String>
+    <system:String x:Key="TraceLoadProfilePeriod">Periodo curve di carico (sec)</system:String>
+    <system:String x:Key="LoggerSettings">Impostazioni Logger</system:String>
+    <system:String x:Key="DownloadingMonthlyLoad">Download totalizzatori mensili...</system:String>
+    <system:String x:Key="DownloadingTraceLoad">Download curve di carico...</system:String>
+    <system:String x:Key="DownloadingDailyLoad">Download totalizzatori giornalieri...</system:String>
+    <system:String x:Key="TotalSecondsSuffix">secondi totali</system:String>
+    <system:String x:Key="MessageEndDateTimeMustBeGreaterOrEqualToBeginDateTime">La data di termine deve essere successiva o uguale a quella di inizio</system:String>
+    <system:String x:Key="MonthlyEnergySamples">Totalizzatori mensili</system:String>
+    <system:String x:Key="TraceEnergySamples">Curve di carico</system:String>
+    <system:String x:Key="DailyEnergySamples">Totalizzatori giornalieri</system:String>
+    <system:String x:Key="ModemNetworkStatus">Stato connessione modem</system:String>
+    <system:String x:Key="RadioSignalQuality">Qualità del segnale radio</system:String>
+    <system:String x:Key="EnableModem">Abilita Modem</system:String>
+    <system:String x:Key="ExportPath">Percorso di esportazione</system:String>
+    <system:String x:Key="ResultNumber">Numero di elementi letti: {0}</system:String>
+    <system:String x:Key="NoDataAvailable">Nessun dato disponibile</system:String>
+    <system:String x:Key="SiconiaNBIoTCommModuleBatteryChangeStep1Text1">Premere il pulsante sottostante per avviare la procedura di sostituzione del modulo di comunicazione. Tale operazione è necessaria per autorizzare il cambio batteria.</system:String>
+    <system:String x:Key="SiconiaNBIoTCommModuleBatteryChangeStep2Text1" xml:space="preserve">Aprire lo sportellino e procedere alla sostituzione della batteria del modulo di comunicazione come segue:
+1) Scollegare la batteria da sostituire
+2) Sostituire la batteria vecchia e collegare la batteria nuova
+3) Chiudere lo sportellino
+    </system:String>
+    <system:String x:Key="SiconiaNBIoTCommModuleBatteryChangeStep2Text2">La sostituzione della batteria deve essere confermata premendo sul pulsante sottostante. Tale operazione permetterà la reinizializzazione dei dati di consumo della batteria.</system:String>
+    <system:String x:Key="SettingsOnOpenedValve">Push Scheduler 2 (valv. Aperta e Chiusa) ​</system:String>
+    <system:String x:Key="SettingsOnClosedValve">Push Scheduler 1 (solo valv. Chiusa)</system:String>
+    <system:String x:Key="SettingsOnOrphanState">Push Scheduler 4 (Stato Orfano)</system:String>
+    <system:String x:Key="IsSchedule1Enabled">Schedulazione 1</system:String>
+    <system:String x:Key="IsSchedule2Enabled">Schedulazione 2</system:String>
+    <system:String x:Key="IsSchedule3Enabled">Schedulazione 3</system:String>
+    <system:String x:Key="IsSchedule4Enabled">Schedulazione 4</system:String>
+    <system:String x:Key="General_Year">Anno</system:String>
+    <system:String x:Key="General_Month">Mese</system:String>
+    <system:String x:Key="General_DayOfMonth">Giorno del mese​</system:String>
+    <system:String x:Key="General_DayOfWeek">Giorno della settimana</system:String>
+    <system:String x:Key="AllYears">Tutti</system:String>
+    <system:String x:Key="OtherYearFormat">Altro ({0})</system:String>
+    <system:String x:Key="AllDays">Tutti</system:String>
+    <system:String x:Key="PenultimateDayOfMonth">Penultimo giorno del mese</system:String>
+    <system:String x:Key="LastDayOfMonth">Ultimo giorno del mese</system:String>
+    <system:String x:Key="EverydayOfTheMonthFromBeginningOfTheMonth">Intervallo dal 1 del mese</system:String>
+    <system:String x:Key="EverydayOfTheMonthFromSecondDayOfTheMonth">Intervallo dal 2 del mese</system:String>
+    <system:String x:Key="EverydayOfTheMonthFromThirdDayOfTheMonth">Intervallo dal 3 del mese</system:String>
+    <system:String x:Key="EndOfBillingPeriod">Alla fine del periodo di fatturazione</system:String>
+    <system:String x:Key="IntervalPeriod">Periodo di intercorrenza</system:String>
+    <system:String x:Key="GeneralDayOfWeekNameMonday">Lunedì</system:String>
+    <system:String x:Key="GeneralDayOfWeekNameTuesday">Martedì</system:String>
+    <system:String x:Key="GeneralDayOfWeekNameWednesday">Mercoledì</system:String>
+    <system:String x:Key="GeneralDayOfWeekNameThursday">Giovedì</system:String>
+    <system:String x:Key="GeneralDayOfWeekNameFriday">Venerdì</system:String>
+    <system:String x:Key="GeneralDayOfWeekNameSaturday">Sabato</system:String>
+    <system:String x:Key="GeneralDayOfWeekNameSunday">Domenica</system:String>
+    <system:String x:Key="AllMonths">Tutti</system:String>
+    <system:String x:Key="GeneralMonthSummerTimeStart">Inizio ora legale</system:String>
+    <system:String x:Key="GeneralMonthEndOfSummerTime">Inizio ora legale</system:String>
+    <system:String x:Key="GeneralMonthNameJanuary">Gennaio</system:String>
+    <system:String x:Key="GeneralMonthNameFebruary">Febbraio</system:String>
+    <system:String x:Key="GeneralMonthNameMarch">Marzo</system:String>
+    <system:String x:Key="GeneralMonthNameApril">Aprile</system:String>
+    <system:String x:Key="GeneralMonthNameMay">Maggio</system:String>
+    <system:String x:Key="GeneralMonthNameJune">Giugno</system:String>
+    <system:String x:Key="GeneralMonthNameJuly">Luglio</system:String>
+    <system:String x:Key="GeneralMonthNameAugust">Agosto</system:String>
+    <system:String x:Key="GeneralMonthNameSeptember">Settembre</system:String>
+    <system:String x:Key="GeneralMonthNameOctober">Ottobre</system:String>
+    <system:String x:Key="GeneralMonthNameNovember">Novembre</system:String>
+    <system:String x:Key="GeneralMonthNameDecember">Dicembre</system:String>
+    <system:String x:Key="NumberOfActivations">Numero di attivazioni</system:String>
+    <system:String x:Key="TotalTimeOfActivity">Tempo totale di attività (sec)</system:String>
+    <system:String x:Key="NumberOfNetworkRegistrations">Numero registrazioni sulla rete</system:String>
+    <system:String x:Key="TotalTimeSpentInNetworkRegistration">Tempo totale di registrazione (sec)</system:String>
+    <system:String x:Key="NumberOfSentBytes">Numero byte inviati</system:String>
+    <system:String x:Key="NumberOfReceivedBytes">Numero byte ricevuti</system:String>
+    <system:String x:Key="TotalTimeSpentInDeepSleep">Tempo totale in Deep Sleep (sec)</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult">Dettaglio esito</system:String>
+
+    <system:String x:Key="GsmStatusComTestDetailResult_0x00">Modem start-up</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x10">Nd</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x20">Modem start-up o SIM in errore</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x30">Nd</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x40">Trame Push inviate in rete (stato temporaneo se PSM ON)</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x50">Tentativo di comunicazione in errore (o errore di configurazione)</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x60">Nd</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x70">Nd</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x80">Nd</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0x90">Nd</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0xA0">(SIM) PIN errato</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0xC0">Rete NBIoT collegata ma trama Push non inviata</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0xD0">Trama Push inviata in rete e PSM attivo</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0xD1">Trama Push inviata in rete ma PSM inattivo</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0xD2">Tentativo di connessione negato</system:String>
+    <system:String x:Key="GsmStatusComTestDetailResult_0xD3">Trama Push inviata ma errore di perdita PDP Context</system:String>
+
+    <system:String x:Key="TotalTimeSpentInPaging">Tempo totale Paging (sec)</system:String>
+    <system:String x:Key="NumberOfReceivedFirmwarePacket">Numero pacchetti ricevuti</system:String>
+    <system:String x:Key="NetworkStatusCommunicationSession">Sessione di comunicazione</system:String>
+    <system:String x:Key="NetworkStatusConnectionState">Connessione alla rete</system:String>
+    <system:String x:Key="NetworkStatusStrategy">Strategia in uso</system:String>
+    <system:String x:Key="LteEcl">ECL</system:String>
+    <system:String x:Key="LteRSRP">Segnale radio RSRP (dBm)</system:String>
+    <system:String x:Key="LteRSRQ">Segnale radio RSRQ (dB)</system:String>
+    <system:String x:Key="RadioSignalNotKnownOrNotDetectable">Assente o non rilevabile</system:String>
+    <system:String x:Key="SelectedManualCommunicationDelay">Ritardo di chiamata (sec)</system:String>
+    <system:String x:Key="ManualCommunicationPushIndex">Push da inviare</system:String>
+    <system:String x:Key="ManualCommunicationPushPush1">Push 1</system:String>
+    <system:String x:Key="ManualCommunicationPushPush2">Push 2</system:String>
+    <system:String x:Key="ManualCommunicationPushPush3">Push 3</system:String>
+    <system:String x:Key="ManualCommunicationPushPush4">Push 4</system:String>
+</ResourceDictionary>

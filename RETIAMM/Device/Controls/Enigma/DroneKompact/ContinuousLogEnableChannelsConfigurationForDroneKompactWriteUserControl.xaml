@@ -1,0 +1,24 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Enigma.DroneKompact.ContinuousLogEnableChannelsConfigurationForDroneKompactWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:loggingControls="clr-namespace:RETIAMM.Device.Controls.Enigma.DroneKompact"
+             mc:Ignorable="d" 
+             d:DesignHeight="500" d:DesignWidth="500">
+    <StackPanel DataContext="{Binding ChannelsConfigurationViewModel}">
+        <Label Style="{StaticResource DeviceFieldLabelStyle}" Content="{StaticResource ContinuousLogEnabled}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel1Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel2Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel3Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel4Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel5Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel6Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel7Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel8Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel9Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel10Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel11Configuration}"/>
+        <loggingControls:ContinuousLogEnableWriteUserControl DataContext="{Binding Channel12Configuration}"/>
+    </StackPanel>
+</UserControl>

@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Alarms.AlarmConfigSensorsUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:ucAlarms="clr-namespace:RETIAMM.Device.Controls.Alarms"
+             xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="700"
+             d:DesignWidth="700"
+             mc:Ignorable="d">
+
+    <controls:UWPTabControl Style="{StaticResource UWPSecondaryTabControlWithDeviceDataStyle}">
+        <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}" Header="{StaticResource Sensor1}">
+            <ucAlarms:AlarmConfigWriteUserControl DataContext="{local:ValueInfoBindingExtension Path=Sensor1AlarmThresholds, UpdateSourceTrigger=PropertyChanged}" />
+        </controls:UWPTabItem>
+
+        <controls:UWPTabItem Style="{StaticResource UWPSecondaryTabItemControlWithDeviceDataStyle}" Header="{StaticResource Sensor2}">
+            <ucAlarms:AlarmConfigWriteUserControl DataContext="{local:ValueInfoBindingExtension Path=Sensor2AlarmThresholds, UpdateSourceTrigger=PropertyChanged}" />
+        </controls:UWPTabItem>
+    </controls:UWPTabControl>
+</UserControl>

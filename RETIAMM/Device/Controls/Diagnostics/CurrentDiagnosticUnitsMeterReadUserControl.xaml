@@ -1,0 +1,73 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Diagnostics.CurrentDiagnosticUnitsMeterReadUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:device="clr-namespace:RETIAMM.Device"
+             xmlns:diagnosticsControls="clr-namespace:RETIAMM.Device.Controls.Diagnostics"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="700"
+             d:DesignWidth="400"
+             mc:Ignorable="d">
+
+    <StackPanel>
+        <Label x:Name="CaptionLabel"
+               Content="{StaticResource CurrentDiagnostics}"
+               Style="{StaticResource DeviceFieldLabelStyle}" />
+
+        <diagnosticsControls:NoCurrentDiagnosticsIssuesReadUserControl />
+
+        <Label Content="{StaticResource ClockSynchronizationFailed}"
+               DataContext="{device:DeviceBinding Path=ClockSynchronizationFailed}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource MetrologicalEventLogComplete}"
+               DataContext="{device:DeviceBinding Path=MetrologicalEventLogComplete}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource MetrologicalEventLogEqualOrMoreThan90Percent}"
+               DataContext="{device:DeviceBinding Path=MetrologicalEventLogEqualOrMoreThan90Percent}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource MeasurementAlgorithmInError}"
+               DataContext="{device:DeviceBinding Path=MeasurementAlgorithmInError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource GenericFailureOrSevereSoftwareError}"
+               DataContext="{device:DeviceBinding Path=GenericFailureOrSevereSoftwareError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource OverOrReverseFlow}"
+               DataContext="{device:DeviceBinding Path=OverOrReverseFlow}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource MemoryError}"
+               DataContext="{device:DeviceBinding Path=MemoryError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource BatteryLevelLessThan10Percent}"
+               DataContext="{device:DeviceBinding Path=BatteryLevelLessThan10Percent}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource BatteryLevelCritical}"
+               DataContext="{device:DeviceBinding Path=BatteryLevelCritical}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource TamperingDetected}"
+               DataContext="{device:DeviceBinding Path=TamperingDetected}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ValveError}"
+               DataContext="{device:DeviceBinding Path=ValveError}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource SyncInProgress}"
+               DataContext="{device:DeviceBinding Path=Sync}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+        <Label Content="{StaticResource ValveCloseWithLeak}"
+               DataContext="{device:DeviceBinding Path=ValveCloseWithLeak}"
+               Style="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}" />
+
+    </StackPanel>
+</UserControl>

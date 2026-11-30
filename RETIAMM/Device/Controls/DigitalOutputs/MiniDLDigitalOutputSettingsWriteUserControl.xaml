@@ -1,0 +1,102 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.DigitalOutputs.MiniDLDigitalOutputSettingsWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="800"
+             d:DesignWidth="400"
+             mc:Ignorable="d">
+    <AdornerDecorator>
+        <StackPanel>
+            <Label Content="{StaticResource DigitalOutputMode}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedDigitalOutputModes}"
+                      DisplayMemberPath="Value"
+                      ItemsSource="{Binding Path=Parent.DigitalOutputModes}"
+                      SelectedItem="{Binding Path=Value,
+                                             UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+            <Label Content="{StaticResource DigitalOutputPrescaler}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedDigitalOutputPrescaler}"
+                      DisplayMemberPath="Value"
+                      ItemsSource="{Binding Path=Parent.DigitalOutputPrescalers}"
+                      SelectedItem="{Binding Path=Value,
+                                             UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+
+            <Label Content="{StaticResource DigitalOutputVolumeIdentifier}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedDigitalOutputVolumeIdentifier}"
+                      DisplayMemberPath="Value"
+                      ItemsSource="{Binding Path=Parent.DigitalOutputVolumeIdentifiers}"
+                      SelectedItem="{Binding Path=Value,
+                                             UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+
+            <Label Content="{StaticResource DigitalOutputCommandState}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedDigitalOutputCommandState}"
+                      DisplayMemberPath="Value"
+                      ItemsSource="{Binding Path=Parent.DigitalOutputCommandStates}"
+                      SelectedItem="{Binding Path=Value,
+                                             UpdateSourceTrigger=PropertyChanged}"
+                      Style="{StaticResource DeviceUIPropertyEditComboStyle}" />
+
+            <Label Content="{StaticResource DigitalOutputCommandLength}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <TextBox DataContext="{local:ValueInfoBinding Path=DigitalOutputCommandLength}" Style="{StaticResource DeviceUIPropertyTextEditStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:NumericTextBoxBehavior Validator="{Binding Parent.DigitalOutputCommandLengthValidator}" />
+                </i:Interaction.Behaviors>
+            </TextBox>
+
+            <Label Content="{StaticResource DigitalOutputCommandPeriod}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <TextBox DataContext="{local:ValueInfoBinding Path=DigitalOutputCommandPeriod}" Style="{StaticResource DeviceUIPropertyTextEditStyle}">
+                <i:Interaction.Behaviors>
+                    <behaviors:NumericTextBoxBehavior Validator="{Binding Parent.DigitalOutputCommandPeriodValidator}" />
+                </i:Interaction.Behaviors>
+            </TextBox>
+
+            <Label Content="{StaticResource DigitalOutputDiagMask}" Style="{StaticResource DeviceFieldLabelStyle}" />
+            <CheckBox 
+                      Content="{StaticResource DigitalInput1Status}"
+                      DataContext="{local:ValueInfoBinding Path=DigitalInput1Status}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+            <CheckBox 
+                      Content="{StaticResource DigitalInput2Status}"
+                      DataContext="{local:ValueInfoBinding Path=DigitalInput2Status}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+            <CheckBox 
+                      Content="{StaticResource BatteryLevelCritical}"
+                      DataContext="{local:ValueInfoBinding Path=BatteryLevelCritical}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+            <CheckBox 
+                      Content="{StaticResource GeneralAlarm}"
+                      DataContext="{local:ValueInfoBinding Path=GeneralAlarm}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+            <CheckBox 
+                      Content="{StaticResource AlarmSensor1}"
+                      DataContext="{local:ValueInfoBinding Path=AlarmSensor1}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+
+            <CheckBox 
+                      Content="{StaticResource AlarmSensor2}"
+                      DataContext="{local:ValueInfoBinding Path=AlarmSensor2}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+            <CheckBox 
+                      Content="{StaticResource RTCError}"
+                      DataContext="{local:ValueInfoBinding Path=RTCError}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+            <CheckBox 
+                      Content="{StaticResource AlarmLogged}"
+                      DataContext="{local:ValueInfoBinding Path=AlarmLogged}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+            <CheckBox 
+                      Content="{StaticResource CommunicationError}"
+                      DataContext="{local:ValueInfoBinding Path=CommunicationError}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+            <CheckBox Content="{StaticResource ConversionError}"
+                      DataContext="{local:ValueInfoBinding Path=ConversionError}"
+                      Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+        </StackPanel>
+    </AdornerDecorator>
+</UserControl>

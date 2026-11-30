@@ -1,0 +1,280 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:controlsHelpers="clr-namespace:RETIAMM.MVVM.ModernUI.Controls.Helpers"
+                    xmlns:converters="clr-namespace:RETIAMM.MVVM.ModernUI.Converters">
+
+    <Thickness x:Key="UWPGroupBoxDefaultContentPadding" Left="10" Top="10" Right="10" Bottom="10" />
+    <DataTemplate x:Key="DefaultGroupBoxHeaderIcon">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <!--<Path Stretch="Uniform" Width="32" Height="14" Fill="White" 
+                              Data="F1 M 306.03,393.546C 305.535,390.499 302.279,387.568 299.251,387.23C 291.765,386.479 284.275,386.479 276.787,387.23C 273.759,387.568 270.503,390.5 270.009,393.546C 269.317,398.224 269.317,403.263 270.009,407.942C 270.503,410.988 273.759,413.918 276.787,414.258C 277.861,414.366 278.931,414.423 280.003,414.5L 280.003,421.271C 280.003,421.81 280.33,422.296 280.827,422.503C 280.991,422.571 281.166,422.604 281.337,422.604C 281.683,422.604 282.025,422.468 282.279,422.214L 290.218,414.583C 293.23,414.523 296.241,414.378 299.251,414.075C 302.279,413.736 305.535,410.988 306.03,407.942C 306.723,403.263 306.723,398.224 306.03,393.546 Z " UseLayoutRounding="False" Grid.Column="0" 
+                              Margin="4,0,7,0"/>-->
+            <ContentPresenter Content="{Binding RelativeSource={RelativeSource AncestorType={x:Type GroupBox}}, Path=Header, Mode=OneWay}" Grid.Column="1">
+                <TextElement.Foreground>
+                    <MultiBinding Converter="{x:Static converters:BackgroundToForegroundConverter.Instance}">
+                        <Binding RelativeSource="{RelativeSource FindAncestor, AncestorType={x:Type GroupBox}}"
+                                         Path="Background"
+                                         Mode="OneWay" />
+                        <Binding RelativeSource="{RelativeSource FindAncestor, AncestorType={x:Type GroupBox}}"
+                                         Path="(controlsHelpers:GroupBoxHelper.HeaderForeground)"
+                                         Mode="OneWay" />
+                    </MultiBinding>
+                </TextElement.Foreground>
+            </ContentPresenter>
+        </Grid>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ExtendedGroupBoxHeaderIcon">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <!--<Image Width="32" Height="20" Margin="4,0,7,0" 
+                   Source="{Binding RelativeSource={RelativeSource AncestorType={x:Type GroupBox},Mode=FindAncestor},Converter={x:Static converters:GroupBoxAttachedPropertyToHeaderImage.Instance}}"/>-->
+            <ContentPresenter Content="{Binding RelativeSource={RelativeSource AncestorType={x:Type GroupBox}}, Path=Header, Mode=OneWay}" Grid.Column="1">
+                <TextElement.Foreground>
+                    <MultiBinding Converter="{x:Static converters:BackgroundToForegroundConverter.Instance}">
+                        <Binding RelativeSource="{RelativeSource FindAncestor, AncestorType={x:Type GroupBox}}"
+                                         Path="Background"
+                                         Mode="OneWay" />
+                        <Binding RelativeSource="{RelativeSource FindAncestor, AncestorType={x:Type GroupBox}}"
+                                         Path="(controlsHelpers:GroupBoxHelper.HeaderForeground)"
+                                         Mode="OneWay" />
+                    </MultiBinding>
+                </TextElement.Foreground>
+            </ContentPresenter>
+        </Grid>
+    </DataTemplate>
+
+    <Style x:Key="MetroGroupBox"
+           TargetType="{x:Type GroupBox}">
+        <Setter Property="Margin"
+                Value="0,0,0,0" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource BoxHeaderTextColorBrush}" />
+        <Setter Property="Background"
+                Value="{DynamicResource BoxHeaderBackgroundColorBrush}" />
+        <Setter Property="BorderBrush"
+                Value="{DynamicResource BoxBorderColorBrush}" />
+        <Setter Property="controlsHelpers:ControlsHelper.HeaderFontSize"
+                Value="{DynamicResource ContentFontSize}" />
+        <Setter Property="controlsHelpers:GroupBoxHelper.HeaderForeground"
+                Value="{x:Null}" />     
+        <Setter Property="HeaderTemplate" Value="{StaticResource DefaultGroupBoxHeaderIcon}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type GroupBox}">
+                    <Grid x:Name="GroupBoxRoot">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <Border Grid.Row="0"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="1" Padding="{StaticResource UWPGroupBoxDefaultHeaderPadding}">
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+                                              TextElement.FontSize="{TemplateBinding controlsHelpers:ControlsHelper.HeaderFontSize}"
+                                              TextElement.FontStretch="{TemplateBinding controlsHelpers:ControlsHelper.HeaderFontStretch}"
+                                              TextElement.FontWeight="SemiBold"
+                                              TextElement.FontFamily="SegoeUI"
+                                              ContentSource="Header"
+                                              RecognizesAccessKey="True" />
+                        </Border>
+                        <Border Grid.Row="1"
+                                Background="White"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="1,0,1,1" Padding="{DynamicResource UWPGroupBoxDefaultContentPadding}">
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+                                              Content="{TemplateBinding Content}"
+                                              ContentTemplate="{TemplateBinding ContentTemplate}"
+                                              Cursor="{TemplateBinding Cursor}" />
+                        </Border>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+
+    <Style x:Key="MetroGroupBoxWithoutPadding"
+           TargetType="{x:Type GroupBox}">
+        <Setter Property="Margin"
+                Value="0,0,0,0" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource BoxHeaderTextColorBrush}" />
+        <Setter Property="Background"
+                Value="{DynamicResource BoxHeaderBackgroundColorBrush}" />
+        <Setter Property="BorderBrush"
+                Value="{DynamicResource BoxBorderColorBrush}" />
+        <Setter Property="controlsHelpers:ControlsHelper.HeaderFontSize"
+                Value="{DynamicResource ContentFontSize}" />
+        <Setter Property="controlsHelpers:GroupBoxHelper.HeaderForeground"
+                Value="{x:Null}" />
+        <Setter Property="HeaderTemplate" Value="{StaticResource DefaultGroupBoxHeaderIcon}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type GroupBox}">
+                    <Grid x:Name="GroupBoxRoot">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <Border Grid.Row="0"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="1" Padding="{StaticResource UWPGroupBoxDefaultHeaderPadding}">
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+                                              TextElement.FontSize="{TemplateBinding controlsHelpers:ControlsHelper.HeaderFontSize}"
+                                              TextElement.FontStretch="{TemplateBinding controlsHelpers:ControlsHelper.HeaderFontStretch}"
+                                              TextElement.FontWeight="SemiBold"
+                                              TextElement.FontFamily="SegoeUI"
+                                              ContentSource="Header"
+                                              RecognizesAccessKey="True" />
+                        </Border>
+                        <Border Grid.Row="1"
+                                Background="White"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="1,0,1,1" Padding="0">
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+                                              Content="{TemplateBinding Content}"
+                                              ContentTemplate="{TemplateBinding ContentTemplate}"
+                                              Cursor="{TemplateBinding Cursor}" />
+                        </Border>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="NoHeaderMetroGroupBoxWithoutPadding"
+           TargetType="{x:Type GroupBox}" BasedOn="{StaticResource MetroGroupBoxWithoutPadding}">
+        <Setter Property="Margin"
+                Value="0,0,0,0" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource BoxHeaderTextColorBrush}" />
+        <Setter Property="Background"
+                Value="{DynamicResource BoxHeaderBackgroundColorBrush}" />
+        <Setter Property="BorderBrush"
+                Value="{DynamicResource BoxBorderColorBrush}" />
+        <Setter Property="controlsHelpers:ControlsHelper.HeaderFontSize"
+                Value="{DynamicResource ContentFontSize}" />
+        <Setter Property="controlsHelpers:GroupBoxHelper.HeaderForeground"
+                Value="{x:Null}" />
+        <Setter Property="HeaderTemplate" Value="{StaticResource DefaultGroupBoxHeaderIcon}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type GroupBox}">
+                    <Grid x:Name="GroupBoxRoot">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <Border Background="White"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="1,0,1,1" Padding="0">
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+                                              Content="{TemplateBinding Content}"
+                                              ContentTemplate="{TemplateBinding ContentTemplate}"
+                                              Cursor="{TemplateBinding Cursor}" />
+                        </Border>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+
+    <Style x:Key="NoContentGroupBox"
+           TargetType="{x:Type GroupBox}">
+        <Setter Property="Margin"
+                Value="0,0,0,0" />
+        <Setter Property="Foreground"
+                Value="{DynamicResource BoxHeaderTextColorBrush}" />
+        <Setter Property="Background"
+                Value="{DynamicResource BoxHeaderBackgroundColorBrush}" />
+        <Setter Property="BorderBrush"
+                Value="{DynamicResource BoxBorderColorBrush}" />
+        <Setter Property="controlsHelpers:ControlsHelper.HeaderFontSize"
+                Value="{DynamicResource ContentFontSize}" />
+        <Setter Property="controlsHelpers:GroupBoxHelper.HeaderForeground"
+                Value="{x:Null}" />
+        <Setter Property="HeaderTemplate" Value="{StaticResource DefaultGroupBoxHeaderIcon}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type GroupBox}">
+                    <Grid x:Name="GroupBoxRoot">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <Border Grid.Row="0"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="1" Padding="{StaticResource UWPGroupBoxDefaultHeaderPadding}">
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+                                              TextElement.FontSize="{TemplateBinding controlsHelpers:ControlsHelper.HeaderFontSize}"
+                                              TextElement.FontStretch="{TemplateBinding controlsHelpers:ControlsHelper.HeaderFontStretch}"
+                                              TextElement.FontWeight="SemiBold"
+                                              TextElement.FontFamily="SegoeUI"
+                                              ContentSource="Header"
+                                              RecognizesAccessKey="True" />
+                        </Border>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+
+    <Style x:Key="NoHeaderGroupBox" TargetType="{x:Type GroupBox}">
+        <Style.BasedOn>
+            <Style TargetType="{x:Type GroupBox}">
+                <Setter Property="Foreground" Value="{DynamicResource BlackBrush}"/>
+                <Setter Property="Background" Value="{DynamicResource PrimaryColorBrush}"/>
+                <Setter Property="BorderBrush" Value="{DynamicResource PrimaryColorBrush}"/>
+                <Setter Property="controlsHelpers:ControlsHelper.HeaderFontSize" Value="{DynamicResource ContentFontSize}"/>
+                <Setter Property="controlsHelpers:GroupBoxHelper.HeaderForeground" Value="{x:Null}"/>
+                <Setter Property="HeaderTemplate">
+                    <Setter.Value>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+                                <Path Grid.Column="0" Data="F1M306.03,393.546C305.535,390.499 302.279,387.568 299.251,387.23 291.765,386.479 284.275,386.479 276.787,387.23 273.759,387.568 270.503,390.5 270.009,393.546 269.317,398.224 269.317,403.263 270.009,407.942 270.503,410.988 273.759,413.918 276.787,414.258 277.861,414.366 278.931,414.423 280.003,414.5L280.003,421.271C280.003,421.81 280.33,422.296 280.827,422.503 280.991,422.571 281.166,422.604 281.337,422.604 281.683,422.604 282.025,422.468 282.279,422.214L290.218,414.583C293.23,414.523 296.241,414.378 299.251,414.075 302.279,413.736 305.535,410.988 306.03,407.942 306.723,403.263 306.723,398.224 306.03,393.546z" Fill="White" Height="14" Margin="4,0,7,0" Stretch="Uniform" UseLayoutRounding="False" Width="32"/>
+                                <ContentPresenter Content="{Binding Header, Mode=OneWay, RelativeSource={RelativeSource FindAncestor, AncestorLevel=1, AncestorType={x:Type GroupBox}}}" Grid.Column="1">
+                                    <TextElement.Foreground>
+                                        <MultiBinding UpdateSourceTrigger="Default">
+
+                                            <Binding Mode="OneWay" Path="Background" RelativeSource="{RelativeSource FindAncestor, AncestorLevel=1, AncestorType={x:Type GroupBox}}"/>
+                                            <Binding Mode="OneWay" Path="(controlsHelpers:GroupBoxHelper.HeaderForeground)" RelativeSource="{RelativeSource FindAncestor, AncestorLevel=1, AncestorType={x:Type GroupBox}}"/>
+                                        </MultiBinding>
+                                    </TextElement.Foreground>
+                                </ContentPresenter>
+                            </Grid>
+                        </DataTemplate>
+                    </Setter.Value>
+                </Setter>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="{x:Type GroupBox}">
+                            <Grid x:Name="GroupBoxRoot">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="*"/>
+                                </Grid.RowDefinitions>
+                                <Border BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1,0,1,1" Background="White" Padding="{DynamicResource BoxPadding}" Grid.Row="1">
+                                    <ContentPresenter Cursor="{TemplateBinding Cursor}" ContentTemplate="{TemplateBinding ContentTemplate}" Content="{TemplateBinding Content}" Margin="{TemplateBinding Padding}"/>
+                                </Border>
+                            </Grid>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </Style.BasedOn>
+    </Style>
+</ResourceDictionary>

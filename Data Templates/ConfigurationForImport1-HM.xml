@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<retiamm xmlns:xsi="http://retiamm.terranovasoftware.eu/installation">
+  <!-- Identifica la versione di file xml -->
+  <version>1</version>
+  <!-- identificativo del dispositivo nel sistema del distributore -->
+  <disco>0205</disco>
+  <time>
+    <!-- TimeZone 110=UTC+1 -->
+    <tzone>110</tzone>
+    <!-- 1=Ora legale automatica, 0=altrimenti -->
+    <dst_auto>1</dst_auto>
+  </time>
+  <billing>
+    <!-- Ora giorno gas nel formato hh:mm-->
+    <gas_hod>06:00</gas_hod>
+  </billing>
+  <gprs>
+    <!-- apn gestore -->
+    <apn>ibox.tim.it</apn>
+    <!-- username apn -->
+    <usn></usn>
+    <!-- password apn -->
+    <pwd></pwd>
+    <!-- porta apn -->
+    <port></port>
+  </gprs>
+  <remote_clients>
+    <remote_client1>
+      <type>T</type>
+      <!-- Valori possibili: G=GSM,T=TCP -->
+      <ip>52.178.45.104</ip>
+      <port>5003</port>
+      <tel></tel>
+    </remote_client1>
+    <remote_client2>
+      <type>G</type>
+      <!-- Valori possibili: G=GSM,T=TCP -->
+      <ip></ip>
+      <port></port>
+      <tel>+393399942099</tel>
+    </remote_client2>
+  </remote_clients>
+</retiamm>

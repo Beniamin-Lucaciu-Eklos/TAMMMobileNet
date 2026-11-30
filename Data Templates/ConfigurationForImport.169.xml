@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<retiamm xmlns:xsi="http://retiamm.terranovasoftware.eu/installation">
+  <version>1</version>
+  <!-- Identificativo del dispositivo nel sistema del distributore, campo DISCO dell'applicativo. 
+       Il valore deve essere a 5 cifre (lasciare vuoto se non utilizzato). 
+	   Nell'esempio sottostante la DISCO è 01132 (quella di SELGAS NET SPA)  -->
+  <disco>01132</disco>
+  <time>
+    <!-- Campo Fuso orario dell'applicativo, valori possibili:
+	110 (equivale a selezionare UTC+1)
+	085 (equivale a selezionare UTC+0)
+	210 (equivale a selezionare UTC+8)
+	Per UTC+1 (ITA) mettere 110 (come nell'esempio sottostante)-->
+    <tzone>110</tzone>
+    <!-- Campo Ora legale automatica dell'applicativo, valori possibili:
+	1 (equivale ad abilitare l'ora legale automatica) 
+	0 (equivale a disabilitare l'ora legale automatica)
+	Per abilitare l'ora legale automatica mettere 1-->
+    <dst_auto>1</dst_auto>
+  </time>
+  <wakeup>
+    <!-- Campi Orario di risveglio dell'applicativo. E' possibile inserirre fino a 4 orari di risveglio nel formato hh:mm
+	Ad esempio, per impostare l'orario di risveglio alle 7 di mattina mettere 07:00 (come inserito nel primo campo). 
+	Lasciare vuoto per non utilizzare l'orario, come nell'ultimo esempio. -->
+    <wakeup_time>07:00</wakeup_time>
+    <wakeup_time2>12:43</wakeup_time2>
+    <wakeup_time3>12:53</wakeup_time3>
+    <wakeup_time4></wakeup_time4>
+  </wakeup>
+  <billing>
+    <!-- Campo Ora giorno gas dell'applicativo, il valore inserito deve essere nel formato hh:mm
+	Ad esempio, per impostare l'orario alle 6 di mattina mettere 06:00-->
+    <gas_hod>06:30</gas_hod>
+  </billing>
+  <!-- Modo di installazione (affiliazione), valori possibili: 
+  C (equivale ad una affiliazione con conferma, Modo C)
+  NC (equivale ad una affiliazione senza conferma, Modo NC) -->
+  <pm_inst_mode>NC</pm_inst_mode>
+</retiamm>

@@ -1,0 +1,24 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Readings.FraudEventsFromToDownloadWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:customUI="clr-namespace:RETIAMM.CustomUI"
+             mc:Ignorable="d" 
+             d:DesignHeight="100" d:DesignWidth="600">
+    
+    <Grid Margin="{StaticResource UWPDeviceFieldDefaultMargin}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" SharedSizeGroup="checkBoxEventNameColumn"/>
+            <ColumnDefinition Width="Auto" SharedSizeGroup="intervalUserControlColumn"/>
+        </Grid.ColumnDefinitions>
+        <CheckBox Content="{StaticResource FraudEvents}"
+                  DataContext="{local:ValueInfoBinding Path=IsFraudEventsFromToToBeRead}"
+                  Style="{StaticResource DataReadingWithDateIntervalCheckBoxStyle}"/>
+        
+        <customUI:DateTimeIntervalUserControl DataContext="{Binding FraudEventsFromToIntervalDateTimes}"
+                                               VerticalAlignment="Top"
+                                               Grid.Column="1"/>        
+    </Grid>
+</UserControl>

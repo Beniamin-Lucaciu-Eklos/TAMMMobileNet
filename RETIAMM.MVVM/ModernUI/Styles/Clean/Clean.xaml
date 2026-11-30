@@ -1,0 +1,11 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/Clean/CleanGroupBox.xaml" />
+        <ResourceDictionary Source="pack://application:,,,/RETIAMM.MVVM;component/ModernUI/Styles/Clean/CleanWindow.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <Style TargetType="GroupBox" BasedOn="{StaticResource CleanGroupBoxStyleKey}" />
+    <Style TargetType="{x:Type controls:MetroWindow}" BasedOn="{StaticResource CleanWindowStyleKey}" />
+</ResourceDictionary>

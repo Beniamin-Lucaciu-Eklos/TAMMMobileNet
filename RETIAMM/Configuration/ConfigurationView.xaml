@@ -1,0 +1,117 @@
+﻿<controls:MetroContentControl x:Class="RETIAMM.Configuration.ConfigurationView"
+                                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                                xmlns:local="clr-namespace:RETIAMM"
+                                xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                                xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+                                xmlns:configuration="clr-namespace:RETIAMM.Configuration"
+                                xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                                xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+                                xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                                d:DesignHeight="800"
+                                d:DesignWidth="600"
+                                mc:Ignorable="d">
+
+    <controls:MetroContentControl.Resources>
+        <Style x:Key="TSMActivationKeyValidTextBlockStyle" TargetType="TextBlock">
+            <Setter Property="Margin" Value="{StaticResource UWPControlLabelDeafultMargin}" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+            <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+            <Setter Property="Text" Value="{StaticResource ActivationStatus}" />
+        </Style>
+    </controls:MetroContentControl.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="511*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="1"
+                Style="{StaticResource UWPFormContentWithScrollBarStyle}">
+            <ScrollViewer x:Name="mainScrollViewer"
+                              Style="{StaticResource MainScrollViewerStyle}" Padding="{StaticResource UWPFormContentPadding}">
+                <i:Interaction.Behaviors>
+                    <behaviors:ScrollToFirstInErrorBehavior />
+                </i:Interaction.Behaviors>
+                <StackPanel x:Name="spContent" Style="{StaticResource spContent}">
+                    <GroupBox x:Name="groupboxConfiguration"
+                                  Header="{StaticResource HardwareConfiguration}">
+                        <Border Style="{StaticResource UWPBoxContentBorderDefaultStyle}">
+                            <StackPanel>
+                                <Label Content="{StaticResource DeviceID}"
+                                       Style="{StaticResource UWPControlLabelStyle}"
+                                       Visibility="Collapsed" />
+
+                                <TextBox x:Name="txtDeviceID"
+                                         IsReadOnly="True"
+                                         Text="{Binding DeviceID,
+                                                        UpdateSourceTrigger=PropertyChanged}"
+                                         Visibility="Collapsed" />
+
+                                <Button Command="{Binding TSMActivationCommand}"
+                                        Content="{StaticResource ButtonActivationLibrary}"
+                                        IsEnabled="False"
+                                        Style="{StaticResource NormalMainCenteredButton}"
+                                        Visibility="Collapsed" />
+
+                                <Label Content="{StaticResource DeviceDetails}" Style="{StaticResource UWPControlLabelStyle}" />
+
+                                <ComboBox DataContext="{local:ValueInfoBinding Path=SelectedIOPort}"
+                                          DisplayMemberPath="Value"
+                                          IsDropDownOpen="{Binding Parent.IOPortRefreshRequested,
+                                                                   Mode=TwoWay,
+                                                                   UpdateSourceTrigger=PropertyChanged}"
+                                          ItemsSource="{Binding Path=Parent.IOPorts,
+                                                                UpdateSourceTrigger=PropertyChanged}"
+                                          SelectedItem="{Binding Value,
+                                                                 UpdateSourceTrigger=PropertyChanged}"
+                                          Style="{StaticResource UIPropertyEditComboStyle}" />
+                            </StackPanel>
+                        </Border>
+                    </GroupBox>
+
+                    <GroupBox Margin="{StaticResource UWPGroupBoxOnlyTopMargin}" Header="{StaticResource SoftwareConfiguration}">
+                        <Border Style="{StaticResource UWPBoxContentBorderDefaultStyle}">
+                            <StackPanel>
+                                <configuration:AMMServiceAddressUserControl />
+
+                                <Button x:Name="btnSynchronizeWithServer"
+                                        Command="{Binding SynchronizeWithServerCommand}"
+                                        Content="{StaticResource SynchronizeWithServer}"
+                                        Style="{StaticResource UWPFlatCenteredButtonWithTopMarginStyle}" />
+
+                                <configuration:ExportPathFileNameWriteUserControl />
+                            </StackPanel>
+                        </Border>
+                    </GroupBox>
+
+                    <GroupBox Margin="{StaticResource UWPGroupBoxOnlyTopMargin}" Header="{StaticResource License}">
+                        <Border Style="{StaticResource UWPBoxContentBorderDefaultStyle}">
+                            <StackPanel>
+                                <TextBlock DataContext="{local:ValueInfoBinding Path=TSMActivationKeyValid}"
+                                           Style="{StaticResource TSMActivationKeyValidTextBlockStyle}"
+                                           Tag="{Binding Path=Value, UpdateSourceTrigger=PropertyChanged}" />
+
+                                <Button x:Name="btnRevokeTSMActivation"
+                                        Command="{Binding RevokeTSMActivationCommand}"
+                                        Content="{StaticResource RevokeTSMActivation}"
+                                        Style="{StaticResource UWPFlatCenteredButtonWithTopMarginStyle}" />
+                            </StackPanel>
+                        </Border>
+                    </GroupBox>
+                </StackPanel>
+            </ScrollViewer>
+        </Border>
+
+        <Border x:Name="CommandBar" Grid.Row="2" Style="{StaticResource UWPCommandBarStyle}">
+            <controls:UWPCommandBarButton
+                    Command="{Binding SaveConfigurationCommand}"
+                    Style="{StaticResource UWPCommandBarButtonSaveStyle}" 
+                    HorizontalAlignment="Right"/>
+        </Border>
+    </Grid>
+</controls:MetroContentControl>

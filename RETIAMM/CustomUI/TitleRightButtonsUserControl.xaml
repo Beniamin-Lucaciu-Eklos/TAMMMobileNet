@@ -1,0 +1,54 @@
+﻿<UserControl x:Class="RETIAMM.CustomUI.TitleRightButtonsUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:menu="clr-namespace:RETIAMM.MVVM.Menu;assembly=RETIAMM.MVVM"  
+             mc:Ignorable="d" 
+             d:DesignHeight="300" d:DesignWidth="300">
+    <StackPanel Orientation="Horizontal">
+        <ItemsControl x:Name="buttonsRightCommands" ItemsSource="{Binding Path=DotsMenuBarItems}">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <StackPanel Orientation="Horizontal" IsItemsHost="True"/>
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate DataType="{x:Type menu:MenuItemViewModel}">
+                    <StackPanel Orientation="Horizontal">
+                        <Button MaxWidth="50" Command="{Binding Command}">
+                            <TextBlock DataContext="{Binding Path=MenuGlyphText}"   
+                                       VerticalAlignment="Center" HorizontalAlignment="Center"
+                                       Text="{Binding Path=UnicodeString, UpdateSourceTrigger=PropertyChanged}"
+                                       Style="{Binding Path=GlyphIconStyle,Converter={StaticResource cnv_SafeBindingToStyleConverter}}"
+                                       Foreground="White"/>                            
+                        </Button>
+                    </StackPanel>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+        
+        <Menu DataContext="{Binding DotsMenuBarItems}" Width="25" VerticalAlignment="Center" Background="Transparent">
+            <MenuItem ItemsSource="{Binding Path=ChildMenuItems}" Background="Transparent">            
+                <MenuItem.Resources>
+                    <HierarchicalDataTemplate DataType="{x:Type menu:MenuItemViewModel}" ItemsSource="{Binding ChildMenuItems}">
+                        <Button MaxWidth="50" Command="{Binding Command}">
+                            <DockPanel LastChildFill="True">
+                                <TextBlock DataContext="{Binding Path=MenuGlyphText}"
+                                           Text="{Binding Path=UnicodeString, UpdateSourceTrigger=PropertyChanged}"
+                                           Style="{Binding Path=GlyphIconStyle,Converter={StaticResource cnv_SafeBindingToStyleConverter}}"                                          
+                                           Width="{StaticResource MenuImageWidth}"
+                                           Height="{StaticResource MenuImageHeight}"
+                                           VerticalAlignment="Center" 
+                                           HorizontalAlignment="Center" 
+                                           DockPanel.Dock="Left"/>                               
+                               
+                                <TextBlock VerticalAlignment="Center" Text="{Binding MenuTitle}" />
+                            </DockPanel>                             
+                        </Button>                     
+                    </HierarchicalDataTemplate>        
+                </MenuItem.Resources>
+            </MenuItem>
+        </Menu>
+    </StackPanel>
+</UserControl>

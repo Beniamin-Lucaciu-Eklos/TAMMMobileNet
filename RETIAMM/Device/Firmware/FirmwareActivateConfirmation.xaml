@@ -1,0 +1,64 @@
+﻿<controls:MetroWindow x:Class="RETIAMM.Device.Firmware.FirmwareActivateConfirmation"
+                      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                      xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                      Title="{StaticResource TitleFirmwareActivateConfirm}"
+                      d:DesignHeight="190"
+                      d:DesignWidth="420"
+                      ShowCloseButton="False"
+                      ShowIconOnTitleBar="False"
+                      ShowInTaskbar="False"
+                      ShowMaxRestoreButton="False"
+                      ShowMinButton="False"
+                      SizeToContent="WidthAndHeight"
+                      Topmost="True"
+                      WindowStartupLocation="CenterScreen"
+                      mc:Ignorable="d">
+
+    <Window.Resources>
+        <Style x:Key="MessageTextBlockStyle" TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap" />
+            <Setter Property="Margin" Value="{StaticResource UWPOnlyBottomMargin}" />
+        </Style>
+
+        <Style x:Key="FloatLayoutButtons" TargetType="UniformGrid">
+            <Setter Property="HorizontalAlignment" Value="Center" />
+        </Style>
+    </Window.Resources>
+
+    <Border Style="{StaticResource UWPBoxContentBorderDefaultStyle}">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock x:Name="txtMessage"
+                   Grid.Row="0"
+                   Text="{Binding Message.Value, UpdateSourceTrigger=PropertyChanged}"
+                   Style="{StaticResource MessageTextBlockStyle}" />
+
+            <UniformGrid Grid.Row="2"
+                     Rows="1"
+                     Style="{StaticResource FloatLayoutButtons}">
+
+                <Button x:Name="btnProceed"
+                    Command="{Binding ProceedCommand}"
+                    Content="{StaticResource Proceed}"
+                    Margin="{StaticResource UWPOnlyRightMargin}"
+                    Style="{StaticResource UWPFlatButtonStyle}"/>
+                <Button x:Name="btnCancel"
+                    Command="{Binding CancelCommand}"
+                    Visibility="{Binding IsCancelCommandAvailable.Value, 
+                                                 UpdateSourceTrigger=PropertyChanged,
+                                                 Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}"
+                    Content="{StaticResource Cancel}"
+                    Style="{StaticResource UWPFlatButtonStyle}"   />
+            </UniformGrid>
+        </Grid>
+    </Border>
+</controls:MetroWindow>

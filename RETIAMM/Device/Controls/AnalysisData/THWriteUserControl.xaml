@@ -1,0 +1,29 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.AnalysisData.THWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="300"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <behaviors:FloatValidator x:Key="floatValidator" />
+    </UserControl.Resources>
+
+    <StackPanel>
+        <Label Content="{StaticResource TH}" Style="{StaticResource DeviceFieldLabelStyle}" />
+        <TextBox DataContext="{local:ValueInfoBindingExtension Path=TH,
+                                                               UpdateSourceTrigger=PropertyChanged}"
+                 MaxLength="{Binding Path=MaxLength,
+                                     UpdateSourceTrigger=PropertyChanged}"
+                 Style="{StaticResource DeviceUIPropertyTargetValueTextEditStyle}">
+            <i:Interaction.Behaviors>
+                <behaviors:NumericTextBoxBehavior Validator="{StaticResource floatValidator}" />
+            </i:Interaction.Behaviors>
+        </TextBox>
+    </StackPanel>
+</UserControl>

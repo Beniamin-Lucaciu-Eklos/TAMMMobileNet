@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<retiamm xmlns:xsi="http://retiamm.terranovasoftware.eu/offlineconfiguration">
+  <companies>
+    <company>
+      <idn>0AF</idn>
+      <idnex>00AF</idnex>
+      <codazi>MultiPunto</codazi>
+      <daz>MultiPunto</daz>
+      <disco>00AF</disco>
+      <path>000/0AF/</path>
+      <fco>false</fco>
+    </company>
+  </companies>
+  <operators>
+    <ope>
+      <idn>0AF</idn>
+      <kop>000011</kop>
+      <usn>James</usn>
+      <psw>424F6CF7B7FD39495E9735C58E461FAC</psw>
+      <dtpsw>20150903</dtpsw>
+      <nom>ETE</nom>
+      <cog>aedadsg</cog>
+      <codop>t4W64W637367345374Q7</codop>
+      <fst>Active</fst>
+      <lng>IT</lng>
+      <eml>j@j.it</eml>
+    </ope>
+    <ope>
+      <idn>0AF</idn>
+      <kop>000014</kop>
+      <usn>agata</usn>
+      <psw>E5BEE684163C2270EEFCB40CACFC5492</psw>
+      <dtpsw>20150905</dtpsw>
+      <nom>Agata</nom>
+      <cog>Badiali</cog>
+      <codop />
+      <fst>Active</fst>
+      <lng>EN</lng>
+      <eml>abadiali@terranovasoftware.eu</eml>
+    </ope>
+    <ope>
+      <idn>0AF</idn>
+      <kop>000015</kop>
+      <usn>tamm</usn>
+      <psw>2A86E14A94AEA7CECADA69418D1E5FC9</psw>
+      <dtpsw>20150905</dtpsw>
+      <nom>Terranova</nom>
+      <cog>RETIAMM Mobile</cog>
+      <codop />
+      <fst>Active</fst>
+      <lng>IT</lng>
+      <eml>acallori@terranovasoftware.eu</eml>
+    </ope>
+  </operators>
+  <configurations>
+    <configuration>
+      <idn>0AF</idn>
+      <par>OFG</par>
+      <val>6</val>
+    </configuration>
+  </configurations>
+  <activationKey>py1HhZ7O4NfAmGsIRbBiCA==</activationKey>
+</retiamm>

@@ -1,0 +1,108 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Valve.ValveConfigurationPGVWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:behaviors="clr-namespace:RETIAMM.MVVM.ModernUI.Behaviors;assembly=RETIAMM.MVVM"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:i="clr-namespace:System.Windows.Interactivity;assembly=System.Windows.Interactivity"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="500"
+             d:DesignWidth="600"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <behaviors:IntRangeValidator x:Key="NumberOfDaysWithoutCommsThresholdRangeValidator"
+                                           MaxChars="5"
+                                           MaxValue="65535"
+                                           MinValue="1" />
+
+        <behaviors:IntRangeValidator x:Key="PINRangeValidator"
+                                           MaxChars="4"
+                                           MaxValue="9999"
+                                           MinValue="0" />
+    </UserControl.Resources>
+    <StackPanel>
+        <CheckBox HorizontalAlignment="Left"
+                  DataContext="{local:ValueInfoBinding Path=MustBeClosedWhenCommAbsenceForAConfigurableTime}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}">
+            <StackPanel Style="{StaticResource ValveContentPanelStyle}">
+                <TextBlock Style="{StaticResource ValveContentLabelStyle}" Text="{StaticResource CloseValveAfterCommunicationDays}" />
+                <TextBox DataContext="{local:ValueInfoBinding Path=Parent.NumberOfDaysWithoutCommsThreshold}"
+                         IsReadOnly="{Binding Parent.MustBeClosedWhenCommAbsenceForAConfigurableTime.Value,
+                                              Converter={x:Static helpers:ResourcesHelper.ConverterBoolInverter}}"
+                         Visibility="{Binding Parent.IsNumberOfDaysWithoutCommsThresholdSupported, Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}"
+                         Style="{StaticResource ValveInlineEditStyle}">
+                    <i:Interaction.Behaviors>
+                        <behaviors:NumericTextBoxBehavior Validator="{StaticResource NumberOfDaysWithoutCommsThresholdRangeValidator}" />
+                    </i:Interaction.Behaviors>
+                </TextBox>
+            </StackPanel>
+        </CheckBox>
+
+        <CheckBox HorizontalAlignment="Left"
+                  DataContext="{local:ValueInfoBinding Path=MustBeClosedWhenTamperingAttemptsAboveThreshold}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}">
+            <StackPanel Style="{StaticResource ValveContentPanelStyle}">
+                <TextBlock Style="{StaticResource ValveContentLabelStyle}" Text="{StaticResource CloseValveAfter}" />
+                <TextBlock Margin="6,0"
+                           Focusable="False"
+                           Style="{StaticResource ValveContentLabelStyle}"
+                           Text="{local:ValueInfoBinding Path=Parent.TamperingAttemptsThreshold.Value}" />
+                <TextBlock Style="{StaticResource ValveContentLabelStyle}" Text="{StaticResource StealAttempts}" />
+            </StackPanel>
+        </CheckBox>
+
+        <CheckBox HorizontalAlignment="Left"
+                  Content="{StaticResource CloseValveWhenBatteryDrops}"
+                  DataContext="{local:ValueInfoBinding Path=MustBeClosedWhenCriticalBatteryLevel,
+                                                       UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+
+        <CheckBox HorizontalAlignment="Left"
+                  Content="{StaticResource CloseValveWhenBatteryChangeUnAuthorized}"
+                  DataContext="{local:ValueInfoBinding Path=MustBeClosedWhenUnauthorizedBatteryChange,
+                                                       UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+
+        <CheckBox HorizontalAlignment="Left"
+                  Content="{StaticResource CloseValveWhenBatteryChangingTimeTooLong}"
+                  DataContext="{local:ValueInfoBinding Path=MustBeClosedWhenTooLongBatteryChange,
+                                                       UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+
+        <CheckBox HorizontalAlignment="Left"
+                  Content="{StaticResource CloseValveWhenMeasuringSystemFault}"
+                  DataContext="{local:ValueInfoBinding Path=MustBeClosedWhenMeasuringSystemFault,
+                                                       UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+
+        <CheckBox HorizontalAlignment="Left"
+                  Content="{StaticResource CannotCloseValveOnSpecialDays}"
+                  DataContext="{local:ValueInfoBinding Path=CannotBeClosedOnSpecialDays,
+                                                       UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+
+        <CheckBox HorizontalAlignment="Left"
+                  DataContext="{local:ValueInfoBinding Path=PINNeededForOpening}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}">
+            <StackPanel Style="{StaticResource ValveContentPanelStyle}">
+                <TextBlock Style="{StaticResource ValveContentLabelStyle}" Text="{StaticResource RequiredPasswordForReopen}" />
+                <TextBox DataContext="{local:ValueInfoBinding Path=Parent.ValveEnablePin}"
+                         IsReadOnly="{Binding Parent.PINNeededForOpening.Value,
+                                              Converter={x:Static helpers:ResourcesHelper.ConverterBoolInverter}}"
+                         Style="{StaticResource ValveInlineEditStyle}">
+                    <i:Interaction.Behaviors>
+                        <behaviors:NumericTextBoxBehavior Validator="{StaticResource PINRangeValidator}" />
+                    </i:Interaction.Behaviors>
+                </TextBox>
+            </StackPanel>
+        </CheckBox>
+
+        <CheckBox HorizontalAlignment="Left"
+                  Content="{StaticResource ValveMandatoryOpeningLoss}"
+                  DataContext="{local:ValueInfoBinding Path=MandatoryTestOnLossInOpening,
+                                                       UpdateSourceTrigger=PropertyChanged}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}" />
+
+    </StackPanel>
+</UserControl>

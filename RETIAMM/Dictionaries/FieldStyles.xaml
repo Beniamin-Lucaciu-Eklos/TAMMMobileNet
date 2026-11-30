@@ -1,0 +1,321 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:local="clr-namespace:RETIAMM"
+                    xmlns:controls="clr-namespace:RETIAMM.MVVM.ModernUI.Controls;assembly=RETIAMM.MVVM"
+                    xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+                    xmlns:controlsHelpers="clr-namespace:RETIAMM.MVVM.ModernUI.Controls.Helpers;assembly=RETIAMM.MVVM"
+                    xmlns:customUI="clr-namespace:RETIAMM.CustomUI">
+
+    <Style x:Key="UIPropertyEditPasswordStyle"
+           BasedOn="{StaticResource {x:Type PasswordBox}}"
+           TargetType="{x:Type PasswordBox}">
+        <Setter Property="helpers:PasswordHelper.Attach" Value="True" />
+        <Setter Property="helpers:PasswordHelper.Password" Value="{Binding Path=Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+        <Setter Property="Visibility" Value="{Binding Path=Behavior.Visibility, UpdateSourceTrigger=PropertyChanged}" />
+    </Style>
+
+    <Style x:Key="UIPropertyTextEditStyle"
+           BasedOn="{StaticResource {x:Type TextBox}}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+        <Setter Property="Text" Value="{Binding Path=Value, UpdateSourceTrigger=PropertyChanged}" />
+    </Style>
+
+    <Style x:Key="DeviceUIPropertyTextEditStyle"
+           BasedOn="{StaticResource UIPropertyTextEditStyle}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="UIPropertyTargetValueTextEditStyle"
+           BasedOn="{StaticResource {x:Type TextBox}}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+        <Setter Property="Text" Value="{Binding Path=Value, TargetNullValue='', UpdateSourceTrigger=PropertyChanged}" />
+    </Style>
+
+    <Style x:Key="DeviceUIPropertyTargetValueTextEditStyle"
+           BasedOn="{StaticResource UIPropertyTargetValueTextEditStyle}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="UIPropertyTextEditOnLostTriggerStyle"
+           BasedOn="{StaticResource {x:Type TextBox}}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+        <Setter Property="Text" Value="{Binding Path=Value, UpdateSourceTrigger=LostFocus}" />
+    </Style>
+
+    <Style x:Key="DeviceUIPropertyTextEditOnLostTriggerStyle"
+           BasedOn="{StaticResource UIPropertyTextEditOnLostTriggerStyle}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="UIPropertyEditComboStyle"
+           BasedOn="{StaticResource {x:Type ComboBox}}"
+           TargetType="{x:Type ComboBox}">
+        <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+        <Setter Property="Visibility" Value="{Binding Path=Behavior.Visibility, UpdateSourceTrigger=PropertyChanged}" />
+    </Style>
+
+    <Style x:Key="DeviceUIPropertyEditComboStyle"
+           BasedOn="{StaticResource UIPropertyEditComboStyle}"
+           TargetType="{x:Type ComboBox}">
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="UIPropertyDescriptionCheckboxStyle"
+           BasedOn="{StaticResource {x:Type CheckBox}}"
+           TargetType="{x:Type CheckBox}">
+        <Setter Property="Content" Value="{Binding Path=Behavior.Description, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+        <Setter Property="IsChecked" Value="{Binding Path=Value, UpdateSourceTrigger=PropertyChanged, Converter={x:Static helpers:ResourcesHelper.ConverterBoolNullable}}" />
+        <Setter Property="Visibility" Value="{Binding Path=Behavior.Visibility, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="HorizontalAlignment" Value="Left" />
+    </Style>
+
+    <Style x:Key="DeviceUIPropertyDescriptionCheckboxStyle"
+           BasedOn="{StaticResource UIPropertyDescriptionCheckboxStyle}"
+           TargetType="{x:Type CheckBox}">
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="UIPropertyRadioButtonStyle"
+           BasedOn="{StaticResource {x:Type RadioButton}}"
+           TargetType="{x:Type RadioButton}">
+        <Setter Property="IsChecked" Value="{Binding Path=Value, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="Visibility" Value="{Binding Path=Behavior.Visibility, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="HorizontalAlignment" Value="Left" />
+    </Style>
+
+    <Style x:Key="DeviceFieldLabelStyle" BasedOn="{StaticResource UWPControlLabelStyle}" TargetType="{x:Type Label}" >
+    </Style>
+
+    <Style x:Key="DeviceFieldGroupLabelStyle" BasedOn="{StaticResource DeviceFieldLabelStyle}" TargetType="{x:Type Label}" >
+        <Setter Property="Foreground" Value="{StaticResource PrimaryColorBrush}" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="Margin" Value="{DynamicResource UWPControlHeaderLabelDeafultMargin}"/>
+    </Style>
+
+    <Style x:Key="DeviceFieldLabelWithTopMarginStyle" BasedOn="{StaticResource DeviceFieldLabelStyle}" TargetType="{x:Type Label}" >
+        <Setter Property="Margin" Value="{DynamicResource UWPControlLabelWithTopMargin}"/>
+    </Style>
+
+    <Style x:Key="DeviceFieldDocumentationLabelStyle" BasedOn="{StaticResource UWPControlLabelStyle}" TargetType="{x:Type Label}" >
+        <Setter Property="Margin" Value="0,0,0,0" />
+        <Setter Property="Foreground" Value="Black"/>
+    </Style>
+
+    <Style x:Key="DeviceFieldDocumentationWithBottomMarginLabelStyle" BasedOn="{StaticResource DeviceFieldDocumentationLabelStyle}" TargetType="{x:Type Label}" >
+        <Setter Property="Margin" Value="{StaticResource UWPOnlyBottomMargin}" />
+    </Style>
+
+    <Style x:Key="DeviceFieldDocumentationWithTopMarginLabelStyle" BasedOn="{StaticResource DeviceFieldDocumentationLabelStyle}" TargetType="{x:Type Label}" >
+        <Setter Property="Margin" Value="{StaticResource UWPOnlyTopMargin}" />
+    </Style>
+
+    <Style x:Key="DeviceFieldDocumentationWithTopBottomMarginLabelStyle" BasedOn="{StaticResource DeviceFieldDocumentationLabelStyle}" TargetType="{x:Type Label}" >
+        <Setter Property="Margin" Value="{StaticResource UWPTopBottomMargin}" />
+    </Style>
+
+    <Style x:Key="DeviceFieldBehavioralLabelStyle"
+           BasedOn="{StaticResource {x:Type Label}}"
+           TargetType="{x:Type Label}">
+        <Setter Property="Content" Value="{Binding Path=Behavior.Description, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+        <Setter Property="Visibility" Value="{Binding Path=Behavior.Visibility}" />
+        <Setter Property="Background" Value="{Binding Path=Behavior.Background, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="Foreground" Value="{Binding Path=Behavior.Foreground, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="Visibility" Value="{Binding Path=Behavior.Visibility, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="ToolTip" Value="{Binding Path=Behavior.ToolTip, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="DeviceCurrentDiagnosticsFlagLabelStyle"
+           BasedOn="{StaticResource DeviceFieldBehavioralLabelStyle}"
+           TargetType="{x:Type Label}">
+        <Setter Property="MinHeight" Value="{DynamicResource GeneralControlHeight}" />
+        <Setter Property="Padding" Value="5,0,5,0" />
+    </Style>
+
+    <Style x:Key="DeviceFieldReadonlyTextboxStyle"
+           BasedOn="{StaticResource {x:Type TextBox}}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="IsReadOnly" Value="True" />
+        <Setter Property="controlsHelpers:TextBoxHelper.IgnoreIsReadOnly" Value="True" />
+        <Setter Property="Text" Value="{Binding Path=Behavior.Description, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="local:ValueInfoBindingExtension.ValidationTemplate" Value="{StaticResource UIPropertyValidationTemplate}" />
+        <Setter Property="Background" Value="{Binding Path=Behavior.Background, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="Foreground" Value="{Binding Path=Behavior.Foreground, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="Visibility" Value="{Binding Path=Behavior.Visibility, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="ToolTip" Value="{Binding Path=Behavior.ToolTip, UpdateSourceTrigger=PropertyChanged}" />
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="DeviceFieldShortDateTimeStyle"
+           BasedOn="{StaticResource DeviceFieldReadonlyTextboxStyle}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="Text" Value="{Binding Value, StringFormat=\{0:dd/MM/yyyy HH:mm\}}" />
+    </Style>
+
+    <Style x:Key="DeviceFieldLongDateTimeStyle"
+           BasedOn="{StaticResource DeviceFieldReadonlyTextboxStyle}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="Text" Value="{Binding Value, Converter={x:Static helpers:ResourcesHelper.ConverterDateTimeToLongFormat}}" />
+    </Style>
+
+    <Style x:Key="DeviceWriteFieldCheckBoxStyle"
+           BasedOn="{StaticResource UIPropertyDescriptionCheckboxStyle}"
+           TargetType="{x:Type CheckBox}">
+        <Setter Property="Foreground" Value="Black" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+
+    <Style x:Key="DeviceWriteFieldCheckBoxWithStandardBottomMarginStyle"
+           BasedOn="{StaticResource DeviceWriteFieldCheckBoxStyle}"
+           TargetType="{x:Type CheckBox}">
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+    
+    <Style x:Key="ValveContentPanelStyle" TargetType="{x:Type StackPanel}">
+        <Setter Property="Orientation" Value="Horizontal" />
+    </Style>
+    <Style x:Key="ValveContentLabelStyle" TargetType="{x:Type TextBlock}">
+        <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+
+    <Style x:Key="ValveInlineEditStyle"
+           BasedOn="{StaticResource DeviceUIPropertyTextEditStyle}"
+           TargetType="{x:Type TextBox}">
+        <Setter Property="Margin" Value="{StaticResource UWPOnlyLeftMargin}" />
+        <Setter Property="MinWidth" Value="50" />
+    </Style>
+
+    <Style x:Key="LogCurrentDiagnosticsFlagStyle"
+               BasedOn="{StaticResource DeviceCurrentDiagnosticsFlagLabelStyle}"
+               TargetType="Label">
+        <Setter Property="MinHeight" Value="26" />
+        <Setter Property="Height" Value="26" />
+    </Style>
+
+    <Style x:Key="TimePickerMinutesSeconds" BasedOn="{StaticResource TimePickerMinutesSeconds}" TargetType="{x:Type customUI:TimePicker}" >
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+    
+    <Style x:Key="TimePickerDefault" BasedOn="{StaticResource TimePickerDefault}" TargetType="{x:Type customUI:TimePicker}" >
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="TimeFrequencyPickerDefault" BasedOn="{StaticResource TimeFrequencyPickerDefault}" TargetType="{x:Type customUI:TimeFrequencyPicker}" >
+        <Setter Property="Margin" Value="{StaticResource UWPDeviceFieldDefaultMargin}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonCommunicationTestStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.CommunicationTestUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource CommunicationTestAbbreviation}" />
+        <Setter Property="Command" Value="{Binding CommunicationTestCommand}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonSacCommunicationTestWithCommunicationParametersStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.CommunicationTestUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource CommunicationTestAbbreviation}" />
+        <Setter Property="Command" Value="{Binding SacCommunicationTestWithCommunicationParametersCommand}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonPM1PushDataStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.PM1PushDataUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource PM1PushData}" />
+        <Setter Property="Command" Value="{Binding PM1PushDataCommand}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonPM1AffiliationStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/v2/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.PM1AffiliationUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource StartAffiliationAbbreviation}" />
+        <Setter Property="Command" Value="{Binding StartAffiliationCommand}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonOpenValveStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.OpenValveUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource OpenValveAbbreviation}" />
+        <Setter Property="Command" Value="{Binding OpenValveCommand}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonCloseValveStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.CloseValveUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource CloseValveAbbreviation}" />
+        <Setter Property="Command" Value="{Binding CloseValveCommand}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonPostCardSMSStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.PostCardSMSUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource PostcardSMS}" />
+        <Setter Property="Command" Value="{Binding PostcardSMSCommand}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarShowModemDiagnosticsRealTimeStyle" 
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}" 
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.InternetUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource ModemDiagnosticsRealTime}"/>
+        <Setter Property="Command" Value="{Binding ShowModemDiagnosticsRealTimeForEnigmaViewCommand}" />
+        <Setter Property="HorizontalAlignment" Value="Left"/>
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonRestorePreviousFirmwareVersionStyle" 
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}" 
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.FirmwareUpdateUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource RestorepreviousFirmwareVersion}"/>
+        <Setter Property="Command" Value="{Binding RestorePreviousFirmwareVersionCommand}" />
+        <Setter Property="HorizontalAlignment" Value="Left"/>
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonOpenSupplyStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.OpenValveUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource OpenSupplyAbbreviation}" />
+        <Setter Property="Command" Value="{Binding OpenValveCommand}" />
+    </Style>
+
+    <Style x:Key="DeviceCommandBarButtonCloseSupplyStyle"
+           BasedOn="{StaticResource UWPCommandBarButtonStandardStyle}"
+           TargetType="{x:Type controls:UWPCommandBarButton}">
+        <Setter Property="ButtonFontFamily" Value="pack://application:,,,/Fonts/#icomoon" />
+        <Setter Property="Content" Value="{x:Static helpers:ResourcesHelper.CloseValveUnicodeString}" />
+        <Setter Property="LabelContent" Value="{StaticResource CloseSupplyAbbreviation}" />
+        <Setter Property="Command" Value="{Binding CloseValveCommand}" />
+    </Style>
+
+    <Style x:Key="DataReadingWithDateIntervalCheckBoxStyle" TargetType="CheckBox" BasedOn="{StaticResource DeviceWriteFieldCheckBoxStyle}">
+        <Setter Property="VerticalAlignment" Value="Top"/>
+        <Setter Property="Margin" Value="{StaticResource UWPOnlyRightMargin}" />
+    </Style>
+</ResourceDictionary>

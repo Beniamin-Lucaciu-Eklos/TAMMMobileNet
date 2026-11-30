@@ -1,0 +1,242 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Debug Test Features" />
+    <BuildType Name="Debug Tools" />
+    <BuildType Name="Release" />
+    <BuildType Name="Release Internal Test" />
+    <BuildType Name="Release Tools" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Data Templates/">
+    <File Path="Data Templates/ConfigurationForImport.169.xml" />
+    <File Path="Data Templates/ConfigurationForImport1-HM.xml" />
+    <File Path="Data Templates/ConfigurationForImport1.1.xml" />
+    <File Path="Data Templates/ConfigurationForImport1.xml" />
+    <File Path="Data Templates/DeviceKeysDigicomForImportV1.xml" />
+    <File Path="Data Templates/DeviceKeysForImport - 55AA55AA55AA55AA55AA55AA55AA55AA V1.xml" />
+    <File Path="Data Templates/DeviceKeysForImportV1.xml" />
+    <File Path="Data Templates/DeviceKeysForImportV2.xml" />
+    <File Path="Data Templates/DeviceKeysForImportWithKey1V1.xml" />
+    <File Path="Data Templates/PreProtectedForImport.xml" />
+    <File Path="Data Templates/RETIAMMBLTypes1.0.xsd" />
+    <File Path="Data Templates/RETIAMMConfiguration1.0.xsd" />
+    <File Path="Data Templates/RETIAMMConfigurationParams1.0.xsd" />
+    <File Path="Data Templates/RETIAMMMobile Integration launcher.bat" />
+    <File Path="Data Templates/RETIAMMWorkOrder1.0.xsd" />
+    <File Path="Data Templates/SampleRETIAMMConfig.xml" />
+    <File Path="Data Templates/twsRETIAMM.sdf" />
+    <File Path="Data Templates/WorkOrderForImport.xml" />
+    <File Path="Data Templates/WorkOrderForImport.xsd" />
+    <File Path="Data Templates/WorkOrderForImport1.0.xml" />
+    <File Path="Data Templates/WorkOrderOutcome.xml" />
+    <File Path="Data Templates/WorkOrderOutcome.xsd" />
+    <File Path="Data Templates/WorkOrderOutcome1.0.xml" />
+    <File Path="Data Templates/WorkOrderOutcome1.0.xsd" />
+  </Folder>
+  <Folder Name="/Libraries/">
+    <File Path="Data Templates/WorkOrderOutcome1.0.xsd" />
+    <File Path="Libraries/DBEnum.dll" />
+    <File Path="Libraries/Microsoft.Practices.Unity.dll" />
+    <File Path="Libraries/Microsoft.VC80.CRT.manifest" />
+    <File Path="Libraries/msvcm80.dll" />
+    <File Path="Libraries/msvcp80.dll" />
+    <File Path="Libraries/msvcr110.dll" />
+    <File Path="Libraries/msvcr80.dll" />
+    <File Path="Libraries/SimpleOrm.dll" />
+    <File Path="Libraries/SlimCryptoLib.dll" />
+    <File Path="Libraries/sqlceca35.dll" />
+    <File Path="Libraries/sqlcecompact35.dll" />
+    <File Path="Libraries/SqlCEDAL.dll" />
+    <File Path="Libraries/sqlceer35EN.dll" />
+    <File Path="Libraries/sqlceer35IT.dll" />
+    <File Path="Libraries/sqlceme35.dll" />
+    <File Path="Libraries/sqlceoledb35.dll" />
+    <File Path="Libraries/sqlceqp35.dll" />
+    <File Path="Libraries/sqlcese35.dll" />
+    <File Path="Libraries/System.Data.SqlServerCe.dll" />
+    <File Path="Libraries/System.Windows.Interactivity.dll" />
+    <File Path="Libraries/System.Windows.Interactivity.xml" />
+    <File Path="Libraries/TAFramework.Configuration.dll" />
+    <File Path="Libraries/TAFramework.Core.dll" />
+    <File Path="Libraries/TAFramework.Utilities.dll" />
+    <File Path="Libraries/tsmwrap-cs.dll" />
+    <File Path="Libraries/tsmwrap.dll" />
+    <File Path="Libraries/TUFramework.Configuration.dll" />
+    <File Path="Libraries/TUFramework.DataAccessLayer.dll" />
+    <File Path="Libraries/TUFramework.Logging.dll" />
+    <File Path="Libraries/TUFramework.Utilities.dll" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="ChangeLog.md" />
+  </Folder>
+  <Project Path="RETIAMM.BL/RETIAMM.BL.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Client/RETIAMM.Client.csproj">
+    <BuildDependency Project="RETIAMM.BL/RETIAMM.BL.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Ctr/RETIAMM.Comm.Ctr.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Dlms/RETIAMM.Comm.Dlms.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Enigma/RETIAMM.Comm.Enigma.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.IEC21/RETIAMM.Comm.IEC21.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Modbus/RETIAMM.Comm.Modbus.csproj" />
+    <BuildDependency Project="RETIAMM.Comm/RETIAMM.Comm.csproj" />
+    <BuildDependency Project="RETIAMM.Common/RETIAMM.Common.csproj" />
+    <BuildDependency Project="RETIAMM.Contracts/RETIAMM.Contracts.csproj" />
+    <BuildDependency Project="RETIAMM.MVVM/RETIAMM.MVVM.csproj" />
+    <BuildDependency Project="RETIAMM.Resources/RETIAMM.Resources.csproj" />
+    <BuildDependency Project="RETIAMM/RETIAMM.csproj" />
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+    <Build Solution="Debug Test Features|*" Project="false" />
+    <Build Solution="Debug Tools|*" Project="false" />
+    <Build Solution="Debug|*" Project="false" />
+    <Build Solution="Release Internal Test|*" Project="false" />
+    <Build Solution="Release Tools|*" Project="false" />
+  </Project>
+  <Project Path="RETIAMM.ClientInternalTest/RETIAMM.ClientInternalTest.csproj">
+    <BuildDependency Project="RETIAMM.BL/RETIAMM.BL.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Ctr/RETIAMM.Comm.Ctr.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Dlms/RETIAMM.Comm.Dlms.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Enigma/RETIAMM.Comm.Enigma.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.IEC21/RETIAMM.Comm.IEC21.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Modbus/RETIAMM.Comm.Modbus.csproj" />
+    <BuildDependency Project="RETIAMM.Comm/RETIAMM.Comm.csproj" />
+    <BuildDependency Project="RETIAMM.Common/RETIAMM.Common.csproj" />
+    <BuildDependency Project="RETIAMM.Contracts/RETIAMM.Contracts.csproj" />
+    <BuildDependency Project="RETIAMM.MVVM/RETIAMM.MVVM.csproj" />
+    <BuildDependency Project="RETIAMM.Resources/RETIAMM.Resources.csproj" />
+    <BuildDependency Project="RETIAMM/RETIAMM.csproj" />
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+    <Build Solution="Debug Test Features|*" Project="false" />
+    <Build Solution="Debug Tools|*" Project="false" />
+    <Build Solution="Debug|*" Project="false" />
+    <Build Solution="Release Tools|*" Project="false" />
+    <Build Solution="Release|*" Project="false" />
+  </Project>
+  <Project Path="RETIAMM.Comm.Ctr/RETIAMM.Comm.Ctr.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Comm.Dlms/RETIAMM.Comm.Dlms.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Comm.Enigma/RETIAMM.Comm.Enigma.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Comm.IEC21/RETIAMM.Comm.IEC21.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Comm.Modbus/RETIAMM.Comm.Modbus.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Comm/RETIAMM.Comm.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Common/RETIAMM.Common.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Contracts/RETIAMM.Contracts.csproj">
+    <BuildType Solution="Debug Tools|*" Project="Debug Test Features" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.MVVM/RETIAMM.MVVM.csproj">
+    <BuildDependency Project="RETIAMM.Common/RETIAMM.Common.csproj" />
+    <BuildDependency Project="RETIAMM.Contracts/RETIAMM.Contracts.csproj" />
+    <BuildDependency Project="RETIAMM.Resources/RETIAMM.Resources.csproj" />
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Resources/RETIAMM.Resources.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+  </Project>
+  <Project Path="RETIAMM.Tools.Client/RETIAMM.Tools.Client.csproj">
+    <BuildDependency Project="RETIAMM.BL/RETIAMM.BL.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Ctr/RETIAMM.Comm.Ctr.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Dlms/RETIAMM.Comm.Dlms.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Enigma/RETIAMM.Comm.Enigma.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.IEC21/RETIAMM.Comm.IEC21.csproj" />
+    <BuildDependency Project="RETIAMM.Comm.Modbus/RETIAMM.Comm.Modbus.csproj" />
+    <BuildDependency Project="RETIAMM.Comm/RETIAMM.Comm.csproj" />
+    <BuildDependency Project="RETIAMM.Common/RETIAMM.Common.csproj" />
+    <BuildDependency Project="RETIAMM.Contracts/RETIAMM.Contracts.csproj" />
+    <BuildDependency Project="RETIAMM.MVVM/RETIAMM.MVVM.csproj" />
+    <BuildDependency Project="RETIAMM.Resources/RETIAMM.Resources.csproj" />
+    <BuildDependency Project="RETIAMM.Tools/RETIAMM.Tools.csproj" />
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+    <Build Solution="Debug Test Features|*" Project="false" />
+    <Build Solution="Debug Tools|*" Project="false" />
+    <Build Solution="Debug|*" Project="false" />
+    <Build Solution="Release Internal Test|*" Project="false" />
+    <Build Solution="Release|*" Project="false" />
+  </Project>
+  <Project Path="RETIAMM.Tools/RETIAMM.Tools.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+    <Build Solution="Debug Test Features|*" Project="false" />
+    <Build Solution="Release Internal Test|*" Project="false" />
+    <Build Solution="Release|*" Project="false" />
+  </Project>
+  <Project Path="RETIAMM/RETIAMM.csproj">
+    <BuildType Solution="Debug Test Features|*" Project="Debug" />
+    <BuildType Solution="Debug Tools|*" Project="Debug" />
+    <BuildType Solution="Release Internal Test|*" Project="Release" />
+    <BuildType Solution="Release Tools|*" Project="Release" />
+    <Platform Project="x86" />
+    <Build Solution="Release Tools|*" Project="false" />
+  </Project>
+</Solution>

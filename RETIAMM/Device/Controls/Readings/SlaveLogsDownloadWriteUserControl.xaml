@@ -1,0 +1,39 @@
+﻿<UserControl x:Class="RETIAMM.Device.Controls.Readings.SlaveLogsDownloadWriteUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:RETIAMM"
+             xmlns:helpers="clr-namespace:RETIAMM.MVVM.Helpers;assembly=RETIAMM.MVVM"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="300"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        
+    </UserControl.Resources>
+
+    <StackPanel>
+        <CheckBox x:Name="chkIsLogSlave3ToBeRead"
+                  Content="{StaticResource LogSlave3ToBeRead}"
+                  DataContext="{local:ValueInfoBinding Path=IsLogSlave3ToBeRead}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}"
+                  Visibility="{Binding Path=Parent.IsLogSlave3Supported.Value,
+                                       Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}" />
+
+        <CheckBox x:Name="chkIsLogSlave4ToBeRead"
+                  Content="{StaticResource LogSlave4ToBeRead}"
+                  DataContext="{local:ValueInfoBinding Path=IsLogSlave4ToBeRead}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}"
+                  Visibility="{Binding Path=Parent.IsLogSlave4Supported.Value,
+                                       Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}" />
+
+        <CheckBox x:Name="chkIsLogSlave5ToBeRead"
+                  Content="{StaticResource LogSlave5ToBeRead}"
+                  DataContext="{local:ValueInfoBinding Path=IsLogSlave5ToBeRead}"
+                  Style="{StaticResource DeviceWriteFieldCheckBoxStyle}"
+                  Visibility="{Binding Path=Parent.IsLogSlave5Supported.Value,
+                                       Converter={x:Static helpers:ResourcesHelper.ConverterVisibility}}" />
+
+    </StackPanel>
+</UserControl>

@@ -1,0 +1,296 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:options="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    mc:Ignorable="options">
+    <!-- from the cosmopolitan theme pack -->
+    <!-- *************COLORS START************* -->
+    <Color x:Key="PrimaryColor">#01589A</Color>
+    <Color x:Key="PrimaryDarkColor">#014C85</Color>
+    <Color x:Key="SecondaryColor">#F2F2F2</Color>
+    <Color x:Key="AccentColor">#00B0FF</Color>
+    <Color x:Key="DisabledColor">#F5F5F5</Color>
+    <Color x:Key="ReadOnlyColor">#F5F5F5</Color>
+    <Color x:Key="GrayColor">#BBBBBB</Color>
+    <Color x:Key="FormBackgroundColor">#F8F8F8</Color>
+    <Color x:Key="DarkColor">#282828</Color>
+    <Color x:Key="LightDarkColor">#363636</Color>
+    <Color x:Key="CommandBarBackgroundColor">#EFEFEF</Color>
+    <Color x:Key="BoxBorderColor">#EFEFEF</Color>
+    <Color x:Key="BoxLightBorderColor">#F2F2F2</Color>
+    <Color x:Key="BoxContentBackgroundColor">#FFFFFFFF</Color>
+    <Color x:Key="BoxHeaderBackgroundColor">#F2F2F2</Color>
+    <Color x:Key="BoxHeaderTextColor">#FF000000</Color>
+    <Color x:Key="ControlLabelColor">#757575</Color>
+    <Color x:Key="LeftMenuColor">#FF282828</Color>
+    <Color x:Key="MetroWindowBorderColor">#014C85</Color>
+
+    <SolidColorBrush x:Key="LeftMenuBrush" Color="{StaticResource LeftMenuColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="PrimaryColorBrush" Color="{StaticResource PrimaryColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="MetroWindowBorderBrush" Color="{StaticResource MetroWindowBorderColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="PrimaryDarkColorBrush" Color="{StaticResource PrimaryDarkColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="SecondaryColorBrush" Color="{StaticResource SecondaryColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="AccentColorBrush" Color="{StaticResource AccentColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="DisabledColorBrush" Color="{StaticResource DisabledColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="ReadOnlyColorBrush" Color="{StaticResource ReadOnlyColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayColorBrush" Color="{StaticResource GrayColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="FormBackgroundColorBrush" Color="{StaticResource FormBackgroundColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="DarkColorBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource DarkColor}" />
+    <SolidColorBrush x:Key="LightDarkColorBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource LightDarkColor}" />
+    <SolidColorBrush x:Key="CommandBarBackgroundBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource CommandBarBackgroundColor}" />
+    <SolidColorBrush x:Key="BoxBorderColorBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource BoxBorderColor}" />
+    <SolidColorBrush x:Key="BoxLightBorderColorBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource BoxLightBorderColor}" />
+    <SolidColorBrush x:Key="BoxContentBackgroundColorBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource BoxContentBackgroundColor}" />
+    <SolidColorBrush x:Key="BoxHeaderBackgroundColorBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource BoxHeaderBackgroundColor}" />
+    <SolidColorBrush x:Key="BoxHeaderTextColorBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource BoxHeaderTextColor}" />
+    <SolidColorBrush x:Key="ControlLabelColorBrush"
+                     options:Freeze="True"
+                     Color="{StaticResource ControlLabelColor}" />
+    <SolidColorBrush x:Key="ControlTextColorBrush"
+                     options:Freeze="True"
+                     Color="Black" />
+
+    <SolidColorBrush x:Key="RedBrush"
+                     options:Freeze="True"
+                     Color="#D50000" />
+    <SolidColorBrush x:Key="GreenBrush"
+                     options:Freeze="True"
+                     Color="#00C853" />
+    <SolidColorBrush x:Key="OrangeBrush"
+                     options:Freeze="True"
+                     Color="#FF6D00" />
+    <SolidColorBrush x:Key="PinkBrush"
+                     options:Freeze="True"
+                     Color="#E91E63" />
+    <SolidColorBrush x:Key="PurpleBrush"
+                     options:Freeze="True"
+                     Color="#9C27B0" />
+    <SolidColorBrush x:Key="DeepPurpleBrush"
+                     options:Freeze="True"
+                     Color="#673AB7" />
+    <SolidColorBrush x:Key="IndigoBrush"
+                     options:Freeze="True"
+                     Color="#3F51B5" />
+    <SolidColorBrush x:Key="BlueBrush"
+                     options:Freeze="True"
+                     Color="#2196F3" />
+    <SolidColorBrush x:Key="LightBlueBrush"
+                     options:Freeze="True"
+                     Color="#03A9F4" />
+    <SolidColorBrush x:Key="CyanBrush"
+                     options:Freeze="True"
+                     Color="#00BCD4" />
+    <SolidColorBrush x:Key="TealBrush"
+                     options:Freeze="True"
+                     Color="#009688" />
+    <SolidColorBrush x:Key="LightGreenBrush"
+                     options:Freeze="True"
+                     Color="#8BC34A" />
+    <SolidColorBrush x:Key="LimeBrush"
+                     options:Freeze="True"
+                     Color="#CDDC39" />
+    <SolidColorBrush x:Key="YellowBrush"
+                     options:Freeze="True"
+                     Color="#FFEB3B" />
+    <SolidColorBrush x:Key="AmberBrush"
+                     options:Freeze="True"
+                     Color="#FFC107" />
+    <SolidColorBrush x:Key="DeepOrangeBrush"
+                     options:Freeze="True"
+                     Color="#FF5722" />
+    <SolidColorBrush x:Key="BrownBrush"
+                     options:Freeze="True"
+                     Color="#795548" />
+    <SolidColorBrush x:Key="GreyBrush"
+                     options:Freeze="True"
+                     Color="#9E9E9E" />
+    <SolidColorBrush x:Key="BlueGreyBrush"
+                     options:Freeze="True"
+                     Color="#607D8B" />
+
+    <SolidColorBrush x:Key="ValidationErrorBrush"
+                     options:Freeze="True"
+                     Color="#FFB4B4" />
+    <SolidColorBrush x:Key="ValidationOkBrush"
+                     options:Freeze="True"
+                     Color="#B4FFB4" />
+
+    <!-- Theme Base Colors -->
+
+    <!--ACCENT COLORS-->
+    <!--80%-->
+    <!--60%-->
+    <Color x:Key="AccentColor2">#99119EDA</Color>
+    <!--40%-->
+    <Color x:Key="AccentColor3">#66119EDA</Color>
+    <!--20%-->
+    <Color x:Key="AccentColor4">#33119EDA</Color>
+
+    <!--BASE COLORS-->
+    <Color x:Key="BlackColor">#FF000000</Color>
+    <Color x:Key="WhiteColor">#FFFFFFFF</Color>
+    <Color x:Key="Gray1">#FF333333</Color>
+    <Color x:Key="Gray2">#FF7F7F7F</Color>
+    <Color x:Key="Gray3">#FF9D9D9D</Color>
+    <Color x:Key="Gray4">#FFA59F93</Color>
+    <Color x:Key="Gray5">#FFB9B9B9</Color>
+    <Color x:Key="Gray6">#FFCCCCCC</Color>
+    <Color x:Key="Gray7">#FFD8D8D9</Color>
+    <Color x:Key="Gray8">#FFE0E0E0</Color>
+    <Color x:Key="Gray9">#5EC9C9C9</Color>
+    <Color x:Key="Gray10">#FFF7F7F7</Color>
+
+    <!-- CORE CONTROL COLORS-->
+    <Color x:Key="ProgressIndeterminateColor1">#33878787</Color>
+    <Color x:Key="ProgressIndeterminateColor2">#33959595</Color>
+    <Color x:Key="ProgressIndeterminateColor3">#4C000000</Color>
+    <Color x:Key="ProgressIndeterminateColor4">#4C000000</Color>
+
+
+    <!-- *************BRUSHES START************* -->
+    <!--PROJECT TEMPLATE BRUSHES -->
+
+    <!-- UNIVERSAL CONTROL BRUSHES -->
+    <SolidColorBrush x:Key="ControlBackgroundBrush" Color="{DynamicResource WhiteColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="WhiteBrush" Color="{DynamicResource WhiteColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="BlackBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="TextBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="LabelTextBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="WhiteColorBrush" Color="{DynamicResource WhiteColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="BlackColorBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="WindowTitleColorBrush" Color="#232323" options:Freeze="True"/>
+    <SolidColorBrush x:Key="HighlightBrush" Color="{DynamicResource AccentColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="DisabledWhiteBrush" Color="{DynamicResource WhiteColor}" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="TransparentWhiteBrush" Color="#00FFFFFF" options:Freeze="True"/>
+    <SolidColorBrush x:Key="SemiTransparentWhiteBrush" Color="#55FFFFFF" options:Freeze="True"/>
+    <SolidColorBrush x:Key="ControlsDisabledBrush" Color="#A5FFFFFF" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="AccentColorBrush2" Color="{DynamicResource AccentColor2}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="AccentColorBrush3" Color="{DynamicResource AccentColor3}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="AccentColorBrush4" Color="{DynamicResource AccentColor4}" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="GrayBrush1" Color="{DynamicResource Gray1}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush2" Color="{DynamicResource Gray2}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush3" Color="{DynamicResource Gray3}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush4" Color="{DynamicResource Gray4}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush5" Color="{DynamicResource Gray5}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush6" Color="{DynamicResource Gray6}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush7" Color="{DynamicResource Gray7}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush8" Color="{DynamicResource Gray8}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush9" Color="{DynamicResource Gray9}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="GrayBrush10" Color="{DynamicResource Gray10}" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="TextBoxBorderBrush" Color="{DynamicResource Gray3}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="ControlBorderBrush" Color="{DynamicResource Gray6}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="TextBoxMouseOverInnerBorderBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="TextBoxFocusBorderBrush" Color="#CC119EDA" options:Freeze="True"/>
+    <SolidColorBrush x:Key="TextBoxMouseOverBorderBrush" Color="{DynamicResource Gray2}" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="ButtonMouseOverBorderBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="ButtonMouseOverInnerBorderBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="ComboBoxMouseOverBorderBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="ComboBoxMouseOverInnerBorderBrush" Color="{DynamicResource BlackColor}" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="CheckBoxBrush" Color="{DynamicResource Gray6}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="CheckBoxMouseOverBrush" Color="{DynamicResource Gray2}" options:Freeze="True"/>
+    <LinearGradientBrush x:Key="CheckBoxBackgroundBrush" EndPoint="0.5,1" StartPoint="0.5,0" options:Freeze="True">
+        <GradientStop Color="{DynamicResource Gray7}" Offset="0"/>
+        <GradientStop Color="{DynamicResource WhiteColor}" Offset="1"/>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="MenuItemDisabledBrush" Color="{DynamicResource Gray3}" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="ThumbBrush" Color="{DynamicResource Gray5}" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="ComboBoxPopupBrush" Color="{DynamicResource Gray4}" options:Freeze="True"/>
+
+    <LinearGradientBrush x:Key="ProgressBrush" EndPoint="0.001,0.5" StartPoint="1.002,0.5" options:Freeze="True">
+        <GradientStop Color="{DynamicResource HighlightColor}" Offset="0"/>
+        <GradientStop Color="{DynamicResource AccentColor3}" Offset="1"/>
+    </LinearGradientBrush>
+
+    <DropShadowEffect x:Key="DropShadowBrush" Direction="330" Opacity="0.3" ShadowDepth="0" BlurRadius="6" options:Freeze="True"/>
+
+    <SolidColorBrush x:Key="WindowBackgroundBrush" Color="{DynamicResource WhiteColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="SeperatorBrush" Color="#FFC4C4C5"/>
+
+    <SolidColorBrush x:Key="FlatButtonBackgroundBrush" Color="{DynamicResource PrimaryColor}" options:Freeze="True" />
+    <SolidColorBrush x:Key="FlatButtonForegroundBrush" Color="White" options:Freeze="True" />
+    <SolidColorBrush x:Key="FlatButtonPressedBackgroundBrush" Color="#2196F3" options:Freeze="True" />
+    <SolidColorBrush x:Key="FlatButtonPressedForegroundBrush" Color="White" options:Freeze="True" />
+
+    <!-- CONTROL VALIDATION BRUSHES -->
+    <SolidColorBrush x:Key="ControlsValidationBrush" Color="#FFDB000C" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationBrush1" Color="#052A2E31" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationBrush2" Color="#152A2E31" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationBrush3" Color="#252A2E31" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationBrush4" Color="#352A2E31" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationBrush5" Color="#FFDC000C" options:Freeze="True" />
+    <!-- unused -->
+    <SolidColorBrush x:Key="ValidationSummaryColor1" Color="#FFDC020D" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationSummaryColor2" Color="#FFCA000C" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationSummaryColor3" Color="#FFFF9298" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationSummaryColor4" Color="#FFFDC8C8" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationSummaryColor5" Color="#DDD43940" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationSummaryFillColor1" Color="#59F7D8DB" options:Freeze="True" />
+    <SolidColorBrush x:Key="ValidationSummaryFillColor2" Color="#FFF7D8DB" options:Freeze="True" />
+    <!-- validation text foreground always white -->
+    <SolidColorBrush x:Key="ValidationTextBrush" Color="White" options:Freeze="True" />
+
+    <!-- WPF default colors -->
+    <SolidColorBrush x:Key="{x:Static SystemColors.WindowBrushKey}" Color="{DynamicResource WhiteColor}" options:Freeze="True"/>
+    <SolidColorBrush x:Key="{x:Static SystemColors.ControlTextBrushKey}" Color="{DynamicResource BlackColor}"  options:Freeze="True"/>
+
+    <!-- menu default colors -->
+    <SolidColorBrush x:Key="MenuBackgroundBrush" Color="{StaticResource WhiteColor}" options:Freeze="True" />
+    <SolidColorBrush x:Key="ContextMenuBackgroundBrush" Color="{StaticResource WhiteColor}" options:Freeze="True" />
+    <SolidColorBrush x:Key="SubMenuBackgroundBrush" Color="{StaticResource WhiteColor}" options:Freeze="True" />
+    <SolidColorBrush x:Key="MenuItemBackgroundBrush" Color="{StaticResource WhiteColor}" options:Freeze="True" />
+
+    <SolidColorBrush x:Key="ContextMenuBorderBrush" Color="{StaticResource BlackColor}" options:Freeze="True" />
+    <SolidColorBrush x:Key="SubMenuBorderBrush" Color="{StaticResource BlackColor}" options:Freeze="True" />
+
+    <SolidColorBrush x:Key="MenuItemSelectionFill" Color="#DEDEDE" options:Freeze="True" />
+    <SolidColorBrush x:Key="MenuItemSelectionStroke" Color="#DEDEDE" options:Freeze="True" />
+
+    <SolidColorBrush x:Key="TopMenuItemPressedFill" Color="#DEDEDE" options:Freeze="True" />
+    <SolidColorBrush x:Key="TopMenuItemPressedStroke" Color="#E0717070" options:Freeze="True" />
+    <SolidColorBrush x:Key="TopMenuItemSelectionStroke" Color="#90717070" options:Freeze="True" />
+
+    <!-- original #FF9A9A9A" -->
+    <SolidColorBrush x:Key="DisabledMenuItemForeground" Color="{StaticResource Gray2}" options:Freeze="True" />
+    <SolidColorBrush x:Key="DisabledMenuItemGlyphPanel" Color="#848589" options:Freeze="True" />
+
+    <SolidColorBrush x:Key="{x:Static SystemColors.MenuTextBrushKey}" Color="{StaticResource BlackColor}" options:Freeze="True" />
+
+    <Color x:Key="MenuShadowColor">#FF000000</Color>
+    
+    <SolidColorBrush x:Key="AlmostBlack" Color="#232323"/>
+    <SolidColorBrush x:Key="DarkGray" Color="#282828"/>
+    <SolidColorBrush x:Key="Gray" Color="#999999"/>
+    <SolidColorBrush x:Key="AlmostLightGray" Color="#d9dadb"/>
+    <SolidColorBrush x:Key="LightGray" Color="#FFF8F8F8"/>
+    <SolidColorBrush x:Key="AlmostWhite" Color="#f6f6f6"/>
+    <SolidColorBrush x:Key="BrandColor" Color="#0866c6"/>
+    <SolidColorBrush x:Key="ErrorColor" Color="Red" />
+    <SolidColorBrush x:Key="AlertColor" Color="#f8b333" />
+    <SolidColorBrush x:Key="SuccessColor" Color="#41a62a" />
+</ResourceDictionary>
